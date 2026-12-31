@@ -85,3 +85,11 @@ changed by the owner at any time.
   Not bundled this milestone (licensing/size check pending); system fonts
   with the brief type scale. Recorded as an open item, not silently dropped.
 - Brief palette/type scale adopted as semantic tokens (no hex in screens).
+
+## Push/CI note (2026-12-31)
+- The Muse GitHub App cannot push `.github/workflows/*` (403) or binary
+  files through its UTF-8 snapshot. To keep the owner's manual step to
+  exactly one file (`ci.yml`), CI installs Gradle 8.9 itself instead of
+  using the wrapper jar, and the placeholder audio is a generated tone
+  instead of a bundled mp3. Real Achird recordings will ship as files in
+  the audio milestone; how binaries enter the repo is decided then.

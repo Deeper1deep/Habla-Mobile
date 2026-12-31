@@ -1,31 +1,28 @@
 package com.deeper.habla.core.audio
 
 import android.content.Context
-import android.media.MediaPlayer
-import com.deeper.habla.R
+import android.media.AudioManager
+import android.media.ToneGenerator
 
 /**
  * Plays bundled lesson audio. In this milestone every asset resolves to a
- * neutral placeholder tone; real recordings (calm male voice, Latin
- * American Spanish, human-reviewed) replace the files in a later milestone
- * without changing this layer.
+ * neutral placeholder tone generated on-device (no audio file ships, so
+ * nothing can be mistaken for a real recording); real recordings (calm
+ * male voice, Latin American Spanish, human-reviewed) replace this in a
+ * later milestone without changing callers.
  */
-class AudioPlayer(private val context: Context) {
-    private var player: MediaPlayer? = null
+class AudioPlayer(@Suppress("UNUSED_PARAMETER") context: Context) {
+    private var tone: ToneGenerator? = null
 
     fun playPlaceholder() {
         stop()
-        player = MediaPlayer.create(context, R.raw.audio_placeholder)?.apply {
-            setOnCompletionListener { stop() }
-            start()
+        tone = ToneGenerator(AudioManager.STREAM_MUSIC, 60).apply {
+            startTone(ToneGenerator.TONE_PROP_BEEP, 400)
         }
     }
 
     fun stop() {
-        player?.let {
-            if (it.isPlaying) it.stop()
-            it.release()
-        }
-        player = null
+        tone?.release()
+        tone = null
     }
 }

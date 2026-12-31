@@ -42,7 +42,7 @@ private data class LessonSeed(
  */
 object CourseContent {
     const val CONTENT_VERSION = 1
-    const val PLACEHOLDER_FILE = "audio_placeholder.mp3"
+    const val PLACEHOLDER_FILE = "placeholder-tone"
     const val ACCENT = "es-419"
     const val VOICE_ID = "achird-calm-male-pending"
 
