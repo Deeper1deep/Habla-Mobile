@@ -66,7 +66,7 @@ class MainActivity : ComponentActivity() {
                             }
                             is Destination.Session -> {
                                 val sessionViewModel: SessionViewModel = viewModel(
-                                    key = “session-${dest.lessonId}”,
+                                    key = "session-${dest.lessonId}",
                                     factory = SessionViewModel.factory(
                                         app.learningRepository, dest.lessonId,
                                     ),
