@@ -1,90 +1,52 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">Habla</string>
-    <string name="today_title">جلسة النهارده</string>
-    <string name="today_level">المستوى %1$s · الوحدة %2$d · الدرس %3$d</string>
-    <string name="today_lesson">درس النهارده: %1$s</string>
-    <string name="today_duration">حوالي %1$d دقايق</string>
-    <string name="today_due">عندك %1$d كلمة محتاجة مراجعة</string>
-    <string name="today_due_none">مفيش مراجعة مستحقة دلوقتي</string>
-    <string name="today_backlog">عندك مراجعة متراكمة، هنراجع جزء منها النهارده</string>
-    <string name="start_session">ابدأ الجلسة</string>
-    <string name="resume_session">كمّل الجلسة</string>
-    <string name="settings">الإعدادات</string>
-    <string name="progress_title">تقدمك</string>
-    <string name="progress_new">جديدة: %1$d</string>
-    <string name="progress_learning">بتتعلمها: %1$d</string>
-    <string name="progress_established">ثبتت بالمراجعة: %1$d</string>
-    <string name="progress_sessions">جلسات خلصتها: %1$d</string>
-    <string name="loading">بنجهز جلستك</string>
-    <string name="error_load">معرفناش نجهز الجلسة. جرّب تاني</string>
-    <string name="retry">جرّب تاني</string>
-    <string name="check_answer">اتأكد</string>
-    <string name="next">اللي بعده</string>
-    <string name="retry_once">حاول مرة كمان</string>
-    <string name="correct">صح، أحسنت</string>
-    <string name="wrong">مش صح. الصح هو:</string>
-    <string name="choose_meaning">اختار الإجابة الصح</string>
-    <string name="listen_choose">اسمع واختار المعنى الصح</string>
-    <string name="write_spanish">اكتبها بالإسباني</string>
-    <string name="new_word">كلمة جديدة</string>
-    <string name="example_label">مثال</string>
-    <string name="play_audio">شغّل الصوت</string>
 
-    <string name="audio_placeholder_note">الصوت الحقيقي لسه بيجهز، ده صوت مؤقت</string>
-    <string name="speak_prompt">قولها بصوت عالي، وبعدين قيّم نفسك</string>
-    <string name="speak_done">قدرت أنطقها</string>
-    <string name="speak_hard">محتاج أتدرب عليها</string>
-    <string name="session_done_title">خلصت جلسة النهارده</string>
-    <string name="summary_reviews">مراجعات: %1$d</string>
-    <string name="summary_new">كلمات جديدة: %1$d</string>
-    <string name="summary_correct">إجابات صح: %1$d</string>
-    <string name="summary_corrected">أخطاء اتصححت: %1$d</string>
-    <string name="summary_saved">التقدم محفوظ على الجهاز</string>
-    <string name="finish">خلاص</string>
-    <string name="back">رجوع</string>
-    <string name="daily_goal">هدف اليوم: جلسة واحدة</string>
-    <string name="daily_goal_on">الهدف شغال</string>
-    <string name="about_accent">النطق في الكورس بإسباني أمريكا اللاتينية، بصوت واحد هادي وواضح</string>
-    <string name="about_offline">كل حاجة شغالة من غير نت، وتقدمك على جهازك بس</string>
-    <string name="exercise_progress">%1$d من %2$d</string>
-    <string name="answer_hint">اكتب الإجابة هنا</string>
-    <string name="all_lessons_done">خلصت الدروس المتاحة دلوقتي، راجع كلماتك</string>
-    <string name="nav_today">النهارده</string>
-    <string name="nav_words">كلماتي</string>
-    <string name="nav_progress">تقدمي</string>
-    <string name="nav_settings">الإعدادات</string>
-    <string name="greeting_morning">صباح الخير</string>
-    <string name="greeting_evening">مساء الخير</string>
-    <string name="today_lesson_title">درس النهارده</string>
-    <string name="level_current">مستوى الكورس الحالي: %1$s</string>
-    <string name="lessons_progress">خلصت %1$d من %2$d دروس متاحة</string>
-    <string name="review_title">مراجعة الكلمات</string>
-    <string name="review_now">راجع دلوقتي</string>
-    <string name="session_lesson">الدرس الحالي</string>
-    <string name="week_title">أسبوعك</string>
-
-    <string name="week_day_desc">%1$s: %2$d جلسات</string>
-    <string name="goal_done">هدف النهارده اتحقق</string>
-    <string name="goal_pending">هدف النهارده: جلسة واحدة</string>
-    <string name="status_new">جديدة</string>
-    <string name="status_learning">بتتعلمها</string>
-    <string name="status_established">ثابتة</string>
-    <string name="due_not_started">لسه ما دخلتش المراجعة</string>
-    <string name="due_now">محتاجة مراجعة دلوقتي</string>
-    <string name="due_in_days">المراجعة الجاية خلال %1$d يوم</string>
-    <string name="vocab_empty">لسه مفيش كلمات</string>
-    <string name="pronunciation_label">النطق</string>
-    <string name="grammar_label">ملحوظة</string>
-    <string name="progress_lessons">دروس خلصتها: %1$d من %2$d</string>
-    <string name="progress_accuracy">دقة المراجعة: %1$d%%</string>
-    <string name="progress_no_reviews">لسه مفيش مراجعات</string>
-    <string name="progress_listening">تمارين استماع: %1$d</string>
-    <string name="progress_level_note">تخليص الدروس مش مقياس رسمي لمستواك في اللغة</string>
-    <string name="section_appearance">المظهر</string>
-    <string name="section_daily">التعلم اليومي</string>
-    <string name="section_about">عن Habla</string>
-    <string name="theme_system">زي الموبايل</string>
-    <string name="theme_light">فاتح</string>
-    <string name="theme_dark">غامق</string>
-</resources>
+ 
+ Habla 
+ جلسة النهارده 
+ المستوى %1$s · الوحدة %2$d · الدرس %3$d 
+ درس النهارده: %1$s 
+ حوالي %1$d دقايق 
+ عندك %1$d كلمة محتاجة مراجعة 
+ مفيش مراجعة مستحقة دلوقتي 
+ عندك مراجعة متراكمة، هنراجع جزء منها النهارده 
+ ابدأ الجلسة 
+ كمّل الجلسة 
+ الإعدادات 
+ تقدمك 
+ جديدة: %1$d 
+ بتتعلمها: %1$d 
+ ثبتت بالمراجعة: %1$d 
+ جلسات خلصتها: %1$d 
+ بنجهز جلستك 
+ معرفناش نجهز الجلسة. جرّب تاني 
+ جرّب تاني 
+ اتأكد 
+ اللي بعده 
+ حاول مرة كمان 
+ صح، أحسنت 
+ مش صح. الصح هو: 
+ اختار الإجابة الصح 
+ اسمع واختار المعنى الصح 
+ اكتبها بالإسباني 
+ كلمة جديدة 
+ مثال 
+ شغّل الصوت 
+ الصوت الحقيقي لسه بيجهز، ده صوت مؤقت 
+ قولها بصوت عالي، وبعدين قيّم نفسك 
+ قدرت أنطقها 
+ محتاج أتدرب عليها 
+ خلصت جلسة النهارده 
+ مراجعات: %1$d 
+ كلمات جديدة: %1$d 
+ إجابات صح: %1$d 
+ أخطاء اتصححت: %1$d 
+ التقدم محفوظ على الجهاز 
+ خلاص 
+ رجوع 
+ هدف اليوم: جلسة واحدة 
+ الهدف شغال 
+ النطق في الكورس بإسباني أمريكا اللاتينية، بصوت واحد هادي وواضح 
+ كل حاجة شغالة من غير نت، وتقدمك على جهازك بس 
+ %1$d من %2$d 
+ اكتب الإجابة هنا 
+ خلصت الدروس المتاحة دلوقتي، راجع كلماتك 
+ 
