@@ -55,8 +55,10 @@ object SrsScheduler {
             )
         }
         val repetitions = current.repetitions + 1
+        // +1: the first success is the 10-minute step, so all four day steps
+        // (1, 3, 6, 12) must apply before the card becomes ESTABLISHED.
         val established = current.state == LearningState.ESTABLISHED ||
-            repetitions > LEARNING_STEPS_DAYS.size
+            repetitions > LEARNING_STEPS_DAYS.size + 1
         val intervalDays = when {
             current.repetitions == 0 -> 0.0
             !established -> LEARNING_STEPS_DAYS[min(repetitions - 2, LEARNING_STEPS_DAYS.lastIndex)]
