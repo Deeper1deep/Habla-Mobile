@@ -30,6 +30,7 @@
     <string name="new_word">كلمة جديدة</string>
     <string name="example_label">مثال</string>
     <string name="play_audio">شغّل الصوت</string>
+
     <string name="audio_placeholder_note">الصوت الحقيقي لسه بيجهز، ده صوت مؤقت</string>
     <string name="speak_prompt">قولها بصوت عالي، وبعدين قيّم نفسك</string>
     <string name="speak_done">قدرت أنطقها</string>
@@ -49,4 +50,41 @@
     <string name="exercise_progress">%1$d من %2$d</string>
     <string name="answer_hint">اكتب الإجابة هنا</string>
     <string name="all_lessons_done">خلصت الدروس المتاحة دلوقتي، راجع كلماتك</string>
+    <string name="nav_today">النهارده</string>
+    <string name="nav_words">كلماتي</string>
+    <string name="nav_progress">تقدمي</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="greeting_morning">صباح الخير</string>
+    <string name="greeting_evening">مساء الخير</string>
+    <string name="today_lesson_title">درس النهارده</string>
+    <string name="level_current">مستوى الكورس الحالي: %1$s</string>
+    <string name="lessons_progress">خلصت %1$d من %2$d دروس متاحة</string>
+    <string name="review_title">مراجعة الكلمات</string>
+    <string name="review_now">راجع دلوقتي</string>
+    <string name="session_lesson">الدرس الحالي</string>
+    <string name="week_title">أسبوعك</string>
+
+    <string name="week_day_desc">%1$s: %2$d جلسات</string>
+    <string name="goal_done">هدف النهارده اتحقق</string>
+    <string name="goal_pending">هدف النهارده: جلسة واحدة</string>
+    <string name="status_new">جديدة</string>
+    <string name="status_learning">بتتعلمها</string>
+    <string name="status_established">ثابتة</string>
+    <string name="due_not_started">لسه ما دخلتش المراجعة</string>
+    <string name="due_now">محتاجة مراجعة دلوقتي</string>
+    <string name="due_in_days">المراجعة الجاية خلال %1$d يوم</string>
+    <string name="vocab_empty">لسه مفيش كلمات</string>
+    <string name="pronunciation_label">النطق</string>
+    <string name="grammar_label">ملحوظة</string>
+    <string name="progress_lessons">دروس خلصتها: %1$d من %2$d</string>
+    <string name="progress_accuracy">دقة المراجعة: %1$d%%</string>
+    <string name="progress_no_reviews">لسه مفيش مراجعات</string>
+    <string name="progress_listening">تمارين استماع: %1$d</string>
+    <string name="progress_level_note">تخليص الدروس مش مقياس رسمي لمستواك في اللغة</string>
+    <string name="section_appearance">المظهر</string>
+    <string name="section_daily">التعلم اليومي</string>
+    <string name="section_about">عن Habla</string>
+    <string name="theme_system">زي الموبايل</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">غامق</string>
 </resources>
