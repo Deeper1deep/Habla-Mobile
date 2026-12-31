@@ -24,59 +24,59 @@ import com.deeper.habla.feature.today.TodayRoute
 import com.deeper.habla.feature.today.TodayViewModel
 
 private sealed interface Destination {
- data object Today : Destination
- data class Session(val lessonId: String) : Destination
- data object Progress : Destination
- data object Settings : Destination
+    data object Today : Destination
+    data class Session(val lessonId: String) : Destination
+    data object Progress : Destination
+    data object Settings : Destination
 }
 
 class MainActivity : ComponentActivity() {
- override fun onCreate(savedInstanceState: Bundle?) {
- super.onCreate(savedInstanceState)
- val app = application as HablaApplication
- setContent {
- HablaTheme {
- CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
- Surface(
- modifier = Modifier.fillMaxSize(),
- color = MaterialTheme.colorScheme.background,
- ) {
- var destination by remember { mutableStateOf (Destination.Today) }
- when (val dest = destination) {
- Destination.Today -> {
- val todayViewModel: TodayViewModel = viewModel(
- factory = TodayViewModel.factory(app.learningRepository),
- )
- TodayRoute(
- viewModel = todayViewModel,
- onStartSession = { destination = Destination.Session(it) },
- onOpenProgress = { destination = Destination.Progress },
- onOpenSettings = { destination = Destination.Settings },
- )
- }
- is Destination.Session -> {
- val sessionViewModel: SessionViewModel = viewModel(
- key = "session-${dest.lessonId}",
- factory = SessionViewModel.factory(
- app.learningRepository, dest.lessonId,
- ),
- )
- SessionRoute(
- viewModel = sessionViewModel,
- onPlayAudio = { app.audioPlayer.playPlaceholder() },
- onFinish = { destination = Destination.Today },
- )
- }
- Destination.Progress -> ProgressScreen(app.learningRepository) {
- destination = Destination.Today
- }
- Destination.Settings -> SettingsScreen(app.settingsRepository) {
- destination = Destination.Today
- }
- }
- }
- }
- }
- }
- }
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        val app = application as HablaApplication
+        setContent {
+            HablaTheme {
+                CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
+                    Surface(
+                        modifier = Modifier.fillMaxSize(),
+                        color = MaterialTheme.colorScheme.background,
+                    ) {
+                        var destination by remember { mutableStateOf<Destination>(Destination.Today) }
+                        when (val dest = destination) {
+                            Destination.Today -> {
+                                val todayViewModel: TodayViewModel = viewModel(
+                                    factory = TodayViewModel.factory(app.learningRepository),
+                                )
+                                TodayRoute(
+                                    viewModel = todayViewModel,
+                                    onStartSession = { destination = Destination.Session(it) },
+                                    onOpenProgress = { destination = Destination.Progress },
+                                    onOpenSettings = { destination = Destination.Settings },
+                                )
+                            }
+                            is Destination.Session -> {
+                                val sessionViewModel: SessionViewModel = viewModel(
+                                    key = "session-${dest.lessonId}",
+                                    factory = SessionViewModel.factory(
+                                        app.learningRepository, dest.lessonId,
+                                    ),
+                                )
+                                SessionRoute(
+                                    viewModel = sessionViewModel,
+                                    onPlayAudio = { app.audioPlayer.playPlaceholder() },
+                                    onFinish = { destination = Destination.Today },
+                                )
+                            }
+                            Destination.Progress -> ProgressScreen(app.learningRepository) {
+                                destination = Destination.Today
+                            }
+                            Destination.Settings -> SettingsScreen(app.settingsRepository) {
+                                destination = Destination.Today
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
 }
