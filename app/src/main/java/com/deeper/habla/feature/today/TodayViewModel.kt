@@ -12,37 +12,37 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
 sealed interface TodayContent {
- data object Loading : TodayContent
- data class Ready(val summary: TodaySummary) : TodayContent
- data object Failed : TodayContent
+    data object Loading : TodayContent
+    data class Ready(val summary: TodaySummary) : TodayContent
+    data object Failed : TodayContent
 }
 
 data class TodayUiState(val content: TodayContent = TodayContent.Loading)
 
 class TodayViewModel(private val repository: LearningRepository) : ViewModel() {
- private val _state = MutableStateFlow(TodayUiState())
- val state: StateFlow = _state.asStateFlow()
+    private val _state = MutableStateFlow(TodayUiState())
+    val state: StateFlow<TodayUiState> = _state.asStateFlow()
 
- init { load() }
+    init { load() }
 
- fun load() {
- viewModelScope.launch {
- _state.value = TodayUiState(TodayContent.Loading)
- val now = System.currentTimeMillis()
- repository.seedIfNeeded(now)
- _state.value = when (val result = repository.today(now)) {
- is AppResult.Success -> TodayUiState(TodayContent.Ready(result.value))
- is AppResult.Failure -> TodayUiState(TodayContent.Failed)
- }
- }
- }
+    fun load() {
+        viewModelScope.launch {
+            _state.value = TodayUiState(TodayContent.Loading)
+            val now = System.currentTimeMillis()
+            repository.seedIfNeeded(now)
+            _state.value = when (val result = repository.today(now)) {
+                is AppResult.Success -> TodayUiState(TodayContent.Ready(result.value))
+                is AppResult.Failure -> TodayUiState(TodayContent.Failed)
+            }
+        }
+    }
 
- companion object {
- fun factory(repository: LearningRepository): ViewModelProvider.Factory =
- object : ViewModelProvider.Factory {
- @Suppress("UNCHECKED_CAST")
- override fun create(modelClass: Class): T =
- TodayViewModel(repository) as T
- }
- }
+    companion object {
+        fun factory(repository: LearningRepository): ViewModelProvider.Factory =
+            object : ViewModelProvider.Factory {
+                @Suppress("UNCHECKED_CAST")
+                override fun <T : ViewModel> create(modelClass: Class<T>): T =
+                    TodayViewModel(repository) as T
+            }
+    }
 }
