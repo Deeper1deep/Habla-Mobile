@@ -240,6 +240,123 @@
         {"id": "u2l5-5", "es": "caer mal", "ar": "مش داخل دماغي", "hint": "كاير مال", "exampleEs": "Me cae mal esa gente que nunca escucha.", "exampleAr": "الناس اللي ما بتسمعش دي مش داخلة دماغي.", "note": "بتتكلم عن شخص مش موجود، وبرضو أحسن تتقال في سياق مش هيتنقل. me cae bien عكسها."}
       ],
       "production": {"promptAr": "اكتب بالإسباني: إنت بتضحك عليّا؟", "answer": "me estás tomando el pelo", "accepted": ["me estas tomando el pelo", "¿me estás tomando el pelo?"], "explanationAr": "tomar el pelo معناها يضحك عليك، والتركيبة estás tomando معناها بتعمل كده دلوقتي."}
+    },
+    {
+      "id": "c1-u3-l1",
+      "unit": 3,
+      "index": 1,
+      "titleAr": "تعبيرات الجسم",
+      "objectiveAr": "تستخدم تعبيرات بأجزاء الجسم زي ما الإسباني بيستخدمها فعلًا",
+      "grammarNoteAr": "الإسباني بيستخدم أجزاء الجسم في تعبيرات كتير، ومعناها مش حرفي. meter la pata (تغلط غلطة محرجة)، no dar el brazo a torcer (ما تتنازلش)، ponerse las pilas (تشد حيلك)، estar con el agua al cuello (غرقان في المشاكل). كلها بتتصرف مع صاحبها: me metí la pata، se puso las pilas، estoy con el agua al cuello. بتستخدمها في الكلام العادي، مش في التقرير الرسمي.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Supiste lo de Diego? Metió la pata con el cliente.", "ar": "عرفت حاجة ديجو؟ غلط غلطة محرجة مع العميل."},
+        {"es": "Sí, pero al menos dio la cara y lo arregló.", "ar": "أيوه، بس على الأقل واجه وصلّح الموضوع."},
+        {"es": "Eso sí. Otros no dan el brazo a torcer ni cuando se equivocan.", "ar": "ده صحيح. فيه ناس تانية ما بتتنازلش حتى لما تغلط."},
+        {"es": "Ahora todos tenemos que ponernos las pilas con el proyecto.", "ar": "دلوقتي كلنا لازم نشد حيلنا في المشروع."},
+        {"es": "Y yo estoy con el agua al cuello con los informes.", "ar": "وأنا غرقان في التقارير."}
+      ],
+      "vocab": [
+        {"id": "u3l1-1", "es": "meter la pata", "ar": "يغلط غلطة محرجة", "hint": "ميتير لا باتا", "exampleEs": "Metí la pata en la reunión.", "exampleAr": "غلطت غلطة محرجة في الاجتماع.", "note": "حرفيًا حطّ رجلك، بس المعنى غلطة محرجة. بتتصرف: metí، metiste، metió."},
+        {"id": "u3l1-2", "es": "no dar el brazo a torcer", "ar": "ما يتنازلش", "hint": "نو دار إل براسو أ تورسير", "exampleEs": "No da el brazo a torcer, aunque esté equivocado.", "exampleAr": "ما بيتنازلش حتى لو كان غلطان.", "note": "بتوصف حد عنيد. الفعل بيتصرف مع صاحب التعبير: no doy el brazo a torcer."},
+        {"id": "u3l1-3", "es": "ponerse las pilas", "ar": "يشد حيله", "hint": "بونيرسي لاس بيلاس", "exampleEs": "Ponte las pilas, el examen es mañana.", "exampleAr": "شد حيلك، الامتحان بكرة.", "note": "تعبير ودي شائع جدًا، معناه ركّز واشتغل. الأمر: ponte las pilas."},
+        {"id": "u3l1-4", "es": "estar con el agua al cuello", "ar": "غرقان", "hint": "إستار كون إل أغوا أل كوييو", "exampleEs": "Estoy con el agua al cuello con las deudas.", "exampleAr": "أنا غرقان في الديون.", "note": "بتوصف ضغط مالي أو شغل زيادة. بتتصرف مع estar: estoy، estás، está."},
+        {"id": "u3l1-5", "es": "dar la cara", "ar": "يواجه", "hint": "دار لا كارا", "exampleEs": "Hay que dar la cara cuando algo sale mal.", "exampleAr": "لازم تواجه لما حاجة تبوظ.", "note": "معناها تتحمل المسؤولية وتظهر، مش تجري. عكسها esconderse."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: شد حيلك، الامتحان بكرة", "answer": "ponte las pilas el examen es mañana", "accepted": ["ponte las pilas el examen es manana", "ponte las pilas, el examen es mañana"], "explanationAr": "ponerse las pilas في الأمر مع إنت: ponte las pilas."}
+    },
+    {
+      "id": "c1-u3-l2",
+      "unit": 3,
+      "index": 2,
+      "titleAr": "تعبيرات الأكل والحيوانات",
+      "objectiveAr": "تفهم تعبيرات شائعة جاية من الأكل والحيوانات، وتستخدمها في مكانها",
+      "grammarNoteAr": "تعبيرات كتير في الإسباني جاية من الأكل والحيوانات: ser pan comido (سهلة خالص)، estar como agua para chocolate (على أعصابه)، ser un pez gordo (راس كبير)، dar gato por liebre (يبيعك الوهم)، ser uña y mugre (أصحاب لزقة). أغلبها بيتصرف مع ser أو estar، والجزء التاني بيفضل زي ما هو: fue pan comido، es un pez gordo.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Cómo te fue en el examen?", "ar": "الامتحان كان إيه؟"},
+        {"es": "Pan comido, la verdad.", "ar": "سهل خالص بصراحة."},
+        {"es": "¡Qué envidia! Yo estoy como agua para chocolate con el mío.", "ar": "يا بختك! أنا على أعصابي من امتحاني."},
+        {"es": "Tranquilo. Oye, ¿y compraste la mochila en esa tienda nueva?", "ar": "اهدى. بص، اشتريت الشنطة من المحل الجديد ده؟"},
+        {"es": "No, dicen que dan gato por liebre. Mi hermano es uña y mugre con el dueño y me avisó.", "ar": "لأ، بيقولوا بيبيعوا الوهم. أخويا صاحب لزقة مع صاحب المحل وهو حذرني."}
+      ],
+      "vocab": [
+        {"id": "u3l2-1", "es": "ser pan comido", "ar": "حاجة سهلة", "hint": "سير بان كوميدو", "exampleEs": "El examen fue pan comido.", "exampleAr": "الامتحان كان سهل جدًا.", "note": "حرفيًا خبز مأكول، ومعناها سهلة خالص. بتستخدم مع ser: es، fue."},
+        {"id": "u3l2-2", "es": "estar como agua para chocolate", "ar": "على أعصابه", "hint": "إستار كومو أغوا بارا تشوكولاتي", "exampleEs": "Está como agua para chocolate, no lo molestes.", "exampleAr": "على أعصابه، ما تزعجهوش.", "note": "مكسيكية، معناها متوتر أو متعصب من الانتظار. جاية من رواية بنفس الاسم."},
+        {"id": "u3l2-3", "es": "ser un pez gordo", "ar": "راس كبير", "hint": "سير أون بيس غوردو", "exampleEs": "Es un pez gordo en la empresa.", "exampleAr": "ده راس كبير في الشركة.", "note": "بتتكلم عن حد نافذ. عكسها pez chico، يعني حد عادي."},
+        {"id": "u3l2-4", "es": "dar gato por liebre", "ar": "يبيعك الوهم", "hint": "دار غاتو بور لييبري", "exampleEs": "Cuidado, en esa tienda dan gato por liebre.", "exampleAr": "خد بالك، المحل ده بيبيع الوهم.", "note": "معناها تغش في الجودة، مش حرفي. بتتقال عن محلات وسلع."},
+        {"id": "u3l2-5", "es": "ser uña y mugre", "ar": "أصحاب لزقة", "hint": "سير أوونيا إي موغري", "exampleEs": "Esos dos son uña y mugre.", "exampleAr": "الاتنين دول أصحاب لزقة.", "note": "مكسيكية، بتوصف صحاب دايمًا مع بعض. في بلاد تانية ممكن يقولوا uña y carne."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: الامتحان كان سهل جدًا", "answer": "el examen fue pan comido", "accepted": ["el examen era pan comido", "fue pan comido"], "explanationAr": "pan comido معناها سهلة خالص، وبتيجي مع ser: fue pan comido."}
+    },
+    {
+      "id": "c1-u3-l3",
+      "unit": 3,
+      "index": 3,
+      "titleAr": "روابط الكتابة الرسمية",
+      "objectiveAr": "تكتب فقرة تقرير أو تحليل مربوطة صح، مش جمل ورا بعضها",
+      "grammarNoteAr": "الكتابة الرسمية بتعتمد على روابط بتوضح العلاقة بين الجمل: cabe destacar (الجدير بالذكر)، en cuanto a (بخصوص)، sin embargo (ومع ذلك)، por consiguiente (وبالتالي)، en la medida en que (بقد ما). كل رابط له شغل مختلف: en cuanto a بيفتح موضوع، sin embargo بيعارض، por consiguiente بيستنتج. متستخدمهمش كلهم في فقرة واحدة عشان تبان مزوّق؛ استخدم اللي معناه محتاجه فعلًا.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "El programa piloto se aplicó en tres escuelas durante seis meses. Cabe destacar que la asistencia mejoró en dos de ellas. En cuanto a los resultados académicos, las diferencias son pequeñas y no permiten conclusiones firmes. Sin embargo, el equipo docente reporta más motivación en el aula. El programa funciona en la medida en que los profesores reciben apoyo constante; por consiguiente, se recomienda ampliar la prueba antes de decidir su adopción definitiva.", "ar": "البرنامج التجريبي اتطبق في تلات مدارس لمدة ست شهور. الجدير بالذكر إن الحضور اتحسن في اتنين منهم. بخصوص النتايج الدراسية، الفروق صغيرة ومش بتسمح باستنتاجات قاطعة. ومع ذلك، فريق المدرسين بيقول إن فيه حماس أكتر في الفصل. البرنامج بينجح بقد ما المدرسين بياخدوا دعم مستمر؛ وبالتالي بنوصي بتوسيع التجربة قبل ما نقرر تعميمها نهائي."}
+      ],
+      "vocab": [
+        {"id": "u3l3-1", "es": "cabe destacar", "ar": "الجدير بالذكر", "hint": "كابي ديستاكار", "exampleEs": "Cabe destacar que el proyecto terminó antes de tiempo.", "exampleAr": "الجدير بالذكر إن المشروع خلص قبل ميعاده.", "note": "صيغة مكتوبة رسمية، بعدها que + indicativo."},
+        {"id": "u3l3-2", "es": "en cuanto a", "ar": "بخصوص", "hint": "إن كوانتو أ", "exampleEs": "En cuanto a los costos, todavía no hay cifras.", "exampleAr": "بخصوص التكاليف، لسه مفيش أرقام.", "note": "بتفتح موضوع جديد، وبعدها اسم أو موضوع، مش فعل."},
+        {"id": "u3l3-3", "es": "sin embargo", "ar": "ومع ذلك", "hint": "سين إمبارغو", "exampleEs": "Es caro; sin embargo, vale la pena.", "exampleAr": "غالي؛ ومع ذلك يستاهل.", "note": "أقوى من pero، وبتيجي في الكتابة أكتر من الكلام."},
+        {"id": "u3l3-4", "es": "en la medida en que", "ar": "بقد ما", "hint": "إن لا ميديدا إن كي", "exampleEs": "El plan funciona en la medida en que todos participen.", "exampleAr": "الخطة بتنجح بقد ما الكل يشارك.", "note": "بتربط شرطين ببعض، وبعدها ساعات subjuntivo لو الشرط مش مضمون."},
+        {"id": "u3l3-5", "es": "por consiguiente", "ar": "وبالتالي", "hint": "بور كونسيغيينتي", "exampleEs": "No hubo acuerdo; por consiguiente, se aplazó la firma.", "exampleAr": "مافيش اتفاق؛ وبالتالي التوقيع اتأجل.", "note": "رسمية جدًا، للتقارير والكتابة الأكاديمية."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: غالي؛ ومع ذلك يستاهل", "answer": "es caro sin embargo vale la pena", "accepted": ["es caro, sin embargo, vale la pena", "es caro sin embargo vale la pena"], "explanationAr": "sin embargo معناها ومع ذلك، وبتيجي بين الجملتين بفاصلة قبلها وبعدها في الكتابة."}
+    },
+    {
+      "id": "c1-u3-l4",
+      "unit": 3,
+      "index": 4,
+      "titleAr": "كلمات الكلام اليومي",
+      "objectiveAr": "تتكلم بشكل طبيعي باستخدام أدوات الربط اللي الناس بتقولها فعلًا",
+      "grammarNoteAr": "الكلام اليومي مش جمل مرتبة، ده جمل مربوطة بأدوات صغيرة: o sea (يعني)، de hecho (في الحقيقة)، igual (برضو/على أي حال)، encima (وفوق ده)، total (في الآخر). الأدوات دي مش حشو؛ كل واحدة بتغيّر نبرة الكلام. o sea بتفسر، de hecho بتفاجئ، encima بتشكي، total بتقفل الموضوع.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Y al final fueron al concierto?", "ar": "وفي الآخر رحتوا الحفلة؟"},
+        {"es": "No, se canceló. O sea, perdimos la plata.", "ar": "لأ، اتلغت. يعني ضيعنا الفلوس."},
+        {"es": "Qué mal. De hecho, yo también tenía entradas.", "ar": "وحش جدًا. في الحقيقة، أنا كمان كان معايا تذاكر."},
+        {"es": "Encima no devolvieron nada.", "ar": "وفوق ده ما رجعوش حاجة."},
+        {"es": "Igual, total, ya pasó. ¿Vamos por un café?", "ar": "على أي حال، خلاص، عدّت. نروح نشرب قهوة؟"}
+      ],
+      "vocab": [
+        {"id": "u3l4-1", "es": "o sea", "ar": "يعني", "hint": "أو سيا", "exampleEs": "No vino, o sea, no le importó.", "exampleAr": "ما جاش، يعني ما كانش يهمه.", "note": "بتفسر أو تصحح الكلام اللي قلته. شائعة جدًا في الكلام، ومش محبوبة في الكتابة الرسمية."},
+        {"id": "u3l4-2", "es": "de hecho", "ar": "في الحقيقة", "hint": "دي إتشو", "exampleEs": "De hecho, ya lo había comprado.", "exampleAr": "في الحقيقة، كنت شاريته خلاص.", "note": "بتضيف معلومة أقوى أو مفاجئة للسامع."},
+        {"id": "u3l4-3", "es": "igual", "ar": "على أي حال", "hint": "إغوال", "exampleEs": "Igual nos vemos mañana.", "exampleAr": "على أي حال نتقابل بكرة.", "note": "في أمريكا اللاتينية معناها برضو أو على أي حال، مش زي es igual اللي معناها ما يفرقش."},
+        {"id": "u3l4-4", "es": "encima", "ar": "وفوق ده", "hint": "إنسيما", "exampleEs": "Llegó tarde y encima se enojó.", "exampleAr": "اتأخر وفوق ده اتعصب.", "note": "بتضيف حاجة سلبية زيادة، وبتدّي نبرة شكوى."},
+        {"id": "u3l4-5", "es": "total", "ar": "في الآخر", "hint": "توتال", "exampleEs": "Total, no fuimos y nadie notó nada.", "exampleAr": "في الآخر ما رحناش وحدش خد باله.", "note": "في الكلام معناها في الآخر أو خلاص، وبتقفل الموضوع."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: اتأخر وفوق ده اتعصب", "answer": "llego tarde y encima se enojo", "accepted": ["llegó tarde y encima se enojó", "llego tarde y encima se enojo"], "explanationAr": "encima معناها وفوق ده، وبتيجي بعد y عشان تضيف الحاجة السلبية التانية."}
+    },
+    {
+      "id": "c1-u3-l5",
+      "unit": 3,
+      "index": 5,
+      "titleAr": "الرأي والتفاوض",
+      "objectiveAr": "تبدّي رأيك بثقة وتتفاوض على سعر أو اتفاق من غير ما تحرج حد",
+      "grammarNoteAr": "في الرأي والتفاوض الإسباني بيستخدم صيغ ثابتة بتخفف المسؤولية أو تأكد الموقف: no me cabe la menor duda (مفيش أي شك)، tengo entendido que (على حد علمي)، te lo dejo en (أسيبهولك بـ)، no te prometo nada (مش بوعدك بحاجة)، está de más decir (مش محتاج أقول). لاحظ إن tengo entendido وestá de más بتدّي انطباع مهني، لأنهم بيبعدوا الكلام عنك شوية.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Cuánto por las dos cajas?", "ar": "بكام العلبتين؟"},
+        {"es": "Tres mil.", "ar": "تلاتة آلاف."},
+        {"es": "Te lo dejo en dos mil quinientos.", "ar": "أسيبهولك بألفين وخمسمية."},
+        {"es": "No te prometo nada, pero lo consulto con mi socio.", "ar": "مش بوعدك بحاجة، بس هسأل شريكي."},
+        {"es": "Listo. Y está de más decir que necesito la factura.", "ar": "تمام. ومش محتاج أقول إني محتاج الفاتورة."},
+        {"es": "Tengo entendido que sí se puede. No me cabe la menor duda.", "ar": "على حد علمي ينفع. مفيش عندي أي شك."}
+      ],
+      "vocab": [
+        {"id": "u3l5-1", "es": "no me cabe la menor duda", "ar": "مفيش عندي أي شك", "hint": "نو مي كابي لا مينور دودا", "exampleEs": "No me cabe la menor duda de que va a funcionar.", "exampleAr": "مفيش عندي أي شك إنه هينجح.", "note": "تأكيد قوي، وبعدها de que + subjuntivo غالبًا: de que funcione."},
+        {"id": "u3l5-2", "es": "tengo entendido que", "ar": "على حد علمي", "hint": "تينغو إنتنديدو كي", "exampleEs": "Tengo entendido que el plazo vence el viernes.", "exampleAr": "على حد علمي، الميعاد بينتهي الجمعة.", "note": "بتقول معلومة سمعتها ومش متأكد منها 100%، وده أسلوب مهني مؤدب."},
+        {"id": "u3l5-3", "es": "te lo dejo en", "ar": "أسيبهولك بـ", "hint": "تي لو ديخو إن", "exampleEs": "Te lo dejo en dos mil.", "exampleAr": "أسيبهولك بألفين.", "note": "أسلوب تفاوض شائع في الأسواق والمحلات، وبيتقال بعد ما تسمع السعر."},
+        {"id": "u3l5-4", "es": "no te prometo nada", "ar": "مش بوعدك بحاجة", "hint": "نو تي بروميتو نادا", "exampleEs": "No te prometo nada, pero lo intento.", "exampleAr": "مش بوعدك بحاجة، بس هحاول.", "note": "بتخفف التوقعات، وبتنفع قبل ما تدّي كلمة."},
+        {"id": "u3l5-5", "es": "está de más decir", "ar": "مش محتاج أقول", "hint": "إستا دي ماس ديسير", "exampleEs": "Está de más decir que cuentas conmigo.", "exampleAr": "مش محتاج أقول إنك تقدر تعتمد عليّا.", "note": "بتأكد حاجة واضحة أصلًا، وبتستخدم في الكلام الرسمي والودي."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: على حد علمي، الميعاد بينتهي الجمعة", "answer": "tengo entendido que el plazo vence el viernes", "accepted": ["tengo entendido que el plazo vence el viernes", "tengo entendido que el plazo termina el viernes"], "explanationAr": "tengo entendido que بتقدّم المعلومة كمعلومة سمعتها، وبعدها indicativo: vence."}
     }
   ]
 }
