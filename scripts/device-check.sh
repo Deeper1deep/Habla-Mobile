@@ -43,6 +43,11 @@ adb shell wm size 1600x2560 && adb shell wm density 320
 run tourAllDestinations large
 adb shell wm size reset && adb shell wm density reset
 
+# Cold start, to see the splash screen.
+adb shell am force-stop com.deeper.habla
+adb shell am start -n com.deeper.habla/.app.MainActivity >/dev/null && sleep 0.4
+adb exec-out screencap -p > shots/splash.png
+
 # Launcher icon as the system masks it, and the splash screen.
 adb shell input keyevent KEYCODE_HOME && sleep 2
 adb shell input swipe 500 1800 500 400 300 && sleep 2

@@ -31,7 +31,7 @@
     <string name="retry">جرّب تاني</string>
     <string name="back">رجوع</string>
     <string name="lesson_title">الدرس الحالي</string>
-    <string name="exercise_progress">%1$s / %2$s</string>
+    <string name="exercise_progress">%1$s من %2$s</string>
     <string name="check_answer">اتأكد</string>
     <string name="next">التالي</string>
     <string name="retry_once">حاول مرة كمان</string>

@@ -132,6 +132,8 @@ class AppFlowTest {
     fun tourAllDestinations() {
         waitFor("مستواك الحالي")
         shot("today")
+        rule.onNode(hasText("أسبوعك")).performScrollTo()
+        shot("today_week")
         tab("مفرداتي")
         waitFor("buenos días")
         shot("words")

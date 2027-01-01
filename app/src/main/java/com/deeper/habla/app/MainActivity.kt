@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -31,11 +32,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.deeper.habla.R
@@ -110,40 +113,46 @@ private fun HablaApp(app: HablaApplication) {
         containerColor = MaterialTheme.colorScheme.background,
         bottomBar = { if (session == NO_SESSION) BottomBar(tab) { tab = it } },
     ) { insets ->
-        Box(Modifier.fillMaxSize().padding(insets).imePadding()) {
-            if (session != NO_SESSION) {
-                val lessonId = session.takeIf { it != REVIEW_SESSION }
-                val viewModel: SessionViewModel = viewModel(
-                    key = "session-$sessionNumber",
-                    factory = SessionViewModel.factory(app.learningRepository, lessonId),
-                )
-                SessionRoute(
-                    viewModel = viewModel,
-                    reviewOnly = lessonId == null,
-                    onPlayAudio = { app.audioPlayer.playPlaceholder() },
-                    onFinish = { session = NO_SESSION },
-                )
-            } else {
-                Crossfade(targetState = tab, animationSpec = tween(180), label = "tab") { current ->
-                    tabState.SaveableStateProvider(current) {
-                        when (current) {
-                            Tab.TODAY -> {
-                                val viewModel: TodayViewModel = viewModel(
-                                    factory = TodayViewModel.factory(app.learningRepository),
-                                )
-                                TodayRoute(
-                                    viewModel = viewModel,
-                                    settings = app.settingsRepository,
-                                    onStartSession = { open(it) },
-                                    onStartReview = { open(REVIEW_SESSION) },
-                                )
-                            }
-                            Tab.WORDS -> VocabularyScreen(app.learningRepository) {
-                                app.audioPlayer.playPlaceholder()
-                            }
-                            Tab.PROGRESS -> ProgressScreen(app.learningRepository)
-                            Tab.SETTINGS -> SettingsScreen(app.settingsRepository) {
-                                app.audioPlayer.playPlaceholder()
+        Box(
+            Modifier.fillMaxSize().padding(insets).imePadding(),
+            contentAlignment = Alignment.TopCenter,
+        ) {
+            // Tablets and landscape keep a comfortable reading width.
+            Box(Modifier.widthIn(max = 600.dp).fillMaxSize()) {
+                if (session != NO_SESSION) {
+                    val lessonId = session.takeIf { it != REVIEW_SESSION }
+                    val viewModel: SessionViewModel = viewModel(
+                        key = "session-$sessionNumber",
+                        factory = SessionViewModel.factory(app.learningRepository, lessonId),
+                    )
+                    SessionRoute(
+                        viewModel = viewModel,
+                        reviewOnly = lessonId == null,
+                        onPlayAudio = { app.audioPlayer.playPlaceholder() },
+                        onFinish = { session = NO_SESSION },
+                    )
+                } else {
+                    Crossfade(targetState = tab, animationSpec = tween(180), label = "tab") { current ->
+                        tabState.SaveableStateProvider(current) {
+                            when (current) {
+                                Tab.TODAY -> {
+                                    val viewModel: TodayViewModel = viewModel(
+                                        factory = TodayViewModel.factory(app.learningRepository),
+                                    )
+                                    TodayRoute(
+                                        viewModel = viewModel,
+                                        settings = app.settingsRepository,
+                                        onStartSession = { open(it) },
+                                        onStartReview = { open(REVIEW_SESSION) },
+                                    )
+                                }
+                                Tab.WORDS -> VocabularyScreen(app.learningRepository) {
+                                    app.audioPlayer.playPlaceholder()
+                                }
+                                Tab.PROGRESS -> ProgressScreen(app.learningRepository)
+                                Tab.SETTINGS -> SettingsScreen(app.settingsRepository) {
+                                    app.audioPlayer.playPlaceholder()
+                                }
                             }
                         }
                     }

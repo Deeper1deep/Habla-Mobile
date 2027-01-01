@@ -6,7 +6,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -20,15 +19,18 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -113,6 +115,13 @@ private fun Ready(
         minutes = lesson?.estimatedMinutes,
     )
     if (lesson != null) {
+        PrimaryButton(
+            text = stringResource(
+                if (summary.unfinishedSession) R.string.resume_session else R.string.start_session,
+            ),
+            onClick = { onStartSession(lesson.id) },
+            icon = R.drawable.ic_play,
+        )
         HablaCard {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 LevelBadge(lesson.level)
@@ -138,13 +147,6 @@ private fun Ready(
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
-        PrimaryButton(
-            text = stringResource(
-                if (summary.unfinishedSession) R.string.resume_session else R.string.start_session,
-            ),
-            onClick = { onStartSession(lesson.id) },
-            icon = R.drawable.ic_play,
-        )
     }
     if (goalEnabled) {
         val done = (summary.week.lastOrNull()?.sessions ?: 0) > 0
@@ -182,25 +184,28 @@ private fun Ready(
 
 @Composable
 private fun Hero(title: String?, objective: String?, minutes: Int?) {
-    Surface(
-        shape = RoundedCornerShape(HablaSpacing.cardRadius),
-        color = MaterialTheme.colorScheme.surface,
-        modifier = Modifier.fillMaxWidth(),
+    val ivory = Color(0xFFF7F1E6)
+    val scrim = Color(0xFF0B3028)
+    Box(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(HablaSpacing.cardRadius)),
     ) {
-        Column {
-            Image(
-                painterResource(R.drawable.ill_town),
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
-                modifier = Modifier.fillMaxWidth().aspectRatio(2.4f),
-            )
+        Image(
+            painterResource(R.drawable.ill_town),
+            contentDescription = null,
+            contentScale = ContentScale.Crop,
+            modifier = Modifier.matchParentSize(),
+        )
+        CompositionLocalProvider(LocalContentColor provides ivory) {
             Column(
-                Modifier.padding(HablaSpacing.lg),
+                // The top padding leaves the town visible above the text.
+                Modifier.fillMaxWidth()
+                    .background(Brush.verticalGradient(0f to Color.Transparent, 0.5f to scrim.copy(alpha = 0.88f), 1f to scrim))
+                    .padding(start = HablaSpacing.lg, end = HablaSpacing.lg, top = 72.dp, bottom = HablaSpacing.lg),
                 verticalArrangement = Arrangement.spacedBy(HablaSpacing.xs),
             ) {
                 if (title != null) {
                     Text(stringResource(R.string.hero_title), style = MaterialTheme.typography.labelLarge)
-                    Text(title, style = MaterialTheme.typography.titleLarge)
+                    Text(title, style = MaterialTheme.typography.headlineMedium)
                     Text(objective.orEmpty(), style = MaterialTheme.typography.bodyMedium)
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Icon(painterResource(R.drawable.ic_clock), null, Modifier.size(20.dp))

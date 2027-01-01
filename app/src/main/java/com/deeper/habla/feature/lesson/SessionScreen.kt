@@ -232,7 +232,7 @@ private fun ActiveExercise(
             }
             HablaCard {
                 Text(stringResource(R.string.example_label), style = MaterialTheme.typography.labelLarge)
-                SpanishText(item.exampleSpanish, Modifier.fillMaxWidth())
+                SpanishText(item.exampleSpanish, Modifier.fillMaxWidth(), textAlign = TextAlign.Right)
                 Text(item.exampleArabic, style = MaterialTheme.typography.bodyLarge)
             }
         }
@@ -298,9 +298,7 @@ private fun OptionRow(
 ) {
     val answered = content.feedback != Feedback.NONE
     val selected = content.selectedOption == option
-    // After a wrong first try the right option stays hidden until the retry is used.
-    val reveal = answered && option == exercise.expectedAnswer &&
-        (content.feedback == Feedback.CORRECT || content.retried)
+    val reveal = answered && option == exercise.expectedAnswer
     val wrong = answered && selected && option != exercise.expectedAnswer
     val colors = MaterialTheme.colorScheme
     Surface(

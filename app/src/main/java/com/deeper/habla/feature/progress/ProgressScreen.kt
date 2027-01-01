@@ -50,7 +50,7 @@ fun ProgressScreen(repository: LearningRepository) {
     ) {
         ScreenTitle(stringResource(R.string.progress_title))
         HablaCard {
-            StatRow(stringResource(R.string.progress_lessons), "$done / ${lessons.size}")
+            StatRow(stringResource(R.string.progress_lessons), stringResource(R.string.exercise_progress, done.toString(), lessons.size.toString()))
             HablaProgressBar(done.toFloat() / lessons.size.coerceAtLeast(1))
             StatRow(stringResource(R.string.progress_sessions), sessions.size.toString())
             StatRow(stringResource(R.string.progress_listening), sessions.sumOf { it.listeningCompleted }.toString())

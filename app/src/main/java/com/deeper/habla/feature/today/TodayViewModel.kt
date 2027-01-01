@@ -23,8 +23,6 @@ class TodayViewModel(private val repository: LearningRepository) : ViewModel() {
     private val _state = MutableStateFlow(TodayUiState())
     val state: StateFlow<TodayUiState> = _state.asStateFlow()
 
-    init { load() }
-
     fun load() {
         viewModelScope.launch {
             // Keep the last content on screen while refreshing after a session.
