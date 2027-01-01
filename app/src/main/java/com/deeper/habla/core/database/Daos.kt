@@ -9,10 +9,10 @@ import kotlinx.coroutines.flow.Flow
 
 @Dao
 interface ContentDao {
-    @Query("SELECT * FROM lessons ORDER BY lessonIndex ASC")
+    @Query("SELECT * FROM lessons ORDER BY level ASC, unitIndex ASC, lessonIndex ASC")
     fun observeLessons(): Flow<List<LessonEntity>>
 
-    @Query("SELECT * FROM lessons ORDER BY lessonIndex ASC")
+    @Query("SELECT * FROM lessons ORDER BY level ASC, unitIndex ASC, lessonIndex ASC")
     suspend fun lessons(): List<LessonEntity>
 
     @Query("SELECT * FROM content_items WHERE lessonId = :lessonId")
@@ -118,3 +118,4 @@ interface ProgressDao {
 }
 
 data class StateCount(val state: String, val count: Int)
+
