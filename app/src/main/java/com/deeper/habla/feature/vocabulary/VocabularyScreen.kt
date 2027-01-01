@@ -51,7 +51,7 @@ fun WordGroup.label(): Int = when (this) {
 }
 
 @Composable
-fun VocabularyScreen(repository: LearningRepository, onPlayAudio: () -> Boolean) {
+fun VocabularyScreen(repository: LearningRepository, onPlayAudio: (String) -> Boolean) {
     val itemsFlow = remember { repository.observeItems() }
     val statesFlow = remember { repository.observeReviewStates() }
     val items by itemsFlow.collectAsStateWithLifecycle(initialValue = emptyList())
@@ -79,18 +79,11 @@ fun VocabularyScreen(repository: LearningRepository, onPlayAudio: () -> Boolean)
         }
         if (shown.isEmpty()) item { Text(stringResource(R.string.words_empty)) }
         items(shown, key = { it.id }) { WordCard(it, byId[it.id], onPlayAudio) }
-        item {
-            Text(
-                stringResource(R.string.audio_placeholder_note),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
     }
 }
 
 @Composable
-private fun WordCard(item: ContentItemEntity, state: ReviewStateEntity?, onPlayAudio: () -> Boolean) {
+private fun WordCard(item: ContentItemEntity, state: ReviewStateEntity?, onPlayAudio: (String) -> Boolean) {
     val group = wordGroup(state?.state)
     HablaCard {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -101,7 +94,7 @@ private fun WordCard(item: ContentItemEntity, state: ReviewStateEntity?, onPlayA
                 )
                 Text(item.arabicMeaning, style = MaterialTheme.typography.titleMedium)
             }
-            AudioButton(onPlayAudio, size = 48.dp)
+            AudioButton(onPlay = { onPlayAudio(item.id) }, size = 48.dp)
         }
         SpanishText(item.exampleSpanish, Modifier.fillMaxWidth(), textAlign = TextAlign.Right)
         Text(
@@ -146,3 +139,4 @@ private fun StateChip(group: WordGroup) {
         )
     }
 }
+
