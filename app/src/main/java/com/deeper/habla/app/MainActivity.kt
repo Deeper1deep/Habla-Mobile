@@ -149,7 +149,7 @@ private fun HablaApp(app: HablaApplication) {
                                         onStartReview = { open(REVIEW_SESSION) },
                                     )
                                 }
-                                Tab.COURSE -> CourseScreen(app.learningRepository) { open(it) }
+                                Tab.COURSE -> CourseScreen(app.learningRepository, onOpenLesson = { open(it) })
                                 Tab.WORDS -> VocabularyScreen(app.learningRepository) {
                                     app.audioPlayer.playPlaceholder()
                                 }
