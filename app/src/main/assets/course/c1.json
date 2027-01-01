@@ -331,7 +331,7 @@
         {"id": "u3l4-4", "es": "encima", "ar": "وفوق ده", "hint": "إنسيما", "exampleEs": "Llegó tarde y encima se enojó.", "exampleAr": "اتأخر وفوق ده اتعصب.", "note": "بتضيف حاجة سلبية زيادة، وبتدّي نبرة شكوى."},
         {"id": "u3l4-5", "es": "total", "ar": "في الآخر", "hint": "توتال", "exampleEs": "Total, no fuimos y nadie notó nada.", "exampleAr": "في الآخر ما رحناش وحدش خد باله.", "note": "في الكلام معناها في الآخر أو خلاص، وبتقفل الموضوع."}
       ],
-      "production": {"promptAr": "اكتب بالإسباني: اتأخر وفوق ده اتعصب", "answer": "llego tarde y encima se enojo", "accepted": ["llegó tarde y encima se enojó", "llego tarde y encima se enojo"], "explanationAr": "encima معناها وفوق ده، وبتيجي بعد y عشان تضيف الحاجة السلبية التانية."}
+      "production": {"promptAr": "اكتب بالإسباني: اتأخر وفوق ده اتعصب", "answer": "llegó tarde y encima se enojó", "accepted": ["llegó tarde y encima se enojó", "llego tarde y encima se enojo"], "explanationAr": "encima معناها وفوق ده، وبتيجي بعد y عشان تضيف الحاجة السلبية التانية."}
     },
     {
       "id": "c1-u3-l5",
@@ -416,7 +416,7 @@
         {"id": "u4l3-4", "es": "supuestamente", "ar": "من المفروض", "hint": "سوبويستامنتي", "exampleEs": "Supuestamente llegaba a las nueve.", "exampleAr": "من المفروض كان هيوصل الساعة تسعة.", "note": "بتستخدم لما الكلام منقول ومش متأكد منه، وبتدّي نبرة شك خفيفة."},
         {"id": "u4l3-5", "es": "de acuerdo con", "ar": "وفقًا لـ", "hint": "دي أكويردو كون", "exampleEs": "De acuerdo con la empresa, no hubo despidos.", "exampleAr": "وفقًا للشركة، مفيش تسريحات.", "note": "زي según بس أكتر رسمية، وبتنفع في التقرير والإيميل."}
       ],
-      "production": {"promptAr": "اكتب بالإسباني: حسب التقرير، المبيعات قلت", "answer": "segun el informe las ventas bajaron", "accepted": ["según el informe, las ventas bajaron", "segun el informe las ventas bajaron"], "explanationAr": "según + المصدر، وبعدها الجملة عادي في الماضي: bajaron."}
+      "production": {"promptAr": "اكتب بالإسباني: حسب التقرير، المبيعات قلت", "answer": "según el informe, las ventas bajaron", "accepted": ["según el informe, las ventas bajaron", "segun el informe las ventas bajaron"], "explanationAr": "según + المصدر، وبعدها الجملة عادي في الماضي: bajaron."}
     },
     {
       "id": "c1-u4-l4",
@@ -465,7 +465,7 @@
         {"id": "u4l5-4", "es": "de ninguna manera", "ar": "مستحيل", "hint": "دي نينغونا مانيرا", "exampleEs": "De ninguna manera aceptaría esas condiciones.", "exampleAr": "مستحيل أقبل الشروط دي.", "note": "رفض قوي. في الجدل المهني استخدمها لما تكون جد، لأنها بتقفل الباب."},
         {"id": "u4l5-5", "es": "en todo caso", "ar": "على أي حال", "hint": "إن تودو كاسو", "exampleEs": "En todo caso, necesitamos más datos.", "exampleAr": "على أي حال، محتاجين بيانات أكتر.", "note": "بتلفت النقاش لنقطة تانية أو بتقلل أهمية الاعتراض اللي قبله."}
       ],
-      "production": {"promptAr": "اكتب بالإسباني: أنا مش متفق مع الاستنتاج ده", "answer": "no comparto esa conclusion", "accepted": ["no comparto esa conclusión", "no comparto esa conclusion"], "explanationAr": "no comparto معناها مش متفق، وبعدها المفعول على طول: esa conclusión."}
+      "production": {"promptAr": "اكتب بالإسباني: أنا مش متفق مع الاستنتاج ده", "answer": "no comparto esa conclusión", "accepted": ["no comparto esa conclusión", "no comparto esa conclusion"], "explanationAr": "no comparto معناها مش متفق، وبعدها المفعول على طول: esa conclusión."}
     }
   ]
 }
