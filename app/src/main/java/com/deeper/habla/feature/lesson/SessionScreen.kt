@@ -72,10 +72,11 @@ fun SessionRoute(
     reviewOnly: Boolean,
     onPlayAudio: () -> Boolean,
     onPlayItem: (String) -> Boolean = { onPlayAudio() },
+    hasAudio: (String) -> Boolean = { false },
     onFinish: () -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
-    SessionScreen(state, reviewOnly, viewModel, onPlayAudio, onPlayItem, onFinish)
+    SessionScreen(state, reviewOnly, viewModel, onPlayAudio, onPlayItem, hasAudio, onFinish)
 }
 
 @Composable
@@ -85,6 +86,7 @@ fun SessionScreen(
     viewModel: SessionViewModel,
     onPlayAudio: () -> Boolean,
     onPlayItem: (String) -> Boolean = { onPlayAudio() },
+    hasAudio: (String) -> Boolean = { false },
     onFinish: () -> Unit,
 ) {
     val content = state.content
@@ -113,7 +115,7 @@ fun SessionScreen(
                 PrimaryButton(stringResource(R.string.back), onFinish)
             }
             is SessionContent.Done -> Summary(content.summary, reviewOnly, onFinish)
-            is SessionContent.Active -> ActiveExercise(content, viewModel, onPlayItem)
+            is SessionContent.Active -> ActiveExercise(content, viewModel, onPlayItem, hasAudio)
         }
     }
 }
@@ -169,6 +171,7 @@ private fun ActiveExercise(
     content: SessionContent.Active,
     viewModel: SessionViewModel,
     onPlayAudio: (String) -> Boolean,
+    hasAudio: (String) -> Boolean,
 ) {
     val exercise = content.exercises[content.index]
     val item = content.items[exercise.itemId]
@@ -213,12 +216,14 @@ private fun ActiveExercise(
     if (exercise.audioAssetId != null && (!typed || answered)) {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
             key(exercise.id) { AudioButton(onPlay = { onPlayAudio(exercise.itemId) }) }
-            Text(
-                stringResource(R.string.audio_placeholder_note),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = TextAlign.Center,
-            )
+            if (!hasAudio(exercise.itemId)) {
+                Text(
+                    stringResource(R.string.audio_placeholder_note),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center,
+                )
+            }
         }
     }
 
@@ -374,5 +379,6 @@ private fun FeedbackBlock(
     }
     PrimaryButton(stringResource(R.string.next), viewModel::next)
 }
+
 
 
