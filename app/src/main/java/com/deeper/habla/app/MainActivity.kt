@@ -129,6 +129,7 @@ private fun HablaApp(app: HablaApplication) {
                         viewModel = viewModel,
                         reviewOnly = lessonId == null,
                         onPlayAudio = { app.audioPlayer.playPlaceholder() },
+                        onPlayItem = { app.audioPlayer.play(it) },
                         onFinish = { session = NO_SESSION },
                     )
                 } else {
@@ -182,3 +183,4 @@ private fun BottomBar(selected: Tab, onSelect: (Tab) -> Unit) {
         }
     }
 }
+
