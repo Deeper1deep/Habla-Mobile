@@ -1,0 +1,592 @@
+{
+  "level": "C1",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "c1-u1-l1",
+      "unit": 1,
+      "index": 1,
+      "titleAr": "المشاعر والأحكام",
+      "objectiveAr": "تعبّر عن إحساسك أو حكمك على موقف، وتستخدم subjuntivo صح بعد أفعال المشاعر",
+      "grammarNoteAr": "لما تحكم على حاجة أو تعبّر عن إحساسك (بيضايقني، بيغيظني، خسارة، حلو) وبعدها que وجملة تانية، الفعل التاني بييجي في subjuntivo: Me molesta que lleguen tarde، مش llegan. إنت مش بتوصّف حقيقة، إنت بتقول رأيك فيها، عشان كده الفعل بيخرج من indicativo.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "Oye, ¿supiste lo del cambio de horario?", "ar": "عرفت حاجة تغيير المواعيد؟", "speaker": "Lucía"},
+        {"es": "Sí, y me molesta que nos avisen con un día de anticipación.", "ar": "أيوه، وبيضايقني إنهم يبلغونا قبلها بيوم واحد.", "speaker": "Diego"},
+        {"es": "A mí me da rabia, la verdad. Es una lástima que no nos pregunten nada.", "ar": "بصراحة بيغيظني. خسارة إنهم ما بيسألوش حد فينا.", "speaker": "Lucía"},
+        {"es": "Y lo peor es que no me extraña que lo hagan otra vez.", "ar": "وأسوأ حاجة إن مش غريب إنهم يعملوها تاني.", "speaker": "Diego"},
+        {"es": "Bueno, qué bueno que al menos nos dejaron elegir el turno.", "ar": "طيب، حلو إنهم على الأقل سابونا نختار الشيفت.", "speaker": "Lucía"},
+        {"es": "Sí, ojalá que eso sí se respete.", "ar": "أيوه، يا ريت ده يتنفذ بجد.", "speaker": "Diego"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: إيه اللي بيضايق ديجو؟",
+        "options": ["إنهم يبلغوهم قبلها بيوم واحد", "إن الشغل زاد عليه", "إن المدير سافر", "إنهم غيّروا مكان الشغل"],
+        "answerAr": "إنهم يبلغوهم قبلها بيوم واحد",
+        "explanationAr": "ديجو بيقول me molesta que nos avisen con un día de anticipación، يعني الإبلاغ المتأخر هو اللي مضايقه."
+      },
+      "vocab": [
+        {"id": "u1l1-1", "es": "molestar", "ar": "يضايق", "hint": "موليستار", "exampleEs": "Me molesta que pongan música tan alta.", "exampleAr": "بيضايقني إنهم يحطوا موسيقى عالية كده.", "note": "molestar هنا بمعنى يضايق مش يزعج حد. بعد que بنستخدم subjuntivo دايمًا: pongan مش ponen."},
+        {"id": "u1l1-2", "es": "dar rabia", "ar": "يغيظ", "hint": "دار رابيا", "exampleEs": "Me da rabia que no me hayan avisado.", "exampleAr": "بيغيظني إنهم ما بلغونيش.", "note": "تعبير قوي شوية وبيتقال بين أصحاب. لاحظ hayan avisado: subjuntivo في الماضي لأن الإبلاغ كان المفروض يحصل قبله."},
+        {"id": "u1l1-3", "es": "ser una lástima", "ar": "خسارة", "hint": "سير أونا لاستيما", "exampleEs": "Es una lástima que te vayas tan pronto.", "exampleAr": "خسارة إنك ماشي بدري كده.", "note": "لما بتعلّق على حاجة ضايعة، الفعل بعد que بيبقى subjuntivo: te vayas مش te vas."},
+        {"id": "u1l1-4", "es": "qué bueno que", "ar": "حلو إن", "hint": "كي بوينو كي", "exampleEs": "Qué bueno que pudiste venir.", "exampleAr": "حلو إنك عرفت تيجي.", "note": "هنا pudiste في indicativo لأنها حقيقة حصلت خلاص. لو بتتمنى حاجة لسه ما حصلتش: Qué bueno que puedas venir."},
+        {"id": "u1l1-5", "es": "no me extraña que", "ar": "مش غريب إن", "hint": "نو مي إكسترانيا كي", "exampleEs": "No me extraña que esté enojado.", "exampleAr": "مش غريب إنه متعصب.", "note": "enojado هي الكلمة المعتادة في أمريكا اللاتينية، وmolesto تنفع كمان. الفعل بعد que في subjuntivo: esté."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: بيضايقني إنهم يشتغلوا من غير خطة", "answer": "me molesta que trabajen sin plan", "accepted": ["me molesta que trabajen sin un plan"], "explanationAr": "بعد me molesta que الفعل بيبقى subjuntivo: trabajen مش trabajan. وكلمة plan تنفع لوحدها أو مع un."}
+    },
+    {
+      "id": "c1-u1-l2",
+      "unit": 1,
+      "index": 2,
+      "titleAr": "الافتراض والأدب",
+      "objectiveAr": "تتكلم عن حاجة مش حقيقية أو مستبعدة، وتطلب طلب مؤدب بـ subjuntivo",
+      "grammarNoteAr": "Imperfecto de subjuntivo بيتستخدم في حالتين كبار. الأولى: افتراض مش واقع، زي Si tuviera dinero, viajaría (لو كان معايا فلوس كنت سافرت)، وممنوع تقول si tendría. التانية: تأدب في الطلب، زي Quisiera preguntarte algo أو ¿Podrías ayudarme? الصيغتين tuviera/tuviese وquisiera/quisiese الاتنين صح، بس tuviera أشيع في أمريكا اللاتينية.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Y si nos fuéramos a la costa este fin de semana?", "ar": "إيه رأيك لو رحنا الساحل الويك إند ده؟", "speaker": "Marta"},
+        {"es": "Ojalá pudiera. Este mes no me alcanza.", "ar": "يا ريت أقدر. الشهر ده مش مكفّيني.", "speaker": "Iván"},
+        {"es": "Si tuvieras un poco más, ¿irías?", "ar": "لو كان معاك شوية زيادة، كنت هتروح؟", "speaker": "Marta"},
+        {"es": "Claro, iría aunque fuera solo un día. Pero no quiero pedir prestado.", "ar": "طبعًا، كنت هروح حتى لو يوم واحد. بس مش عايز أستلف.", "speaker": "Iván"},
+        {"es": "Bueno, ¿y si hiciéramos algo cerca, como si estuviéramos de viaje?", "ar": "طيب إيه رأيك نعمل حاجة قريبة، كأننا مسافرين؟", "speaker": "Marta"},
+        {"es": "Me gusta la idea. Quisiera tener tu optimismo.", "ar": "الفكرة عجبتني. كنت عايز أخد منك التفاؤل ده.", "speaker": "Iván"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: إيه اللي مانع إيفان من السفر؟",
+        "options": ["إن معاهوش فلوس كفاية الشهر ده", "إنه مش لاقي حد يسافر معاه", "إن شغله رافض الإجازة", "إنه خايف من الطيارة"],
+        "answerAr": "إن معاهوش فلوس كفاية الشهر ده",
+        "explanationAr": "إيفان بيقول este mes no me alcanza، يعني الفلوس مش مكفّياه الشهر ده، وبيقول كمان إنه مش عايز يستلف."
+      },
+      "vocab": [
+        {"id": "u1l2-1", "es": "si tuviera", "ar": "لو كان عندي", "hint": "سي توفييرا", "exampleEs": "Si tuviera tiempo, estudiaría más.", "exampleAr": "لو كان عندي وقت كنت ذاكرت أكتر.", "note": "بعد si في الافتراض المستحيل بنستخدم imperfecto de subjuntivo، والجواب بـ conditional: estudiaría مش estudiaré."},
+        {"id": "u1l2-2", "es": "quisiera", "ar": "كنت عايز", "hint": "كيسييرا", "exampleEs": "Quisiera preguntarte una cosa.", "exampleAr": "كنت عايز أسألك حاجة.", "note": "quisiera ألطف بكتير من quiero في الطلبات، وبتنفع مع حد غريب أو مع المدير."},
+        {"id": "u1l2-3", "es": "ojalá pudiera", "ar": "يا ريت أقدر", "hint": "أوخالا بودييرا", "exampleEs": "Ojalá pudiera quedarme un poco más.", "exampleAr": "يا ريت أقدر أقعد شوية كمان.", "note": "ojalá بياخد subjuntivo. لو الأمل قريب وممكن: Ojalá pueda. لو بعيد أو مستبعد: Ojalá pudiera."},
+        {"id": "u1l2-4", "es": "como si fuera", "ar": "كأنه", "hint": "كومو سي فويرا", "exampleEs": "Habla como si fuera el jefe.", "exampleAr": "بيتكلم كأنه المدير.", "note": "como si بياخد imperfecto de subjuntivo دايمًا: fuera، مش es ولا era."},
+        {"id": "u1l2-5", "es": "aunque fuera", "ar": "حتى لو كان", "hint": "أونكي فويرا", "exampleEs": "Iría aunque fuera lejos.", "exampleAr": "كنت هروح حتى لو كان بعيد.", "note": "aunque مع indicativo = حقيقة مسلّم بيها. aunque مع subjuntivo = افتراض أو حاجة مش مؤكدة."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: لو كان عندي وقت كنت سافرت", "answer": "si tuviera tiempo viajaría", "accepted": ["si tuviera tiempo yo viajaría", "si tuviera tiempo viajaría más"], "explanationAr": "بعد si بنقول tuviera مش tenía ولا tendría، والجواب بياخد conditional: viajaría."}
+    },
+    {
+      "id": "c1-u1-l3",
+      "unit": 1,
+      "index": 3,
+      "titleAr": "الوقت والشرط والتنازل",
+      "objectiveAr": "تستخدم subjuntivo بعد أدوات الوقت والشرط اللي بتتكلم عن حاجة لسه ما حصلتش",
+      "grammarNoteAr": "أدوات زي a menos que (إلا إذا)، antes de que (قبل ما)، en cuanto (أول ما)، por más que (مهما) بتاخد subjuntivo لما الحدث لسه ما حصلش أو مش مضمون: En cuanto llegues, avísame. لو الحدث عادة أو حصل في الماضي، بترجع لـ indicativo: Siempre hablamos hasta que llega el bus. القاعدة مش في الأداة نفسها، القاعدة في هل الحدث حقيقة واقعة ولا لسه.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Puedo salir cuando termine la tarea?", "ar": "أقدر أنزل أول ما أخلّص الواجب؟", "speaker": "Hijo"},
+        {"es": "Sí, pero antes de que salgas, ordena tu cuarto.", "ar": "أيوه، بس قبل ما تنزل رتّب أوضتك.", "speaker": "Mamá"},
+        {"es": "Listo. Voy a casa de Andrés, a menos que él tenga otro plan.", "ar": "تمام. أنا رايح عند أندريس، إلا إذا كان عنده خطة تانية.", "speaker": "Hijo"},
+        {"es": "Está bien. En cuanto llegues, me escribes.", "ar": "ماشي. أول ما توصل، ابعتلي.", "speaker": "Mamá"},
+        {"es": "Sí, mamá. No me voy a demorar.", "ar": "حاضر يا ماما. مش هتأخر.", "speaker": "Hijo"},
+        {"es": "Por más que digas eso, siempre vuelves tarde.", "ar": "مهما تقول كده، إنت دايمًا بترجع متأخر.", "speaker": "Mamá"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: الأم طلبت منه إيه قبل ما ينزل؟",
+        "options": ["إنه يرتّب أوضته", "إنه ياكل الأول", "إنه يكلّم أبوه", "إنه يخلّص الرياضة"],
+        "answerAr": "إنه يرتّب أوضته",
+        "explanationAr": "الأم قالت antes de que salgas, ordena tu cuarto، يعني ترتيب الأوضة قبل الخروج."
+      },
+      "vocab": [
+        {"id": "u1l3-1", "es": "a menos que", "ar": "إلا إذا", "hint": "أ مينوس كي", "exampleEs": "Voy a ir a menos que llueva.", "exampleAr": "هروح إلا إذا شتّت.", "note": "a menos que بياخد subjuntivo على طول: llueva مش llueve، حتى لو بتتكلم عن المستقبل."},
+        {"id": "u1l3-2", "es": "antes de que", "ar": "قبل ما", "hint": "أنتيس دي كي", "exampleEs": "Termínalo antes de que se enoje.", "exampleAr": "خلّصه قبل ما يتعصب.", "note": "قبل ما + subjuntivo لما الفاعل مختلف. لو نفس الفاعل: antes de salir، من غير que."},
+        {"id": "u1l3-3", "es": "por más que", "ar": "مهما", "hint": "بور ماس كي", "exampleEs": "Por más que lo intento, no me sale.", "exampleAr": "مهما حاولت، مش بتظبط معايا.", "note": "por más que + subjuntivo بيدي إحساس بالمحاولة المتكررة اللي مش بتوصل لحاجة."},
+        {"id": "u1l3-4", "es": "en cuanto", "ar": "أول ما", "hint": "إن كوانتو", "exampleEs": "En cuanto llegues, avísame.", "exampleAr": "أول ما توصل، بلغني.", "note": "en cuanto عن المستقبل + subjuntivo: llegues. عن الماضي indicativo: En cuanto llegó, salimos."},
+        {"id": "u1l3-5", "es": "hasta que no", "ar": "لحد ما", "hint": "أستا كي نو", "exampleEs": "No me voy hasta que no me lo digas.", "exampleAr": "مش ماشي لحد ما تقولي.", "note": "الـ no الزيادة دي شائعة في أمريكا اللاتينية وبتأكد النفي، مش بتنفيه."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: هروح إلا إذا شتّت", "answer": "voy a ir a menos que llueva", "accepted": ["iré a menos que llueva", "voy a ir a menos que llueva mucho"], "explanationAr": "a menos que بياخد subjuntivo: llueva. وvoy a ir أو iré الاتنين ينفعوا للمستقبل."}
+    },
+    {
+      "id": "c1-u1-l4",
+      "unit": 1,
+      "index": 4,
+      "titleAr": "ترتيب الأزمنة",
+      "objectiveAr": "تظبط الزمن بين الجملة الرئيسية والجملة اللي بعد que",
+      "grammarNoteAr": "القاعدة بسيطة: الفعل الرئيسي في المضارع أو المستقبل ← subjuntivo حاضر (No creo que venga). الفعل الرئيسي في الماضي ← subjuntivo ماضي (Esperaba que vinieras). ولو الحاجة اللي بعد que خلصت قبل الكلام، بناخد perfecto: No creo que haya llegado، أو Dudaba que hubiera llegado. الغلط الشائع إنك تسيب الزمنين مش متناسقين: Esperaba que vengas غلط.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Por qué no viniste ayer? Te esperaba.", "ar": "ما جيتش أمس ليه؟ كنت مستنياك.", "speaker": "Sofía"},
+        {"es": "No era que no quisiera ir, es que se me complicó el día.", "ar": "مش إني ما كنتش عايز أجي، المشكلة إن يومي اتلغبط.", "speaker": "Raúl"},
+        {"es": "Bueno, me hubiera gustado que me avisaras.", "ar": "طيب، كان نفسي كنت بلغتني.", "speaker": "Sofía"},
+        {"es": "Tienes razón. No creo que haya sido la mejor forma de manejarlo.", "ar": "معاكي حق. مش مصدق إن ده كان أحسن طريقة أتعامل بيها.", "speaker": "Raúl"},
+        {"es": "Dudo que hayas tenido otra opción, la verdad.", "ar": "أشك إنه كان عندك اختيار تاني بصراحة.", "speaker": "Sofía"},
+        {"es": "Igual, la próxima te escribo temprano.", "ar": "برضو، المرة الجاية هكتبلك بدري.", "speaker": "Raúl"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: ليه راؤول ما حضرش الاجتماع؟",
+        "options": ["إن يومه اتلغبط", "إنه كان عيان", "إنه نسي الميعاد", "إنه كان مسافر"],
+        "answerAr": "إن يومه اتلغبط",
+        "explanationAr": "راؤول بيقول es que se me complicó el día، يعني يومه اتلغبط، وبينفي إنه ما كانش عايز."
+      },
+      "vocab": [
+        {"id": "u1l4-1", "es": "no creo que haya sido", "ar": "مش مصدق إنه كان", "hint": "نو كريو كي أيا سيدو", "exampleEs": "No creo que haya sido culpa de ella.", "exampleAr": "مش مصدق إنه كان غلطها.", "note": "haya sido = subjuntivo perfecto، لحاجة خلصت قبل الكلام. ولو الفعل الرئيسي كان في الماضي: No creía que hubiera sido."},
+        {"id": "u1l4-2", "es": "esperaba que vinieras", "ar": "كنت مستني إنك تيجي", "hint": "إسبيرابا كي فينييراس", "exampleEs": "Esperaba que vinieras a la reunión.", "exampleAr": "كنت مستني إنك تيجي الاجتماع.", "note": "الفعل الرئيسي ماضي، فالتاني imperfecto de subjuntivo: vinieras مش vengas."},
+        {"id": "u1l4-3", "es": "me hubiera gustado que", "ar": "كان نفسي", "hint": "مي أوبييرا غوستادو كي", "exampleEs": "Me hubiera gustado que me avisaras.", "exampleAr": "كان نفسي كنت بلغتني.", "note": "صيغة بتعبّر عن أسف على حاجة ما حصلتش. بعدها imperfecto de subjuntivo: avisaras."},
+        {"id": "u1l4-4", "es": "dudo que haya terminado", "ar": "أشك إنه خلّص", "hint": "دودو كي أيا تيرمينادو", "exampleEs": "Dudo que haya terminado a esta hora.", "exampleAr": "أشك إنه يكون خلّص في الوقت ده.", "note": "dudar + que + subjuntivo، وهنا perfecto لأن الخلاص حصل قبل دلوقتي."},
+        {"id": "u1l4-5", "es": "no era que no quisiera", "ar": "مش إني ما كنتش عايز", "hint": "نو إيرا كي نو كيسييرا", "exampleEs": "No era que no quisiera ir, es que no podía.", "exampleAr": "مش إني ما كنتش عايز أروح، المشكلة إني ما كنتش أقدر.", "note": "تركيبة بتصلّح سوء فهم. الزمنين ماضيين عشان كده quisiera مش quiera."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: كنت مستني إنك تيجي", "answer": "esperaba que vinieras", "accepted": ["yo esperaba que vinieras", "esperaba que tú vinieras"], "explanationAr": "esperaba في الماضي، فالفعل التاني imperfecto de subjuntivo: vinieras مش vengas."}
+    },
+    {
+      "id": "c1-u1-l5",
+      "unit": 1,
+      "index": 5,
+      "titleAr": "Subjuntivo ولا indicativo؟",
+      "objectiveAr": "تفرّق بين الحقيقة والرأي، وتستخدم النفي والتصحيح صح",
+      "grammarNoteAr": "أفعال الرأي زي creer وpensar وparecer بتاخد indicativo في الإيجاب: Creo que viene. وفي النفي بتتحول لـ subjuntivo: No creo que venga. نفس الحكاية مع el hecho de que: لو بتعلّق على الحقيقة بياخد subjuntivo، ولو بتقدّمها كحقيقة معروفة بياخد indicativo. وa pesar de que غالبًا indicativo لأن اللي بعدها حقيقة مسلّم بيها.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "Cada vez que una empresa anuncia que vuelve a la oficina, aparece el mismo debate. No es que el teletrabajo sea malo para todos, ni que la oficina sea siempre mejor: es que se discute como si hubiera una sola respuesta. A pesar de que hay estudios de sobra, la mayoría mide lo que es fácil de medir, no lo que importa. El hecho de que alguien rinda más en casa no significa que todo el equipo rinda igual. Por lo visto, la discusión va a seguir, y quizá eso no sea un problema: discutir es más sano que fingir que ya sabemos la respuesta.", "ar": "كل مرة شركة تعلن إنها راجعة للمكتب، نفس الجدل بيظهر. مش إن الشغل من البيت وحش على الكل، ولا إن المكتب أحسن دايمًا: المشكلة إن الناس بتتناقش كأن فيه إجابة واحدة. ورغم إن فيه دراسات كتير، أغلبها بيقيس اللي سهل قياسه، مش اللي بيفرق فعلًا. كون إن حد بيشتغل أحسن في البيت مش معناه إن الفريق كله بيشتغل زي بعضه. على ما يبدو، النقاش هيكمل، ويمكن ده مش مشكلة: إننا نتناقش أصح من إننا نتظاهر إننا عارفين الإجابة."}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع النص واختار: إيه رأي الكاتب؟",
+        "options": ["إن الجدل نفسه مفيد ومفيش إجابة واحدة", "إن الشغل من البيت أحسن للكل", "إن الشغل من المكتب أحسن للكل", "إن الموضوع مابقاش يستاهل نقاش"],
+        "answerAr": "إن الجدل نفسه مفيد ومفيش إجابة واحدة",
+        "explanationAr": "الكاتب بيقول se discute como si hubiera una sola respuesta، وفي الآخر discutir es más sano que fingir que ya sabemos la respuesta، يعني الجدل نفسه مفيد."
+      },
+      "vocab": [
+        {"id": "u1l5-1", "es": "no es que no quiera", "ar": "مش إني مش عايز", "hint": "نو إس كي نو كييرا", "exampleEs": "No es que no quiera ayudar, es que no tengo tiempo.", "exampleAr": "مش إني مش عايز أساعد، المشكلة إني مش فاضي.", "note": "الصيغة دي بتلطّف الرفض: بتنفي السبب الغلط الأول، وبعدين تقول السبب الحقيقي بـ es que + indicativo."},
+        {"id": "u1l5-2", "es": "el hecho de que", "ar": "كون إن", "hint": "إل إتشو دي كي", "exampleEs": "El hecho de que no contestara me preocupó.", "exampleAr": "كونه ما ردّش قلّقني.", "note": "لما بتعلّق على الحقيقة، اللي بعدها subjuntivo: contestara. لما تقولها كحقيقة معروفة: el hecho de que no contestó."},
+        {"id": "u1l5-3", "es": "a pesar de que", "ar": "رغم إن", "hint": "أ بيسار دي كي", "exampleEs": "A pesar de que estudió, no pasó el examen.", "exampleAr": "رغم إنه ذاكر، ما نجحش في الامتحان.", "note": "غالبًا indicativo لأن اللي بعدها حقيقة مؤكدة. بتتحول لـ subjuntivo لو الحقيقة نفسها مش متأكد منها."},
+        {"id": "u1l5-4", "es": "por lo visto", "ar": "على ما يبدو", "hint": "بور لو فيستو", "exampleEs": "Por lo visto, la reunión se canceló.", "exampleAr": "على ما يبدو، الاجتماع اتلغى.", "note": "بتقولها لما كلامك مبني على اللي سمعته أو شفته، مش على تأكيد رسمي."},
+        {"id": "u1l5-5", "es": "no porque", "ar": "مش عشان", "hint": "نو بوركي", "exampleEs": "No lo hice porque me lo pidieras, sino porque quería.", "exampleAr": "ما عملتوش عشان إنت طلبته، عملته عشان أنا كنت عايز.", "note": "التركيبة بتنفي السبب وتصحّحه بـ sino porque. بعد porque المنفية الفعل ساعات بيبقى subjuntivo."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: مش إني مش عايز، بس مش فاضي", "answer": "no es que no quiera es que no tengo tiempo", "accepted": ["no es que no quiera sino que no tengo tiempo", "no es que no quiera es que no tengo tiempo libre"], "explanationAr": "بعد no es que بنستخدم subjuntivo: quiera، وبعد es que بنرجع للـ indicativo لأنها حقيقة: no tengo tiempo."}
+    },
+    {
+      "id": "c1-u2-l1",
+      "unit": 2,
+      "index": 1,
+      "titleAr": "إنت وحضرتك والفروق الإقليمية",
+      "objectiveAr": "تعرف إمتى تقول tú وإمتى usted وإمتى vos، وتبقى طبيعي في أي بلد",
+      "grammarNoteAr": "في أمريكا اللاتينية ustedes هي الجمع في كل الأحوال، ومش vosotros زي إسبانيا. vos بتستخدم في الأرجنتين وأوروغواي وباراغواي وبعض أمريكا الوسطى، وتصريفها مختلف: vos sos، vos tenés، vos podés. usted مع الغرب والكبار والمواقف الرسمية، وفعلها زي الغائب: usted tiene. الغلط الشائع إن الأجنبي يستخدم tú مع كل الناس؛ في المكسيك وكولومبيا tú عادي بين الشباب، وفي الأرجنتين الأساسي vos.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "Buenas, ¿me traés un cortado?", "ar": "أهلاً، تجيبلي كورتادو؟", "speaker": "Cliente"},
+        {"es": "Sí, ¿lo querés con leche deslactosada?", "ar": "أيوه، تحبه بلبن خالي اللاكتوز؟", "speaker": "Empleada"},
+        {"es": "Común está bien. ¿Vos sos nueva acá?", "ar": "العادي تمام. إنت جديدة هنا؟", "speaker": "Cliente"},
+        {"es": "Sí, empecé la semana pasada.", "ar": "أيوه، بدأت الأسبوع اللي فات.", "speaker": "Empleada"},
+        {"es": "¿Y ustedes hasta qué hora atienden?", "ar": "وانتو بتقفلوا الساعة كام؟", "speaker": "Cliente"},
+        {"es": "Hasta las ocho. Ahí le llevo el café.", "ar": "لحد تمانية. أنا جايبالك القهوة دلوقتي.", "speaker": "Empleada"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: إيه اللي بيبين إن الحوار في الأرجنتين؟",
+        "options": ["إنهم بيستخدموا vos sos وtraés", "إنهم بيشربوا قهوة", "إن الكافيه جديد", "إنهم بيتكلموا عن الشغل"],
+        "answerAr": "إنهم بيستخدموا vos sos وtraés",
+        "explanationAr": "الزبون بيقول ¿vos sos nueva acá? و¿me traés un cortado? ودي صيغ voseo أرجنتينية، مش tú eres ولا me traes."
+      },
+      "vocab": [
+        {"id": "u2l1-1", "es": "vos sos", "ar": "إنت (بالأرجنتيني)", "hint": "بوس سوس", "exampleEs": "¿Vos sos de acá?", "exampleAr": "إنت من هنا؟", "note": "في الأرجنتين وأوروغواي بيقولوا vos sos بدل tú eres. التصريف بيختلف في المضارع والأمر بس، والباقي زي ما هو."},
+        {"id": "u2l1-2", "es": "usted", "ar": "حضرتك", "hint": "أوستيد", "exampleEs": "¿Usted es el dueño?", "exampleAr": "حضرتك صاحب المكان؟", "note": "بتستخدمها مع الكبار والغرب وفي الشغل الرسمي. فعلها زي الغائب: usted es، usted tiene."},
+        {"id": "u2l1-3", "es": "ustedes", "ar": "انتو", "hint": "أوستيديس", "exampleEs": "¿Ustedes vienen mañana?", "exampleAr": "انتو جايين بكرة؟", "note": "الجمع الوحيد في أمريكا اللاتينية، رسمي أو عادي. vosotros بتاعة إسبانيا بس."},
+        {"id": "u2l1-4", "es": "¿me regala?", "ar": "ممكن تديني؟", "hint": "مي ريغالا", "exampleEs": "¿Me regala un tinto, por favor?", "exampleAr": "ممكن تديني قهوة سادة، لو سمحت؟", "note": "طريقة كولومبية مؤدبة للطلب في الكافيه أو المحل. tinto في كولومبيا معناها قهوة سادة، مش نبيت."},
+        {"id": "u2l1-5", "es": "con permiso", "ar": "عن إذنك", "hint": "كون بيرميسو", "exampleEs": "Con permiso, ¿me deja pasar?", "exampleAr": "عن إذنك، تسمح لي أعدي؟", "note": "بتتقال لما تعدي قدام حد أو تدخل مكان، وبتنفع مع الغرب والكبار."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: حضرتك صاحب المكان؟", "answer": "usted es el dueño", "accepted": ["usted es el dueno", "es usted el dueño"], "explanationAr": "مع usted الفعل بيبقى زي الغائب: usted es، مش usted eres."}
+    },
+    {
+      "id": "c1-u2-l2",
+      "unit": 2,
+      "index": 2,
+      "titleAr": "الطلب بأدب",
+      "objectiveAr": "تطلب حاجة من حد من غير ما تبان أمر أو قلة أدب",
+      "grammarNoteAr": "الإسباني المؤدب بيبعّد الطلب عن نفسه: ¿Te importaría...? و¿Serías tan amable de...? وكمان بيستخدم الـ conditional والـ imperfecto عشان يلطّف: Quería pedirte un favor، مش quiero. في أمريكا اللاتينية كمان si no es mucha molestia و¿me haces el favor de...? بيخففوا الطلب جدًا، وبتنفع مع الغرب والزمايل الجداد.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "Buenos días, disculpa. ¿Te importaría revisar este informe antes de la reunión?", "ar": "صباح الخير، معلش. تزعل لو تراجع التقرير ده قبل الاجتماع؟", "speaker": "Ana"},
+        {"es": "Claro, no hay problema. ¿Para qué hora lo necesitas?", "ar": "طبعًا، مفيش مشكلة. محتاجه للساعة كام؟", "speaker": "Bruno"},
+        {"es": "Antes de las once, si no es mucha molestia.", "ar": "قبل الحداشر، لو مش هيزعجك.", "speaker": "Ana"},
+        {"es": "Listo. Oye, quería pedirte un favor yo también.", "ar": "تمام. بص، أنا كمان كنت عايز أطلب منك خدمة.", "speaker": "Bruno"},
+        {"es": "Dime, claro.", "ar": "قول، طبعًا.", "speaker": "Ana"},
+        {"es": "¿Me haces el favor de avisarme si se retrasa la reunión?", "ar": "تعمل معروف وتبلغني لو الاجتماع اتأخر؟", "speaker": "Bruno"},
+        {"es": "Con todo gusto.", "ar": "بكل سرور.", "speaker": "Ana"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: إيه اللي اتطلبت أول حاجة؟",
+        "options": ["إنه يراجع التقرير قبل الاجتماع", "إنه يأجل الاجتماع", "إنه يكتب التقرير", "إنه يتصل بالعميل"],
+        "answerAr": "إنه يراجع التقرير قبل الاجتماع",
+        "explanationAr": "الطلب الأول كان ¿te importaría revisar este informe antes de la reunión?، يعني مراجعة التقرير قبل الاجتماع."
+      },
+      "vocab": [
+        {"id": "u2l2-1", "es": "¿te importaría?", "ar": "تزعل لو؟", "hint": "تي إمبورتاريا", "exampleEs": "¿Te importaría cerrar la ventana?", "exampleAr": "تزعل لو تقفل الشباك؟", "note": "طلب مؤدب جدًا، وبعده مصدر أو que + subjuntivo: ¿Te importaría cerrar? / ¿Te importaría que cerrara?"},
+        {"id": "u2l2-2", "es": "si no es mucha molestia", "ar": "لو مش هيزعجك", "hint": "سي نو إس موتشا مولستيا", "exampleEs": "Si no es mucha molestia, ¿me ayudas un momento?", "exampleAr": "لو مش هيزعجك، تساعدني لحظة؟", "note": "بتتقال قبل الطلب عشان تخففه، وبتنفع مع حد مش قريب منك."},
+        {"id": "u2l2-3", "es": "quería pedirte", "ar": "كنت عايز أطلب منك", "hint": "كيريا بيديرتي", "exampleEs": "Quería pedirte un favor.", "exampleAr": "كنت عايز أطلب منك خدمة.", "note": "الـ imperfecto هنا مش ماضي، ده تأدب. quería ألطف من quiero في الطلبات."},
+        {"id": "u2l2-4", "es": "de pronto", "ar": "ممكن", "hint": "دي برونتو", "exampleEs": "De pronto nos vemos mañana.", "exampleAr": "ممكن نتقابل بكرة.", "note": "في كولومبيا de pronto معناها يمكن، مش بسرعة زي إسبانيا."},
+        {"id": "u2l2-5", "es": "¿me haces el favor de?", "ar": "تعمل معروف وتـ؟", "hint": "مي أسيس إل فابور دي", "exampleEs": "¿Me haces el favor de llamarme más tarde?", "exampleAr": "تعمل معروف وتكلمني بعدين؟", "note": "طلب مباشر بس مؤدب، شائع جدًا في أمريكا اللاتينية، وبيتقال للغرب والأصحاب."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: تزعل لو تقفل الشباك؟", "answer": "te importaría cerrar la ventana", "accepted": ["te importaria cerrar la ventana", "te importaría que cerrara la ventana"], "explanationAr": "بعد ¿te importaría? بنستخدم المصدر cerrar، أو que + subjuntivo: que cerrara."}
+    },
+    {
+      "id": "c1-u2-l3",
+      "unit": 2,
+      "index": 3,
+      "titleAr": "الإيميل الرسمي",
+      "objectiveAr": "تكتب شكوى أو طلب رسمي بالإسباني من غير ما تبان قليل الأدب",
+      "grammarNoteAr": "الإيميل الرسمي في أمريكا اللاتينية بيبدأ بـ Estimado señor / Estimados señores أو Buenos días، وبيستخدم usted في كل حتة. Por medio del presente me dirijo a usted بتبقى في الخطابات الرسمية جدًا، وQuedo atento (أو atenta) بتقفل الإيميل. متنساش adjunto (مرفق) وagradezco de antemano (شاكر ليك مقدمًا). الهدف من الرسمي مش الزينة، الهدف إن كلامك يبقى محدد ومحترم.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "Estimados señores: Por medio del presente me dirijo a ustedes para presentar una queja por el pedido 4471, recibido el 3 de enero. El producto llegó con la caja abierta y sin uno de los accesorios anunciados. Adjunto las fotos del paquete y el comprobante de pago. Solicito el reemplazo del producto o, en su defecto, la devolución del importe. Agradezco de antemano su respuesta y quedo atento a cualquier información adicional que necesiten. Atentamente, R. Salas.", "ar": "السادة المحترمين: بموجب هذا الخطاب أتوجه إليكم لتقديم شكوى بخصوص الطلب 4471، اللي استلمته في 3 يناير. المنتج وصل وكرتونته مفتوحة، وناقصه واحد من الملحقات المعلن عنها. مرفق صور الشحنة وإيصال الدفع. أطلب استبدال المنتج أو، لو مش ممكن، استرداد المبلغ. شاكر ليكم ردكم مقدمًا، وفي انتظار أي معلومات إضافية تحتاجوها. مع خالص التحية، ر. سالاس."}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع النص واختار: إيه اللي بيطلبه صاحب الشكوى؟",
+        "options": ["استبدال المنتج أو استرداد الفلوس", "خصم على الطلب الجاي", "منتج تاني ببلاش", "إلغاء الطلب خلاص"],
+        "answerAr": "استبدال المنتج أو استرداد الفلوس",
+        "explanationAr": "النص بيقول solicito el reemplazo del producto o, en su defecto, la devolución del importe، يعني الاستبدال أو استرداد المبلغ."
+      },
+      "vocab": [
+        {"id": "u2l3-1", "es": "por medio del presente", "ar": "بموجب هذا الخطاب", "hint": "بور ميديو ديل بريزينتي", "exampleEs": "Por medio del presente me dirijo a usted para solicitar un reembolso.", "exampleAr": "بموجب هذا الخطاب أتوجه لحضرتك لطلب استرداد المبلغ.", "note": "صيغة رسمية جدًا، للخطابات والشكاوى الرسمية بس، مش لإيميل عادي لزميل."},
+        {"id": "u2l3-2", "es": "me dirijo a usted", "ar": "أتوجه لحضرتك", "hint": "مي ديريخو أأوستيد", "exampleEs": "Me dirijo a usted para presentar una queja.", "exampleAr": "أتوجه لحضرتك لتقديم شكوى.", "note": "افتتاحية رسمية. بعدها بتشرح الموضوع بـ para + مصدر."},
+        {"id": "u2l3-3", "es": "adjunto", "ar": "مرفق", "hint": "أدخونتو", "exampleEs": "Adjunto la factura y el comprobante de pago.", "exampleAr": "مرفق الفاتورة وإيصال الدفع.", "note": "بتتقال قبل الاسم أو بعده، والاتنين صح. لو المرفقات كتير: adjuntos."},
+        {"id": "u2l3-4", "es": "agradezco de antemano", "ar": "شاكر مقدمًا", "hint": "أغراديسكو دي أنتي مانو", "exampleEs": "Agradezco de antemano su respuesta.", "exampleAr": "شاكر لحضرتك ردك مقدمًا.", "note": "قفلة مؤدبة شائعة في الشكاوى والطلبات الرسمية."},
+        {"id": "u2l3-5", "es": "quedo atento", "ar": "في انتظار ردك", "hint": "كيدو أتنتو", "exampleEs": "Quedo atento a su respuesta.", "exampleAr": "في انتظار رد حضرتك.", "note": "قفلة رسمية. لو الكاتب ست: quedo atenta. مقبولة عادي في الإيميل الرسمي."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: مرفق الفاتورة", "answer": "adjunto la factura", "accepted": ["adjunto factura", "adjunto la factura y el comprobante"], "explanationAr": "adjunto معناها مرفق، وبتيجي قبل الاسم على طول: adjunto la factura."}
+    },
+    {
+      "id": "c1-u2-l4",
+      "unit": 2,
+      "index": 4,
+      "titleAr": "كلام الشارع",
+      "objectiveAr": "تفهم أشهر كلمات المكسيك والأرجنتين والكاريبي، وتعرف إمتى تستخدمها",
+      "grammarNoteAr": "الكلام العامي بيختلف جدًا بين البلاد، ومش مطلوب منك تفهم كل حاجة، بس لازم تعرف أشهر الكلمات وإمتى تنفع. güey في المكسيك (يا صاحبي)، che في الأرجنتين (يا إنت)، pana في فنزويلا والدومينيكان، ¿qué más? في كولومبيا (إيه الأخبار). القاعدة الأهم: معظم الكلام ده بين الأصحاب بس، ومش بيتقال في موقف رسمي ولا مع حد كبير.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Qué onda, güey? ¿Ya viste el partido?", "ar": "إيه الأخبار يا صاحبي؟ شفت الماتش؟", "speaker": "Memo"},
+        {"es": "Sí, no manches, estuvo buenísimo.", "ar": "أيوه، ما تبالغش، كان جامد جدًا.", "speaker": "Ximena"},
+        {"es": "¿Y luego? ¿Vamos por unos tacos?", "ar": "وبعدين؟ نروح ناكل تاكوس؟", "speaker": "Memo"},
+        {"es": "Sale. Invito yo, pero pagas el refresco.", "ar": "ماشي. أنا عازم، بس إنت تدفع المشروب.", "speaker": "Ximena"},
+        {"es": "Va. Y de paso me cuentas del trabajo.", "ar": "تمام. وبالمرة تحكيلي عن الشغل.", "speaker": "Memo"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: إيه اللي اتفقوا عليه؟",
+        "options": ["إن واحد يعزم التاكوس والتاني يجيب المشروب", "إنهم يتفرجوا على الماتش تاني", "إنهم يسافروا", "إنهم يشتغلوا مع بعض"],
+        "answerAr": "إن واحد يعزم التاكوس والتاني يجيب المشروب",
+        "explanationAr": "واحد قال invito yo, pero pagas el refresco، يعني أنا عازم والتاني يدفع المشروب."
+      },
+      "vocab": [
+        {"id": "u2l4-1", "es": "güey", "ar": "يا صاحبي", "hint": "غويي", "exampleEs": "¿Qué onda, güey?", "exampleAr": "إيه الأخبار يا صاحبي؟", "note": "مكسيكية، بين الأصحاب بس. في موقف رسمي بتبقى قلة أدب."},
+        {"id": "u2l4-2", "es": "che", "ar": "يا إنت", "hint": "تشي", "exampleEs": "Che, ¿me pasás el mate?", "exampleAr": "يا إنت، تديني المتة؟", "note": "أرجنتينية وأوروغوايانية، بتتقال قبل الكلام عشان تلفت النظر، وبتفرق النبرة بين الود والاستفزاز."},
+        {"id": "u2l4-3", "es": "¿qué más?", "ar": "إيه الأخبار؟", "hint": "كي ماس", "exampleEs": "¿Qué más, parce? ¿Cómo va todo?", "exampleAr": "إيه الأخبار يا صاحبي؟ الدنيا ماشية إزاي؟", "note": "تحية كولومبية شائعة جدًا، مش سؤال حقيقي محتاج تفاصيل."},
+        {"id": "u2l4-4", "es": "pana", "ar": "صاحبي", "hint": "بانا", "exampleEs": "Ese pana es de confianza.", "exampleAr": "الصاحب ده موثوق.", "note": "فنزويلا والدومينيكان وبورتوريكو. في بلاد تانية ممكن ما تفهمهاش."},
+        {"id": "u2l4-5", "es": "sale", "ar": "ماشي", "hint": "سالي", "exampleEs": "Sale, nos vemos a las cinco.", "exampleAr": "ماشي، نتقابل الساعة خمسة.", "note": "sale مكسيكية، dale أرجنتينية، listo كولومبية. vale إسبانية أكتر منها لاتينية."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: ماشي، نتقابل الساعة خمسة (بالأسلوب المكسيكي)", "answer": "sale nos vemos a las cinco", "accepted": ["sale nos vemos a las cinco", "va nos vemos a las cinco"], "explanationAr": "sale هي ماشي بالمكسيكي، وva كمان مقبولة في نفس السياق."}
+    },
+    {
+      "id": "c1-u2-l5",
+      "unit": 2,
+      "index": 5,
+      "titleAr": "الهزار والحدود",
+      "objectiveAr": "تفهم الهزار الإسباني، وتعرف إمتى السخرية تبقى مش هزار",
+      "grammarNoteAr": "الهزار الإسباني بيعتمد على النبرة والسياق أكتر من الكلمات. تعبيرات زي no manches (ما تبالغش) وestar de malas (مزاجك وحش) وtomar el pelo (بتضحك عليّا) آمنة بين الأصحاب. لكن السخرية من شخص أو لهجة أو بلد ممكن تزعل، خصوصًا مع ناس ما تعرفهاش. عبارة sin ánimo de ofender (من غير زعل) بتخفف النقد، بس مش بتنقذ جملة وحشة.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Y qué le dijiste a Marina?", "ar": "وقلت لمارينا إيه؟", "speaker": "Marco"},
+        {"es": "Le dije que su idea era original, pero con sarcasmo.", "ar": "قلتلها إن فكرتها أصلية، بس بسخرية.", "speaker": "Lucía"},
+        {"es": "Ay, no. Le cayó mal, seguro.", "ar": "يا خبر. أكيد زعلت.", "speaker": "Marco"},
+        {"es": "No era mi intención. Ya le escribí para disculparme.", "ar": "ما كانش قصدي. كتبتلها خلاص أعتذر.", "speaker": "Lucía"},
+        {"es": "Sí, hazlo. Sin ánimo de ofender, pero tu sarcasmo no siempre se entiende.", "ar": "أيوه اعمل كده. من غير زعل، بس سخريتك مش دايمًا بتتفهم.", "speaker": "Marco"},
+        {"es": "Lo sé. Hoy ando de malas y se me sale.", "ar": "عارف. النهاردة مزاجي وحش والكلام بيخرج لوحده.", "speaker": "Lucía"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: إيه المشكلة اللي حصلت؟",
+        "options": ["إن هزاره بسخرية زعّل مارينا", "إنه نسي ميعاد", "إنه قال كلام وحش عن شغلها", "إنه ما ردش على رسايلها"],
+        "answerAr": "إن هزاره بسخرية زعّل مارينا",
+        "explanationAr": "صاحبه قال le cayó mal، يعني مارينا زعلت من السخرية، وهو نفسه اعترف إنه كان بيسخر."
+      },
+      "vocab": [
+        {"id": "u2l5-1", "es": "no manches", "ar": "ما تبالغش", "hint": "نو مانتشيس", "exampleEs": "No manches, ¿en serio ganaste?", "exampleAr": "بجد؟ إنت كسبت فعلًا؟", "note": "مكسيكية، بتعبّر عن المفاجأة أو عدم التصديق. النسخة الأقوى no mames بين الأصحاب المقربين بس."},
+        {"id": "u2l5-2", "es": "tomar el pelo", "ar": "يضحك عليك", "hint": "تومار إل بيلو", "exampleEs": "¿Me estás tomando el pelo?", "exampleAr": "إنت بتضحك عليّا؟", "note": "تعبير آمن ومش إهانة، معناه بتمزح معايا أو بتضحك عليّا."},
+        {"id": "u2l5-3", "es": "estar de malas", "ar": "مزاجه وحش", "hint": "إستار دي مالاس", "exampleEs": "Hoy estoy de malas, ni me hables.", "exampleAr": "النهاردة مزاجي وحش، ما تكلمنيش.", "note": "في المكسيك معناها يومك وحش أو مزاجك مش تمام، ومش إهانة لحد."},
+        {"id": "u2l5-4", "es": "sin ánimo de ofender", "ar": "من غير زعل", "hint": "سين أنيمو دي أوفيندر", "exampleEs": "Sin ánimo de ofender, ese plan no me convence.", "exampleAr": "من غير زعل، الخطة دي مش مقنعاني.", "note": "بتخفف النقد، بس النقد نفسه لازم يبقى محترم. لو الجملة إهانة، العبارة دي مش بتنقذها."},
+        {"id": "u2l5-5", "es": "caer mal", "ar": "مش داخل دماغي", "hint": "كاير مال", "exampleEs": "Me cae mal esa gente que nunca escucha.", "exampleAr": "الناس اللي ما بتسمعش دي مش داخلة دماغي.", "note": "بتتكلم عن شخص مش موجود، وبرضو أحسن تتقال في سياق مش هيتنقل. me cae bien عكسها."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: إنت بتضحك عليّا؟", "answer": "me estás tomando el pelo", "accepted": ["me estas tomando el pelo", "¿me estás tomando el pelo?"], "explanationAr": "tomar el pelo معناها يضحك عليك، والتركيبة estás tomando معناها بتعمل كده دلوقتي."}
+    },
+    {
+      "id": "c1-u3-l1",
+      "unit": 3,
+      "index": 1,
+      "titleAr": "تعبيرات الجسم",
+      "objectiveAr": "تستخدم تعبيرات بأجزاء الجسم زي ما الإسباني بيستخدمها فعلًا",
+      "grammarNoteAr": "الإسباني بيستخدم أجزاء الجسم في تعبيرات كتير، ومعناها مش حرفي. meter la pata (تغلط غلطة محرجة)، no dar el brazo a torcer (ما تتنازلش)، ponerse las pilas (تشد حيلك)، estar con el agua al cuello (غرقان في المشاكل). كلها بتتصرف مع صاحبها: me metí la pata، se puso las pilas، estoy con el agua al cuello. بتستخدمها في الكلام العادي، مش في التقرير الرسمي.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Supiste lo de Diego? Metió la pata con el cliente.", "ar": "عرفت حاجة ديجو؟ غلط غلطة محرجة مع العميل.", "speaker": "Irene"},
+        {"es": "Sí, pero al menos dio la cara y lo arregló.", "ar": "أيوه، بس على الأقل واجه وصلّح الموضوع.", "speaker": "Tomás"},
+        {"es": "Eso sí. Otros no dan el brazo a torcer ni cuando se equivocan.", "ar": "ده صحيح. فيه ناس تانية ما بتتنازلش حتى لما تغلط.", "speaker": "Irene"},
+        {"es": "Ahora todos tenemos que ponernos las pilas con el proyecto.", "ar": "دلوقتي كلنا لازم نشد حيلنا في المشروع.", "speaker": "Tomás"},
+        {"es": "Y yo estoy con el agua al cuello con los informes.", "ar": "وأنا غرقان في التقارير.", "speaker": "Irene"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: ديجو عمل إيه؟",
+        "options": ["غلط مع عميل وبعدين واجه وصلّح", "ساب الشغل", "اتأخر على الاجتماع", "نسي التقارير"],
+        "answerAr": "غلط مع عميل وبعدين واجه وصلّح",
+        "explanationAr": "الحوار بيقول metió la pata con el cliente وal menos dio la cara y lo arregló."
+      },
+      "vocab": [
+        {"id": "u3l1-1", "es": "meter la pata", "ar": "يغلط غلطة محرجة", "hint": "ميتير لا باتا", "exampleEs": "Metí la pata en la reunión.", "exampleAr": "غلطت غلطة محرجة في الاجتماع.", "note": "حرفيًا حطّ رجلك، بس المعنى غلطة محرجة. بتتصرف: metí، metiste، metió."},
+        {"id": "u3l1-2", "es": "no dar el brazo a torcer", "ar": "ما يتنازلش", "hint": "نو دار إل براسو أ تورسير", "exampleEs": "No da el brazo a torcer, aunque esté equivocado.", "exampleAr": "ما بيتنازلش حتى لو كان غلطان.", "note": "بتوصف حد عنيد. الفعل بيتصرف مع صاحب التعبير: no doy el brazo a torcer."},
+        {"id": "u3l1-3", "es": "ponerse las pilas", "ar": "يشد حيله", "hint": "بونيرسي لاس بيلاس", "exampleEs": "Ponte las pilas, el examen es mañana.", "exampleAr": "شد حيلك، الامتحان بكرة.", "note": "تعبير ودي شائع جدًا، معناه ركّز واشتغل. الأمر: ponte las pilas."},
+        {"id": "u3l1-4", "es": "estar con el agua al cuello", "ar": "غرقان", "hint": "إستار كون إل أغوا أل كوييو", "exampleEs": "Estoy con el agua al cuello con las deudas.", "exampleAr": "أنا غرقان في الديون.", "note": "بتوصف ضغط مالي أو شغل زيادة. بتتصرف مع estar: estoy، estás، está."},
+        {"id": "u3l1-5", "es": "dar la cara", "ar": "يواجه", "hint": "دار لا كارا", "exampleEs": "Hay que dar la cara cuando algo sale mal.", "exampleAr": "لازم تواجه لما حاجة تبوظ.", "note": "معناها تتحمل المسؤولية وتظهر، مش تجري. عكسها esconderse."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: شد حيلك، الامتحان بكرة", "answer": "ponte las pilas el examen es mañana", "accepted": ["ponte las pilas el examen es manana", "ponte las pilas, el examen es mañana"], "explanationAr": "ponerse las pilas في الأمر مع إنت: ponte las pilas."}
+    },
+    {
+      "id": "c1-u3-l2",
+      "unit": 3,
+      "index": 2,
+      "titleAr": "تعبيرات الأكل والحيوانات",
+      "objectiveAr": "تفهم تعبيرات شائعة جاية من الأكل والحيوانات، وتستخدمها في مكانها",
+      "grammarNoteAr": "تعبيرات كتير في الإسباني جاية من الأكل والحيوانات: ser pan comido (سهلة خالص)، estar como agua para chocolate (على أعصابه)، ser un pez gordo (راس كبير)، dar gato por liebre (يبيعك الوهم)، ser uña y mugre (أصحاب لزقة). أغلبها بيتصرف مع ser أو estar، والجزء التاني بيفضل زي ما هو: fue pan comido، es un pez gordo.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Cómo te fue en el examen?", "ar": "الامتحان كان إيه؟", "speaker": "Nadia"},
+        {"es": "Pan comido, la verdad.", "ar": "سهل خالص بصراحة.", "speaker": "Emilio"},
+        {"es": "¡Qué envidia! Yo estoy como agua para chocolate con el mío.", "ar": "يا بختك! أنا على أعصابي من امتحاني.", "speaker": "Nadia"},
+        {"es": "Tranquilo. Oye, ¿y compraste la mochila en esa tienda nueva?", "ar": "اهدى. بص، اشتريت الشنطة من المحل الجديد ده؟", "speaker": "Emilio"},
+        {"es": "No, dicen que dan gato por liebre. Mi hermano es uña y mugre con el dueño y me avisó.", "ar": "لأ، بيقولوا بيبيعوا الوهم. أخويا صاحب لزقة مع صاحب المحل وهو حذرني.", "speaker": "Nadia"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: ليه ما اشراهاش الشنطة من المحل الجديد؟",
+        "options": ["لأنهم بيبيعوا الوهم", "لأن السعر غالي", "لأن المحل مقفول", "لأن الشنطة خلصت"],
+        "answerAr": "لأنهم بيبيعوا الوهم",
+        "explanationAr": "قال dicen que dan gato por liebre، يعني بيبيعوا حاجة أقل من اللي بيوعدوا بيها."
+      },
+      "vocab": [
+        {"id": "u3l2-1", "es": "ser pan comido", "ar": "حاجة سهلة", "hint": "سير بان كوميدو", "exampleEs": "El examen fue pan comido.", "exampleAr": "الامتحان كان سهل جدًا.", "note": "حرفيًا خبز مأكول، ومعناها سهلة خالص. بتستخدم مع ser: es، fue."},
+        {"id": "u3l2-2", "es": "estar como agua para chocolate", "ar": "على أعصابه", "hint": "إستار كومو أغوا بارا تشوكولاتي", "exampleEs": "Está como agua para chocolate, no lo molestes.", "exampleAr": "على أعصابه، ما تزعجهوش.", "note": "مكسيكية، معناها متوتر أو متعصب من الانتظار. جاية من رواية بنفس الاسم."},
+        {"id": "u3l2-3", "es": "ser un pez gordo", "ar": "راس كبير", "hint": "سير أون بيس غوردو", "exampleEs": "Es un pez gordo en la empresa.", "exampleAr": "ده راس كبير في الشركة.", "note": "بتتكلم عن حد نافذ. عكسها pez chico، يعني حد عادي."},
+        {"id": "u3l2-4", "es": "dar gato por liebre", "ar": "يبيعك الوهم", "hint": "دار غاتو بور لييبري", "exampleEs": "Cuidado, en esa tienda dan gato por liebre.", "exampleAr": "خد بالك، المحل ده بيبيع الوهم.", "note": "معناها تغش في الجودة، مش حرفي. بتتقال عن محلات وسلع."},
+        {"id": "u3l2-5", "es": "ser uña y mugre", "ar": "أصحاب لزقة", "hint": "سير أوونيا إي موغري", "exampleEs": "Esos dos son uña y mugre.", "exampleAr": "الاتنين دول أصحاب لزقة.", "note": "مكسيكية، بتوصف صحاب دايمًا مع بعض. في بلاد تانية ممكن يقولوا uña y carne."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: الامتحان كان سهل جدًا", "answer": "el examen fue pan comido", "accepted": ["el examen era pan comido", "fue pan comido"], "explanationAr": "pan comido معناها سهلة خالص، وبتيجي مع ser: fue pan comido."}
+    },
+    {
+      "id": "c1-u3-l3",
+      "unit": 3,
+      "index": 3,
+      "titleAr": "روابط الكتابة الرسمية",
+      "objectiveAr": "تكتب فقرة تقرير أو تحليل مربوطة صح، مش جمل ورا بعضها",
+      "grammarNoteAr": "الكتابة الرسمية بتعتمد على روابط بتوضح العلاقة بين الجمل: cabe destacar (الجدير بالذكر)، en cuanto a (بخصوص)، sin embargo (ومع ذلك)، por consiguiente (وبالتالي)، en la medida en que (بقد ما). كل رابط له شغل مختلف: en cuanto a بيفتح موضوع، sin embargo بيعارض، por consiguiente بيستنتج. متستخدمهمش كلهم في فقرة واحدة عشان تبان مزوّق؛ استخدم اللي معناه محتاجه فعلًا.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "El programa piloto se aplicó en tres escuelas durante seis meses. Cabe destacar que la asistencia mejoró en dos de ellas. En cuanto a los resultados académicos, las diferencias son pequeñas y no permiten conclusiones firmes. Sin embargo, el equipo docente reporta más motivación en el aula. El programa funciona en la medida en que los profesores reciben apoyo constante; por consiguiente, se recomienda ampliar la prueba antes de decidir su adopción definitiva.", "ar": "البرنامج التجريبي اتطبق في تلات مدارس لمدة ست شهور. الجدير بالذكر إن الحضور اتحسن في اتنين منهم. بخصوص النتايج الدراسية، الفروق صغيرة ومش بتسمح باستنتاجات قاطعة. ومع ذلك، فريق المدرسين بيقول إن فيه حماس أكتر في الفصل. البرنامج بينجح بقد ما المدرسين بياخدوا دعم مستمر؛ وبالتالي بنوصي بتوسيع التجربة قبل ما نقرر تعميمها نهائي."}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع النص واختار: إيه توصية التقرير؟",
+        "options": ["توسيع التجربة قبل قرار التعميم", "وقف البرنامج فورًا", "تعميم البرنامج على كل المدارس", "تغيير المدرسين"],
+        "answerAr": "توسيع التجربة قبل قرار التعميم",
+        "explanationAr": "آخر جملة بتقول se recomienda ampliar la prueba antes de decidir su adopción definitiva."
+      },
+      "vocab": [
+        {"id": "u3l3-1", "es": "cabe destacar", "ar": "الجدير بالذكر", "hint": "كابي ديستاكار", "exampleEs": "Cabe destacar que el proyecto terminó antes de tiempo.", "exampleAr": "الجدير بالذكر إن المشروع خلص قبل ميعاده.", "note": "صيغة مكتوبة رسمية، بعدها que + indicativo."},
+        {"id": "u3l3-2", "es": "en cuanto a", "ar": "بخصوص", "hint": "إن كوانتو أ", "exampleEs": "En cuanto a los costos, todavía no hay cifras.", "exampleAr": "بخصوص التكاليف، لسه مفيش أرقام.", "note": "بتفتح موضوع جديد، وبعدها اسم أو موضوع، مش فعل."},
+        {"id": "u3l3-3", "es": "sin embargo", "ar": "ومع ذلك", "hint": "سين إمبارغو", "exampleEs": "Es caro; sin embargo, vale la pena.", "exampleAr": "غالي؛ ومع ذلك يستاهل.", "note": "أقوى من pero، وبتيجي في الكتابة أكتر من الكلام."},
+        {"id": "u3l3-4", "es": "en la medida en que", "ar": "بقد ما", "hint": "إن لا ميديدا إن كي", "exampleEs": "El plan funciona en la medida en que todos participen.", "exampleAr": "الخطة بتنجح بقد ما الكل يشارك.", "note": "بتربط شرطين ببعض، وبعدها ساعات subjuntivo لو الشرط مش مضمون."},
+        {"id": "u3l3-5", "es": "por consiguiente", "ar": "وبالتالي", "hint": "بور كونسيغيينتي", "exampleEs": "No hubo acuerdo; por consiguiente, se aplazó la firma.", "exampleAr": "مافيش اتفاق؛ وبالتالي التوقيع اتأجل.", "note": "رسمية جدًا، للتقارير والكتابة الأكاديمية."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: غالي؛ ومع ذلك يستاهل", "answer": "es caro sin embargo vale la pena", "accepted": ["es caro, sin embargo, vale la pena", "es caro sin embargo vale la pena"], "explanationAr": "sin embargo معناها ومع ذلك، وبتيجي بين الجملتين بفاصلة قبلها وبعدها في الكتابة."}
+    },
+    {
+      "id": "c1-u3-l4",
+      "unit": 3,
+      "index": 4,
+      "titleAr": "كلمات الكلام اليومي",
+      "objectiveAr": "تتكلم بشكل طبيعي باستخدام أدوات الربط اللي الناس بتقولها فعلًا",
+      "grammarNoteAr": "الكلام اليومي مش جمل مرتبة، ده جمل مربوطة بأدوات صغيرة: o sea (يعني)، de hecho (في الحقيقة)، igual (برضو/على أي حال)، encima (وفوق ده)، total (في الآخر). الأدوات دي مش حشو؛ كل واحدة بتغيّر نبرة الكلام. o sea بتفسر، de hecho بتفاجئ، encima بتشكي، total بتقفل الموضوع.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Y al final fueron al concierto?", "ar": "وفي الآخر رحتوا الحفلة؟", "speaker": "Carla"},
+        {"es": "No, se canceló. O sea, perdimos la plata.", "ar": "لأ، اتلغت. يعني ضيعنا الفلوس.", "speaker": "Julián"},
+        {"es": "Qué mal. De hecho, yo también tenía entradas.", "ar": "وحش جدًا. في الحقيقة، أنا كمان كان معايا تذاكر.", "speaker": "Carla"},
+        {"es": "Encima no devolvieron nada.", "ar": "وفوق ده ما رجعوش حاجة.", "speaker": "Julián"},
+        {"es": "Igual, total, ya pasó. ¿Vamos por un café?", "ar": "على أي حال، خلاص، عدّت. نروح نشرب قهوة؟", "speaker": "Carla"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: إيه اللي حصل في الحفلة؟",
+        "options": ["اتلغت والفلوس ما رجعتش", "اتأجلت لأسبوع", "اتنقلت لمكان تاني", "خلصت التذاكر بدري"],
+        "answerAr": "اتلغت والفلوس ما رجعتش",
+        "explanationAr": "قال se canceló, o sea, perdimos la plata وencima no devolvieron nada."
+      },
+      "vocab": [
+        {"id": "u3l4-1", "es": "o sea", "ar": "يعني", "hint": "أو سيا", "exampleEs": "No vino, o sea, no le importó.", "exampleAr": "ما جاش، يعني ما كانش يهمه.", "note": "بتفسر أو تصحح الكلام اللي قلته. شائعة جدًا في الكلام، ومش محبوبة في الكتابة الرسمية."},
+        {"id": "u3l4-2", "es": "de hecho", "ar": "في الحقيقة", "hint": "دي إتشو", "exampleEs": "De hecho, ya lo había comprado.", "exampleAr": "في الحقيقة، كنت شاريته خلاص.", "note": "بتضيف معلومة أقوى أو مفاجئة للسامع."},
+        {"id": "u3l4-3", "es": "igual", "ar": "على أي حال", "hint": "إغوال", "exampleEs": "Igual nos vemos mañana.", "exampleAr": "على أي حال نتقابل بكرة.", "note": "في أمريكا اللاتينية معناها برضو أو على أي حال، مش زي es igual اللي معناها ما يفرقش."},
+        {"id": "u3l4-4", "es": "encima", "ar": "وفوق ده", "hint": "إنسيما", "exampleEs": "Llegó tarde y encima se enojó.", "exampleAr": "اتأخر وفوق ده اتعصب.", "note": "بتضيف حاجة سلبية زيادة، وبتدّي نبرة شكوى."},
+        {"id": "u3l4-5", "es": "total", "ar": "في الآخر", "hint": "توتال", "exampleEs": "Total, no fuimos y nadie notó nada.", "exampleAr": "في الآخر ما رحناش وحدش خد باله.", "note": "في الكلام معناها في الآخر أو خلاص، وبتقفل الموضوع."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: اتأخر وفوق ده اتعصب", "answer": "llegó tarde y encima se enojó", "accepted": ["llegó tarde y encima se enojó", "llego tarde y encima se enojo"], "explanationAr": "encima معناها وفوق ده، وبتيجي بعد y عشان تضيف الحاجة السلبية التانية."}
+    },
+    {
+      "id": "c1-u3-l5",
+      "unit": 3,
+      "index": 5,
+      "titleAr": "الرأي والتفاوض",
+      "objectiveAr": "تبدّي رأيك بثقة وتتفاوض على سعر أو اتفاق من غير ما تحرج حد",
+      "grammarNoteAr": "في الرأي والتفاوض الإسباني بيستخدم صيغ ثابتة بتخفف المسؤولية أو تأكد الموقف: no me cabe la menor duda (مفيش أي شك)، tengo entendido que (على حد علمي)، te lo dejo en (أسيبهولك بـ)، no te prometo nada (مش بوعدك بحاجة)، está de más decir (مش محتاج أقول). لاحظ إن tengo entendido وestá de más بتدّي انطباع مهني، لأنهم بيبعدوا الكلام عنك شوية.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Cuánto por las dos cajas?", "ar": "بكام العلبتين؟", "speaker": "Cliente"},
+        {"es": "Tres mil.", "ar": "تلاتة آلاف.", "speaker": "Vendedor"},
+        {"es": "Es mucho. ¿Me las deja en dos mil quinientos?", "ar": "ده كتير. تسيبهالي بألفين وخمسمية؟", "speaker": "Cliente"},
+        {"es": "Te lo dejo en dos mil ochocientos, y no te prometo nada más hasta consultarlo con mi socio.", "ar": "أسيبهولك بألفين وتمنميت، ومش بوعدك بأي حاجة زيادة لحد ما أسأل شريكي.", "speaker": "Vendedor"},
+        {"es": "Listo. Y está de más decir que necesito la factura.", "ar": "تمام. ومش محتاج أقول إني محتاج الفاتورة.", "speaker": "Cliente"},
+        {"es": "Tengo entendido que sí se puede. No me cabe la menor duda.", "ar": "على حد علمي ينفع. مفيش عندي أي شك.", "speaker": "Vendedor"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: البايع رد إيه على طلب التخفيض؟",
+        "options": ["إنه نزّل السعر شوية ومش واعد بأكتر لحد ما يسأل شريكه", "إنه رفض خلاص", "إنه وافق على طول", "إنه رفع السعر"],
+        "answerAr": "إنه نزّل السعر شوية ومش واعد بأكتر لحد ما يسأل شريكه",
+        "explanationAr": "البايع قال te lo dejo en dos mil ochocientos, y no te prometo nada más hasta consultarlo con mi socio، يعني نزّل شوية وبس."
+      },
+      "vocab": [
+        {"id": "u3l5-1", "es": "no me cabe la menor duda", "ar": "مفيش عندي أي شك", "hint": "نو مي كابي لا مينور دودا", "exampleEs": "No me cabe la menor duda de que va a funcionar.", "exampleAr": "مفيش عندي أي شك إنه هينجح.", "note": "تأكيد قوي، وبعدها de que + subjuntivo غالبًا: de que funcione."},
+        {"id": "u3l5-2", "es": "tengo entendido que", "ar": "على حد علمي", "hint": "تينغو إنتنديدو كي", "exampleEs": "Tengo entendido que el plazo vence el viernes.", "exampleAr": "على حد علمي، الميعاد بينتهي الجمعة.", "note": "بتقول معلومة سمعتها ومش متأكد منها 100%، وده أسلوب مهني مؤدب."},
+        {"id": "u3l5-3", "es": "te lo dejo en", "ar": "أسيبهولك بـ", "hint": "تي لو ديخو إن", "exampleEs": "Te lo dejo en dos mil.", "exampleAr": "أسيبهولك بألفين.", "note": "أسلوب تفاوض شائع في الأسواق والمحلات، وبيتقال بعد ما تسمع السعر."},
+        {"id": "u3l5-4", "es": "no te prometo nada", "ar": "مش بوعدك بحاجة", "hint": "نو تي بروميتو نادا", "exampleEs": "No te prometo nada, pero lo intento.", "exampleAr": "مش بوعدك بحاجة، بس هحاول.", "note": "بتخفف التوقعات، وبتنفع قبل ما تدّي كلمة."},
+        {"id": "u3l5-5", "es": "está de más decir", "ar": "مش محتاج أقول", "hint": "إستا دي ماس ديسير", "exampleEs": "Está de más decir que cuentas conmigo.", "exampleAr": "مش محتاج أقول إنك تقدر تعتمد عليّا.", "note": "بتأكد حاجة واضحة أصلًا، وبتستخدم في الكلام الرسمي والودي."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: على حد علمي، الميعاد بينتهي الجمعة", "answer": "tengo entendido que el plazo vence el viernes", "accepted": ["tengo entendido que el plazo termina el viernes", "tengo entendido que el plazo vence el viernes"], "explanationAr": "tengo entendido que بتقدّم المعلومة كمعلومة سمعتها، وبعدها indicativo: vence."}
+    },
+    {
+      "id": "c1-u4-l1",
+      "unit": 4,
+      "index": 1,
+      "titleAr": "تشريح نص جدلي",
+      "objectiveAr": "تقرا نص رأي طويل وتلاقي فيه الفكرة والحجة والرد والخلاصة",
+      "grammarNoteAr": "النص الجدلي بيمشي على ترتيب معروف: بيطرح الفكرة (plantear)، بيبني حجة (sostener que)، بياخد الفروق في اعتباره (matizar)، بيرد على الرأي التاني (rebatir)، وبينتهي بخلاصة (concluir). الأفعال دي بتوريك طريقك وسط النص الطويل، وأغلبها بعدها indicativo لأنها بتنقل رأي صاحب النص بثقة: sostiene que la medida funciona.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "Durante años se repitió que estudiar más horas garantiza mejores resultados. El autor de este texto plantea una duda razonable: la cantidad de horas mide esfuerzo, no aprendizaje. Sostiene que un alumno que estudia cuatro horas con método aprende más que uno que pasa ocho frente al libro sin entender lo que lee. El texto matiza, sin embargo, que el método no lo es todo: sin disciplina, ningún método funciona. También rebate a quienes defienden estudiar sin pausas, y recuerda que el descanso es parte del proceso. Concluye que la discusión no debería ser cuántas horas se estudian, sino cómo se usan.", "ar": "سنين طويلة اتقال إن المذاكرة ساعات أكتر بتضمن نتايج أحسن. كاتب النص ده بيطرح شك منطقي: عدد الساعات بيقيس المجهود، مش التعلم. بيأكد إن طالب بيذاكر أربع ساعات بطريقة صح بيتعلم أكتر من واحد بيقعد تمان ساعات قدام الكتاب من غير ما يفهم اللي بيقراه. النص بيوضّح ومع ذلك إن الطريقة مش كل حاجة: من غير انتظام، مفيش طريقة بتنجح. وكمان بيرد على اللي بيقولوا ذاكروا من غير راحة، ويفكرك إن الراحة جزء من العملية. بيستنتج إن النقاش المفروض ما يبقاش عن عدد الساعات، لكن عن إزاي بتستخدمها."}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع النص واختار: إيه فكرة الكاتب الأساسية؟",
+        "options": ["إن طريقة المذاكرة أهم من عدد الساعات", "إن الساعات الكتير هي الحل", "إن الراحة مالهاش لازمة", "إن الطريقة مش مهمة خالص"],
+        "answerAr": "إن طريقة المذاكرة أهم من عدد الساعات",
+        "explanationAr": "الكاتب بيقول إن الساعات بتقيس المجهود مش التعلم، وبيختم بإن السؤال هو cómo se usan الساعات."
+      },
+      "vocab": [
+        {"id": "u4l1-1", "es": "plantear", "ar": "يطرح", "hint": "بلانتير", "exampleEs": "El autor plantea un problema que todos conocemos.", "exampleAr": "الكاتب بيطرح مشكلة كلنا عارفينها.", "note": "بتستخدم مع problema وpregunta وduda. plantearse معناها الفكرة تخطرلك إنت."},
+        {"id": "u4l1-2", "es": "sostener que", "ar": "يأكد إن", "hint": "سوستينير كي", "exampleEs": "Sostiene que la medida funciona.", "exampleAr": "بيأكد إن الإجراء بينجح.", "note": "بعدها indicativo لأنها بتنقل رأي الكاتب بثقة، مش شك."},
+        {"id": "u4l1-3", "es": "matizar", "ar": "يوضّح الفروق", "hint": "ماتيسار", "exampleEs": "El informe matiza los resultados.", "exampleAr": "التقرير بيوضّح الفروق في النتايج.", "note": "معناها تضيف تفاصيل تخفف الحكم المطلق، مش تغيّر رأيك."},
+        {"id": "u4l1-4", "es": "rebatir", "ar": "يرد على الحجة", "hint": "ريبوتير", "exampleEs": "Rebate el argumento con datos.", "exampleAr": "بيرد على الحجة بأرقام.", "note": "بتستخدم في الجدل والكتابة الرسمية، وبتاخد مفعول: rebatir un argumento."},
+        {"id": "u4l1-5", "es": "concluir", "ar": "يستنتج", "hint": "كونكلوير", "exampleEs": "Concluye que hace falta más tiempo.", "exampleAr": "بيستنتج إن محتاجين وقت أكتر.", "note": "بعدها que + indicativo أو مصدر: concluye que، concluye diciendo."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: بيأكد إن الإجراء بينجح", "answer": "sostiene que la medida funciona", "accepted": ["sostiene que la medida funciona", "sostiene que el plan funciona"], "explanationAr": "sostener que بعدها indicativo لأنها بتنقل رأي بثقة: funciona مش funcione."}
+    },
+    {
+      "id": "c1-u4-l2",
+      "unit": 4,
+      "index": 2,
+      "titleAr": "روابط الحجة المتقدمة",
+      "objectiveAr": "تربط أفكارك في نص طويل بروابط دقيقة، مش بجمل ورا بعضها",
+      "grammarNoteAr": "الروابط المتقدمة بتفرق في المعنى مش في الشكل بس. no obstante (رغم ذلك) بتعارض، si bien (مع إن) بتعترف بحقيقة قبل ما تعارضها، en tanto que (بينما) بتقارن، a fin de cuentas (في الآخر) بتلخّص، a saber (وهي) بتعدّد. الفرق بين si bien وno obstante إن الأولى بتبدأ بالاعتراف والتانية بتبدأ بالمعارضة، وده اللي بيخلي كتابتك دقيقة.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "El teletrabajo dejó de ser una excepción. Si bien muchas empresas mantienen la oficina como centro de la cultura interna, los datos muestran que la productividad no depende del lugar. No obstante, medir esa productividad sigue siendo un problema: la mayoría de los indicadores cuentan horas, en tanto que el trabajo real se mide por entregas. A fin de cuentas, la discusión tiene tres frentes, a saber: confianza, herramientas y reglas claras. Sin esos tres, cualquier modelo fracasa, y la oficina no salva a nadie por sí sola.", "ar": "الشغل من البيت مابقاش استثناء. مع إن شركات كتير لسه شايفة المكتب مركز الثقافة الداخلية، الأرقام بتقول إن الإنتاجية مش مرتبطة بالمكان. رغم ذلك، قياس الإنتاجية لسه مشكلة: أغلب المؤشرات بتعد الساعات، بينما الشغل الحقيقي بيتقاس بالتسليمات. في الآخر، النقاش فيه تلات جبهات، وهي: الثقة والأدوات والقواعد الواضحة. من غير التلاتة دول، أي نموذج بيفشل، والمكتب لوحده مش بينقذ حد."}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع النص واختار: إيه المشكلة اللي بيطرحها النص؟",
+        "options": ["إن المؤشرات بتقيس الساعات مش الشغل الحقيقي", "إن الشغل من البيت أقل إنتاجية", "إن المكاتب اتقفلت خلاص", "إن الموظفين مش عايزين يرجعوا"],
+        "answerAr": "إن المؤشرات بتقيس الساعات مش الشغل الحقيقي",
+        "explanationAr": "النص بيقول los indicadores cuentan horas, en tanto que el trabajo real se mide por entregas."
+      },
+      "vocab": [
+        {"id": "u4l2-1", "es": "no obstante", "ar": "رغم ذلك", "hint": "نو أوبستانتي", "exampleEs": "No obstante, la cifra sigue siendo baja.", "exampleAr": "رغم ذلك، الرقم لسه قليل.", "note": "زي sin embargo بس أكتر رسمية، وبتيجي في الكتابة والتقارير."},
+        {"id": "u4l2-2", "es": "si bien", "ar": "مع إن", "hint": "سي بيين", "exampleEs": "Si bien hay avances, falta mucho.", "exampleAr": "مع إن فيه تقدم، لسه ناقص كتير.", "note": "بعدها indicativo غالبًا، وبتعترف بحقيقة قبل ما تقول اللي ضدها."},
+        {"id": "u4l2-3", "es": "a fin de cuentas", "ar": "في الآخر", "hint": "أ فين دي كوينتاس", "exampleEs": "A fin de cuentas, lo que importa es el resultado.", "exampleAr": "في الآخر، اللي يهم هو النتيجة.", "note": "بتلخّص الحكم النهائي بعد تفاصيل كتير."},
+        {"id": "u4l2-4", "es": "en tanto que", "ar": "بينما", "hint": "إن تانتو كي", "exampleEs": "El primero mide calidad, en tanto que el segundo mide cantidad.", "exampleAr": "الأول بيقيس الجودة، بينما التاني بيقيس الكمية.", "note": "زي mientras بس أكتر رسمية، وبتستخدم للمقارنة بين حاجتين."},
+        {"id": "u4l2-5", "es": "a saber", "ar": "وهي كالتالي", "hint": "أ سابير", "exampleEs": "Hay tres factores: a saber, tiempo, dinero y apoyo.", "exampleAr": "فيه تلات عوامل، وهي: الوقت والفلوس والدعم.", "note": "رسمية جدًا، وبتقدّم تفصيل لقائمة ذكرتها قبلها."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: مع إن فيه تقدم، لسه ناقص كتير", "answer": "si bien hay avances falta mucho", "accepted": ["si bien hay avances, falta mucho", "si bien hay avances falta mucho todavia"], "explanationAr": "si bien معناها مع إن، وبعدها indicativo: hay avances، وبعد الفاصلة بتقول اللي ناقص."}
+    },
+    {
+      "id": "c1-u4-l3",
+      "unit": 4,
+      "index": 3,
+      "titleAr": "نقل الكلام والتحفظ",
+      "objectiveAr": "تنقل خبر أو كلام حد تاني من غير ما تنسبله حاجة مش مؤكدة",
+      "grammarNoteAr": "لما تنقل كلام حد، الإسباني بيستخدم أدوات بتبيّن مصدر المعلومة ومدى تأكدها: según (حسب)، al parecer (على ما يبدو)، de acuerdo con (وفقًا لـ)، supuestamente (من المفروض)، presuntamente (بشكل مفترض). الكلمتين الأخيرتين مهمين في الأخبار: معناها إن الحاجة لسه مش مثبتة، وده بيحميك من الاتهام. الفرق بين al parecer وsupuestamente إن الأولى بتعبّر عن انطباعك، والتانية عن كلام منقول.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "De acuerdo con dos personas cercanas a la investigación, el contrato se firmó sin revisión legal. Al parecer, la firma se hizo en una reunión que no quedó registrada. Según el comunicado de la empresa, el proceso cumplió todos los requisitos. El presuntamente responsable del área negó las irregularidades y, supuestamente, pidió una reunión con la dirección esta semana. Ninguna de las partes quiso confirmar la información.", "ar": "وفقًا لشخصين قريبين من التحقيق، العقد اتوقّع من غير مراجعة قانونية. على ما يبدو، التوقيع حصل في اجتماع ما اتسجلش. حسب بيان الشركة، العملية استوفت كل الشروط. المسؤول المفترض عن القطاع نفى المخالفات، ومن المفروض إنه طلب اجتماع مع الإدارة الأسبوع ده. ولا طرف من الأطراف رضي يأكد المعلومة."}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع النص واختار: إيه اللي لسه مش مؤكد في الخبر؟",
+        "options": ["إن العقد اتوقّع من غير مراجعة قانونية", "إن الشركة أصدرت بيان", "إن فيه تحقيق", "إن فيه قطاع اسمه القانوني"],
+        "answerAr": "إن العقد اتوقّع من غير مراجعة قانونية",
+        "explanationAr": "المعلومة دي جاية من de acuerdo con dos personas cercanas، وal parecer، يعني منقولة ومش مؤكدة رسميًا."
+      },
+      "vocab": [
+        {"id": "u4l3-1", "es": "según", "ar": "حسب", "hint": "سيغون", "exampleEs": "Según el informe, las ventas bajaron.", "exampleAr": "حسب التقرير، المبيعات قلت.", "note": "بتنسب المعلومة لمصدرها، وبعدها اسم أو جملة: según el informe / según dicen."},
+        {"id": "u4l3-2", "es": "al parecer", "ar": "على ما يبدو", "hint": "أل باريسير", "exampleEs": "Al parecer, la reunión se canceló.", "exampleAr": "على ما يبدو، الاجتماع اتلغى.", "note": "بتخفف التأكيد، ومفيدة لما المعلومة مش رسمية."},
+        {"id": "u4l3-3", "es": "presuntamente", "ar": "بشكل مفترض", "hint": "بريسونتابليمنتي", "exampleEs": "El presuntamente responsable negó todo.", "exampleAr": "المسؤول المفترض نفى كل حاجة.", "note": "كلمة إخبارية مهمة: المسؤولية لسه مش مثبتة، وبتستخدمها عشان ما تتهمش حد."},
+        {"id": "u4l3-4", "es": "supuestamente", "ar": "من المفروض", "hint": "سوبويستامنتي", "exampleEs": "Supuestamente llegaba a las nueve.", "exampleAr": "من المفروض كان هيوصل الساعة تسعة.", "note": "بتستخدم لما الكلام منقول ومش متأكد منه، وبتدّي نبرة شك خفيفة."},
+        {"id": "u4l3-5", "es": "de acuerdo con", "ar": "وفقًا لـ", "hint": "دي أكويردو كون", "exampleEs": "De acuerdo con la empresa, no hubo despidos.", "exampleAr": "وفقًا للشركة، مفيش تسريحات.", "note": "زي según بس أكتر رسمية، وبتنفع في التقرير والإيميل."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: حسب التقرير، المبيعات قلت", "answer": "según el informe, las ventas bajaron", "accepted": ["según el informe, las ventas bajaron", "segun el informe las ventas bajaron"], "explanationAr": "según + المصدر، وبعدها الجملة عادي في الماضي: bajaron."}
+    },
+    {
+      "id": "c1-u4-l4",
+      "unit": 4,
+      "index": 4,
+      "titleAr": "السمع بالسرعة الطبيعية",
+      "objectiveAr": "تفهم الكلام السريع مع تعبيرات الحشو والاختصارات اللي الناس بتقولها",
+      "grammarNoteAr": "لما الإسباني بيتكلم بسرعة، الكلام بيتوصل ببعضه وبيدخل فيه كلمات حشو: este... (يعني)، bueno (طيب)، ¿me entiendes? (فاهمني؟)، ¿cachai? وpo في تشيلي. الكلمات دي مش غلط، دي علامة كلام طبيعي، ومش بتتكتب في النص الرسمي. لو سمعت كلمة مش مفهومة، غالبًا هي من النوع ده، وتركيزك المفروض يبقى على الفعل والاسم مش على الحشو.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "Bueno, ¿y qué pasó con el trabajo?", "ar": "طيب، وإيه اللي حصل في الشغل؟", "speaker": "Rocío"},
+        {"es": "Este..., me llamaron, pero no sé, po. Igual no me convenció.", "ar": "يعني... كلموني، بس مش عارف بقة. على أي حال مش مقتنع.", "speaker": "Nico"},
+        {"es": "¿Por qué? Si era más plata, ¿cachai?", "ar": "ليه؟ كان فيه فلوس أكتر، فاهم؟", "speaker": "Rocío"},
+        {"es": "Sí, pero era lejos. O sea, dos horas de viaje, ¿me entiendes?", "ar": "أيوه، بس كان بعيد. يعني ساعتين سكة، فاهمني؟", "speaker": "Nico"},
+        {"es": "Buena, ahí tienes razón.", "ar": "تمام، هنا معاك حق.", "speaker": "Rocío"},
+        {"es": "Total, sigo buscando.", "ar": "في الآخر، لسه بدور.", "speaker": "Nico"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: ليه ما قبلش الشغل؟",
+        "options": ["لأنه بعيد أوي", "لأن الفلوس قليلة", "لأن المدير وحش", "لأنه مش لاقي مواصلات"],
+        "answerAr": "لأنه بعيد أوي",
+        "explanationAr": "قال sí, pero era lejos. O sea, dos horas de viaje، يعني المشكلة في المسافة مش الفلوس."
+      },
+      "vocab": [
+        {"id": "u4l4-1", "es": "¿cachai?", "ar": "فاهم؟", "hint": "كاشاي", "exampleEs": "Es más barato, ¿cachai?", "exampleAr": "ده أرخص، فاهم؟", "note": "تشيلية، من الفعل cachar. بتتقال آخر الجملة عشان تتأكد إن اللي قدامك فهم."},
+        {"id": "u4l4-2", "es": "po", "ar": "بقة", "hint": "بو", "exampleEs": "Ya po, apúrate.", "exampleAr": "بقة، استعجل.", "note": "تشيلية، اختصار pues. بتضيف إلحاح أو تأكيد، وبتيجي آخر الجملة."},
+        {"id": "u4l4-3", "es": "este...", "ar": "يعني...", "hint": "إستي", "exampleEs": "Este..., no sé cómo decirlo.", "exampleAr": "يعني... مش عارف أقولها إزاي.", "note": "تعبئة كلام شائعة جدًا لما حد بيفكر. متستخدمهاش في الكتابة."},
+        {"id": "u4l4-4", "es": "¿me entiendes?", "ar": "فاهمني؟", "hint": "مي إنتينديس", "exampleEs": "No es personal, ¿me entiendes?", "exampleAr": "الموضوع مش شخصي، فاهمني؟", "note": "بتتقال عشان تتأكد إن كلامك وصل، ونبرتها بتفرق بين الود والدفاع."},
+        {"id": "u4l4-5", "es": "bueno", "ar": "طيب", "hint": "بوينو", "exampleEs": "Bueno, ya veremos.", "exampleAr": "طيب، هنشوف.", "note": "في الكلام معناها طيب أو خلاص، وبتستخدم عشان تبدأ كلامك أو تغيّر الموضوع."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: طيب، هنشوف", "answer": "bueno ya veremos", "accepted": ["bueno, ya veremos", "bueno ya veremos"], "explanationAr": "bueno في الكلام معناها طيب، وya veremos معناها هنشوف."}
+    },
+    {
+      "id": "c1-u4-l5",
+      "unit": 4,
+      "index": 5,
+      "titleAr": "المناقشة والاعتراض",
+      "objectiveAr": "تدافع عن رأيك في اجتماع، وتعترف بنقطة الخصم من غير ما تسيب موقفك",
+      "grammarNoteAr": "الجدل الرابح في الإسباني بيبدأ باعتراف: reconozco que (بعتبر إن) أو si bien es cierto (مع إنه صحيح)، وبعدها الاعتراض بـ no comparto (مش متفق) أو de ninguna manera (مستحيل). الترتيب ده بيخليك مقنع لأنك بتبيّن إنك سمعت الطرف التاني. وen todo caso (على أي حال) بتستخدمها عشان تلفت النقاش لنقطة تانية لما الموضوع يطول.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "Reconozco que el plan tiene riesgos, pero los riesgos de no hacer nada son mayores.", "ar": "بعتبر إن الخطة فيها مخاطر، بس مخاطر إننا ما نعملش حاجة أكبر.", "speaker": "Elena"},
+        {"es": "Si bien es cierto que avanzamos, el ritmo es lento y el equipo está cansado.", "ar": "مع إنه صحيح إننا تقدمنا، السرعة بطيئة والفريق تعبان.", "speaker": "Pablo"},
+        {"es": "No comparto esa lectura. El equipo está cansado de trabajar sin prioridades claras.", "ar": "أنا مش متفق مع القراءة دي. الفريق تعبان من الشغل من غير أولويات واضحة.", "speaker": "Elena"},
+        {"es": "En todo caso, necesitamos más datos antes de decidir.", "ar": "على أي حال، محتاجين بيانات أكتر قبل ما نقرر.", "speaker": "Pablo"},
+        {"es": "De ninguna manera vamos a decidir hoy. Propongo una semana de prueba.", "ar": "مستحيل نقرر النهاردة. أنا أقترح أسبوع تجربة.", "speaker": "Elena"}
+      ],
+      "comprehension": {
+        "questionAr": "اسمع الحوار واختار: إيه الاقتراح الأخير في الاجتماع؟",
+        "options": ["أسبوع تجربة قبل القرار", "الموافقة على الخطة فورًا", "إلغاء الخطة", "تأجيل الموضوع لشهر"],
+        "answerAr": "أسبوع تجربة قبل القرار",
+        "explanationAr": "آخر جملة: de ninguna manera vamos a decidir hoy, propongo una semana de prueba."
+      },
+      "vocab": [
+        {"id": "u4l5-1", "es": "reconozco que", "ar": "بعتبر إن", "hint": "ريكونوسكو كي", "exampleEs": "Reconozco que el plan tiene riesgos.", "exampleAr": "بعتبر إن الخطة فيها مخاطر.", "note": "اعتراف بيدّي كلامك مصداقية قبل ما تعارض، وبعده indicativo."},
+        {"id": "u4l5-2", "es": "si bien es cierto", "ar": "مع إنه صحيح", "hint": "سي بيين إس سيرتو", "exampleEs": "Si bien es cierto que avanzamos, el ritmo es lento.", "exampleAr": "مع إنه صحيح إننا تقدمنا، السرعة بطيئة.", "note": "بتفتح اعتراف، وبعده غالبًا pero أو sin embargo."},
+        {"id": "u4l5-3", "es": "no comparto", "ar": "مش متفق", "hint": "نو كومبارتو", "exampleEs": "No comparto esa conclusión.", "exampleAr": "أنا مش متفق مع الاستنتاج ده.", "note": "طريقة مهنية للاعتراض، ألطف بكتير من estás equivocado."},
+        {"id": "u4l5-4", "es": "de ninguna manera", "ar": "مستحيل", "hint": "دي نينغونا مانيرا", "exampleEs": "De ninguna manera aceptaría esas condiciones.", "exampleAr": "مستحيل أقبل الشروط دي.", "note": "رفض قوي. في الجدل المهني استخدمها لما تكون جد، لأنها بتقفل الباب."},
+        {"id": "u4l5-5", "es": "en todo caso", "ar": "على أي حال", "hint": "إن تودو كاسو", "exampleEs": "En todo caso, necesitamos más datos.", "exampleAr": "على أي حال، محتاجين بيانات أكتر.", "note": "بتلفت النقاش لنقطة تانية أو بتقلل أهمية الاعتراض اللي قبله."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: أنا مش متفق مع الاستنتاج ده", "answer": "no comparto esa conclusión", "accepted": ["no comparto esa conclusión", "no comparto esa conclusion"], "explanationAr": "no comparto معناها مش متفق، وبعدها المفعول على طول: esa conclusión."}
+    }
+  ]
+}
