@@ -3,7 +3,7 @@ name: shots
 on:
   workflow_dispatch:
   push:
-    branches: [shots-run]
+    branches: [shots-run, shots-now]
 
 permissions:
   contents: write
