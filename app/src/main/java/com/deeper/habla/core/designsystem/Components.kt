@@ -70,14 +70,19 @@ fun HablaCard(
             modifier = Modifier.padding(HablaSpacing.lg),
             verticalArrangement = Arrangement.spacedBy(HablaSpacing.sm),
             content = content,
-
         )
     }
 }
 
 /** heightIn, not height: large font scales must grow the button, not clip the label. */
 @Composable
-fun PrimaryButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, enabled: Boolean = true) {
+fun PrimaryButton(
+    text: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    @DrawableRes icon: Int? = null,
+) {
     Button(
         onClick = onClick,
         enabled = enabled,
@@ -87,8 +92,13 @@ fun PrimaryButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifi
             disabledContentColor = HablaTheme.colors.disabledContent,
         ),
         modifier = modifier.fillMaxWidth().heightIn(min = HablaSpacing.buttonHeight),
-
-    ) { Text(text, style = MaterialTheme.typography.labelLarge) }
+    ) {
+        if (icon != null) {
+            Icon(painterResource(icon), contentDescription = null, Modifier.size(20.dp))
+            Spacer(Modifier.width(HablaSpacing.sm))
+        }
+        Text(text, style = MaterialTheme.typography.titleSmall, textAlign = TextAlign.Center)
+    }
 }
 
 @Composable
@@ -98,14 +108,14 @@ fun SecondaryButton(text: String, onClick: () -> Unit, modifier: Modifier = Modi
         enabled = enabled,
         shape = ButtonShape,
         modifier = modifier.fillMaxWidth().heightIn(min = HablaSpacing.buttonHeight),
-    ) { Text(text, style = MaterialTheme.typography.labelLarge) }
+    ) { Text(text, style = MaterialTheme.typography.labelLarge, textAlign = TextAlign.Center) }
 }
 
 @Composable
 fun HablaProgressBar(progress: Float, modifier: Modifier = Modifier) {
+    val animated by animateFloatAsState(progress.coerceIn(0f, 1f), tween(300), label = "progress")
     LinearProgressIndicator(
-
-        progress = { progress.coerceIn(0f, 1f) },
+        progress = { animated },
         modifier = modifier.fillMaxWidth().height(8.dp),
         color = MaterialTheme.colorScheme.primary,
         trackColor = MaterialTheme.colorScheme.surfaceVariant,
@@ -240,3 +250,4 @@ fun LevelBadge(level: String) {
         )
     }
 }
+
