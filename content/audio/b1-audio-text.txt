@@ -1,0 +1,278 @@
+ayer
+Ayer trabajé hasta tarde.
+anoche
+Anoche vi una película muy buena.
+la semana pasada
+La semana pasada visité a mi tía.
+el fin de semana
+El fin de semana descansé en casa.
+de repente
+De repente empezó a llover.
+¿Qué hiciste ayer?
+Trabajé todo el día y llegué muy cansado.
+¡Qué pesado! ¿Y anoche?
+Anoche descansé y vi una serie.
+pedir
+Pedí una sopa de pollo.
+el plato
+Este plato está delicioso.
+la cuenta
+La cuenta, por favor.
+probar
+¿Quieres probar mi comida?
+delicioso
+La comida estaba deliciosa.
+¿Ya pediste?
+Sí, pedí pollo con arroz.
+Yo también quiero probar eso.
+Está delicioso, te va a gustar.
+el mercado
+Fui al mercado temprano.
+barato
+La fruta estaba muy barata.
+caro
+Todo está caro este mes.
+regatear
+Regateé con el vendedor.
+la fruta
+Compré fruta para la semana.
+¿Qué hiciste el sábado?
+Fui al mercado y compré fruta.
+¿Estaba caro?
+No, estuvo bastante barato.
+cuando era niño
+Cuando era niño, jugaba en la calle.
+la calle
+Los niños jugaban en la calle.
+siempre
+Siempre desayunaba con mi familia.
+antes
+Antes vivía en otro barrio.
+el barrio
+Mi barrio era muy tranquilo.
+¿Cómo era tu barrio antes?
+Era tranquilo. Cuando era niño, jugaba en la calle con mis primos.
+¿Y ahora?
+Ahora hay mucho tráfico.
+estaba lloviendo
+Estaba lloviendo cuando salí de casa.
+mientras
+Mientras cocinaba, escuchaba música.
+el paraguas
+Olvidé el paraguas en casa.
+mojarse
+Me mojé en la lluvia.
+el ruido
+Había mucho ruido en la calle.
+¿Por qué llegaste tarde?
+Estaba esperando el camión y empezó a llover.
+¿No llevabas paraguas?
+No, y me mojé completo.
+el próximo año
+El próximo año viajaré a México.
+ahorrar
+Voy a ahorrar para el viaje.
+la meta
+Mi meta es hablar con fluidez.
+lograr
+Logré un buen trabajo.
+la oportunidad
+Es una buena oportunidad para practicar.
+¿Qué vas a hacer el próximo año?
+Viajaré a México si logro ahorrar.
+¿Y cuál es tu meta?
+Hablar con fluidez y trabajar allá.
+esta noche
+Esta noche voy a estudiar.
+el plan
+¿Cuál es el plan para hoy?
+apenas
+Apenas voy a salir.
+luego
+Luego te llamo.
+más tarde
+Más tarde vamos a comer.
+¿Qué vas a hacer esta noche?
+Voy a estudiar un rato y luego voy a descansar.
+¿Y mañana?
+Mañana tengo plan: vamos a salir con mis primos.
+me gustaría
+Me gustaría aprender a cocinar.
+podría
+¿Podría hablar con el gerente?
+tal vez
+Tal vez viaje en diciembre.
+en tu lugar
+En tu lugar, yo hablaría con ella.
+el consejo
+¿Me das un consejo?
+Me gustaría aprender a cocinar, pero no tengo tiempo.
+En tu lugar, yo empezaría con una receta fácil.
+¿Podría ser algo rápido?
+Sí, tal vez una pasta. Te doy un consejo: cocina el domingo.
+alguna vez
+¿Has estado en España alguna vez?
+nunca
+Nunca he probado el mole.
+ya
+Ya he terminado la tarea.
+todavía no
+Todavía no he comido.
+últimamente
+Últimamente he dormido poco.
+No, nunca. Todavía no he salido de Latinoamérica.
+¿Y qué has hecho últimamente?
+He trabajado mucho y ya terminé un proyecto.
+el tiempo libre
+En mi tiempo libre leo.
+avisar
+Te aviso cuando llegue.
+quedar
+¿Quedamos a las siete?
+la cita
+Tengo una cita con el dentista.
+confirmar
+¿Puedes confirmar la cita?
+¿Nos vemos el sábado?
+Si tengo tiempo libre, sí. Te aviso el viernes.
+Perfecto. ¿Quedamos a las siete?
+Sí, y confirmo la cita en la mañana.
+creo que
+Creo que es una buena idea.
+me parece que
+Me parece que está muy caro.
+en mi opinión
+En mi opinión, el plan es bueno.
+estar de acuerdo
+Estoy de acuerdo contigo.
+el punto de vista
+Respeto tu punto de vista.
+En mi opinión, el plan es muy caro.
+Me parece que tienes razón, pero creo que vale la pena.
+No estoy de acuerdo. Hay opciones más baratas.
+por eso
+Llovió mucho, por eso no salimos.
+así que
+Estaba tarde, así que tomé un taxi.
+ya que
+Ya que estás aquí, ayúdame.
+debido a
+No viajé debido a la lluvia.
+gracias a
+Aprobé gracias a tu ayuda.
+¿Por qué no viniste a la junta?
+No había transporte, así que me quedé en casa.
+Ya que estás en línea, ¿me ayudas con el correo?
+Claro, por eso estoy aquí.
+aunque
+Aunque es difícil, me gusta.
+sin embargo
+Es caro; sin embargo, vale la pena.
+por otro lado
+Por otro lado, el plan tiene ventajas.
+en cambio
+Mi hermano es tranquilo; en cambio, yo hablo mucho.
+a pesar de
+A pesar del cansancio, terminé.
+El trabajo está lejos.
+Es cierto; sin embargo, el sueldo es bueno.
+Aunque paga bien, pierdo dos horas en el tráfico.
+Por otro lado, tienes más experiencia.
+ojalá
+Ojalá tengas suerte.
+espero que
+Espero que todo salga bien.
+es importante que
+Es importante que practiques todos los días.
+quizás
+Quizás llueva mañana.
+recomiendo que
+Recomiendo que empieces hoy.
+Quiero que vengas a la fiesta.
+Ojalá pueda. Es importante que termine el trabajo primero.
+Quizás te dé tiempo.
+Espero que sí. Te aviso.
+lo que
+Lo que más me gusta es viajar.
+el lugar donde
+Es el lugar donde trabajaba mi papá.
+la persona que
+Es la persona que me ayudó.
+el día en que
+Recuerdo el día en que nos conocimos.
+todo lo que
+Hice todo lo que pude.
+¿Es este el lugar donde trabajas?
+Sí, es el lugar donde empecé hace dos años.
+¿Y la persona que te ayudó?
+Es mi jefa. Todo lo que sé lo aprendí aquí.
+la entrevista
+Tuve una entrevista ayer.
+el currículum
+Envié mi currículum por correo.
+el sueldo
+El sueldo es bueno.
+el puesto
+Apliqué para un puesto nuevo.
+contratar
+La empresa me contrató.
+Buenas tardes, ¿cómo se llama usted?
+Me llamo Ahmed y tengo experiencia en ventas.
+¿Por qué quiere este puesto?
+Me gustaría crecer y aprender más.
+la junta
+La junta es a las diez.
+adjuntar
+Le adjunto el archivo.
+posponer
+Vamos a posponer la junta.
+el plazo
+El plazo termina el viernes.
+agradecer
+Le agradezco su ayuda.
+¿Podría confirmar la junta del jueves?
+Sí, pero voy a posponerla una hora.
+Perfecto. Le adjunto la agenda.
+Gracias, le agradezco el aviso.
+hacer ejercicio
+Hago ejercicio tres veces por semana.
+el estrés
+El estrés no me deja dormir.
+descansar
+Necesito descansar más.
+la salud
+La salud es lo más importante.
+sentirme
+Hoy me siento muy bien.
+¿Cómo te sientes hoy?
+Me siento cansado. Tengo mucho estrés en el trabajo.
+¿Haces ejercicio?
+Poco. Necesito descansar más y cuidar mi salud.
+el boleto
+Compré el boleto en línea.
+el vuelo
+El vuelo sale a las seis.
+la maleta
+Mi maleta pesa mucho.
+hospedarse
+Me hospedé en un hotel pequeño.
+el itinerario
+¿Me muestra el itinerario?
+Disculpe, ¿dónde está la puerta de embarque?
+Tome el pasillo a la derecha y suba al segundo piso.
+Gracias. ¿Y mi maleta?
+Su equipaje va directo a su destino.
+la trama
+La trama es muy interesante.
+el personaje
+Mi personaje favorito es el hermano.
+el estreno
+El estreno es el viernes.
+la reseña
+Leí una reseña muy buena.
+el desenlace
+El desenlace me sorprendió.
+¿Ya viste la serie nueva?
+Sí, el estreno fue el viernes.
+¿Y qué tal la trama?
+Me contaron que el desenlace es fuerte. Leí una reseña que dice que es lo mejor del año.

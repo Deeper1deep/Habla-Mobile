@@ -108,4 +108,12 @@
         <item>سبت</item>
         <item>حد</item>
     </string-array>
+    <string name="dialogue_title">الحوار</string>
+    <string name="reader_done">خلصت القراءة</string>
+    <string name="nav_course">الكورس</string>
+    <string name="course_title">الكورس</string>
+    <string name="course_subtitle">كل الدروس من A1 لـ C1، اختار أي درس وابدأ</string>
+    <string name="course_level_count">%1$d درس</string>
+    <string name="course_lesson_position">الوحدة %1$d · الدرس %2$d</string>
 </resources>
+

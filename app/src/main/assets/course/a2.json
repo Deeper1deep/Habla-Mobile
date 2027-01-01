@@ -1,0 +1,1940 @@
+{
+  "level": "A2",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "a2-u1-l1",
+      "unit": 1,
+      "index": 1,
+      "titleAr": "إمبارح عملت إيه؟",
+      "objectiveAr": "تحكي عن حاجة حصلت في وقت معين في الماضي باستخدام الماضي البسيط",
+      "grammarNoteAr": "الماضي البسيط (pretérito indefinido) للحدث اللي خلص في وقت معين. الأفعال اللي بتخلص بـ -ar بتاخد: -é، -aste، -ó، -amos، -aron (hablé، hablaste، habló، hablamos، hablaron). والأفعال اللي بتخلص بـ -er أو -ir بتاخد: -í، -iste، -ió، -imos، -ieron (comí، comiste، comió، comimos، comieron). خد بالك من النبرة: hablo (بحكي) و habló (حكى).",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Sofía",
+          "es": "¿Qué hiciste el sábado pasado?",
+          "ar": "عملت إيه السبت اللي فات؟"
+        },
+        {
+          "speaker": "Mateo",
+          "es": "Visité a mi abuela y cociné para toda la familia.",
+          "ar": "زرت جدتي وطبخت للعيلة كلها."
+        },
+        {
+          "speaker": "Sofía",
+          "es": "¡Qué rico! ¿Y el domingo?",
+          "ar": "جامد! ويوم الأحد؟"
+        },
+        {
+          "speaker": "Mateo",
+          "es": "Estudié en la mañana y en la tarde caminé por el parque.",
+          "ar": "ذاكرت الصبح وبعد الضهر مشيت في الجنينة."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي عمله ماتيو يوم السبت؟",
+        "options": [
+          "زار جدته وطبخ للعيلة كلها",
+          "اشتغل طول اليوم",
+          "راح السينما مع أخته",
+          "درس في البيت"
+        ],
+        "answerAr": "زار جدته وطبخ للعيلة كلها",
+        "explanationAr": "ماتيو بيقول Visité a mi abuela y cociné para toda la familia، يعني زار جدته وطبخ للعيلة كلها."
+      },
+      "vocab": [
+        {
+          "id": "a2-u1-l1-sabado-pasado",
+          "es": "el sábado pasado",
+          "ar": "السبت اللي فات",
+          "hint": "إل سابادو باسادو",
+          "exampleEs": "El sábado pasado visité a mi abuela.",
+          "exampleAr": "السبت اللي فات زرت جدتي.",
+          "note": "sábado مذكر، وعشان كده بنقول pasado مش pasada"
+        },
+        {
+          "id": "a2-u1-l1-visitar",
+          "es": "visitar",
+          "ar": "يزور",
+          "hint": "فيزيتار",
+          "exampleEs": "Visité a mi abuela.",
+          "exampleAr": "زرت جدتي.",
+          "note": "مع الأشخاص بنحط a: visité a mi abuela"
+        },
+        {
+          "id": "a2-u1-l1-cocinar",
+          "es": "cocinar",
+          "ar": "يطبخ",
+          "hint": "كوسينار",
+          "exampleEs": "Cociné para toda la familia.",
+          "exampleAr": "طبخت للعيلة كلها.",
+          "note": "منها la cocina (المطبخ) و el cocinero (الطباخ)"
+        },
+        {
+          "id": "a2-u1-l1-terminar",
+          "es": "terminar",
+          "ar": "يخلص",
+          "hint": "تيرمينار",
+          "exampleEs": "Terminé la tarea a las ocho.",
+          "exampleAr": "خلصت الواجب الساعة تمانية.",
+          "note": "عكسها empezar (يبدأ)"
+        },
+        {
+          "id": "a2-u1-l1-en-la-tarde",
+          "es": "en la tarde",
+          "ar": "بعد الضهر",
+          "hint": "إن لا تاردي",
+          "exampleEs": "En la tarde caminé por el parque.",
+          "exampleAr": "بعد الضهر مشيت في الجنينة.",
+          "note": "في أمريكا اللاتينية بيقولوا en la tarde و en la mañana أكتر من por la tarde"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: السبت اللي فات زرت جدتي",
+        "answer": "El sábado pasado visité a mi abuela.",
+        "accepted": [
+          "el sabado pasado visite a mi abuela",
+          "visite a mi abuela el sabado pasado",
+          "el sabado pasado visite a mi abuela."
+        ],
+        "explanationAr": "visitar في الماضي مع أنا بيبقى visité، ومع الأشخاص بنحط a: visité a mi abuela."
+      }
+    },
+    {
+      "id": "a2-u1-l2",
+      "unit": 1,
+      "index": 2,
+      "titleAr": "رحلة فيها مفاجآت",
+      "objectiveAr": "تحكي عن رحلة باستخدام أفعال الماضي غير المنتظمة",
+      "grammarNoteAr": "أفعال مهمة في الماضي البسيط بتتغير شكلها: ir و ser الاتنين بيبقوا fui، fui، fue، fuimos، fueron. وكمان: estar → estuve، tener → tuve، poder → pude، hacer → hice، venir → vine، decir → dije. دي أفعال لازم تحفظها لأنها مش بتتبع النهايات العادية.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Valeria",
+          "es": "¿Cómo te fue en el viaje a la playa?",
+          "ar": "الرحلة للساحل كانت عاملة إيه؟"
+        },
+        {
+          "speaker": "Andrés",
+          "es": "Muy bien. Estuve tres días en la costa y tuve un problema pequeño.",
+          "ar": "تمام أوي. قعدت تلات أيام على الساحل وحصلي مشكلة صغيرة."
+        },
+        {
+          "speaker": "Valeria",
+          "es": "¿Qué pasó?",
+          "ar": "حصل إيه؟"
+        },
+        {
+          "speaker": "Andrés",
+          "es": "No pude entrar al hotel al principio, pero al final el gerente vino y me ayudó.",
+          "ar": "مقدرتش أدخل الفندق في الأول، بس في الآخر المدير جه وساعدني."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه المشكلة اللي حصلت لأندريس في الرحلة؟",
+        "options": [
+          "مقدرش يدخل الفندق في الأول",
+          "اتأخر على الطيارة",
+          "نسي شنطته",
+          "ما لقيش أوضة فاضية"
+        ],
+        "answerAr": "مقدرش يدخل الفندق في الأول",
+        "explanationAr": "أندريس بيقول No pude entrar al hotel al principio، يعني مقدرش يدخل الفندق في الأول، وبعدين المدير جه وساعده."
+      },
+      "vocab": [
+        {
+          "id": "a2-u1-l2-viaje",
+          "es": "el viaje",
+          "ar": "السفرة / الرحلة",
+          "hint": "إل فياخي",
+          "exampleEs": "El viaje a la playa estuvo increíble.",
+          "exampleAr": "السفرة للساحل كانت تحفة.",
+          "note": "viajar فعل (يسافر) و el viaje اسم (السفرة)"
+        },
+        {
+          "id": "a2-u1-l2-estar",
+          "es": "estar",
+          "ar": "يكون (في مكان أو حالة)",
+          "hint": "إستار",
+          "exampleEs": "Estuve en la costa tres días.",
+          "exampleAr": "قعدت على الساحل تلات أيام.",
+          "note": "في الماضي: estuve، estuviste، estuvo، estuvimos، estuvieron"
+        },
+        {
+          "id": "a2-u1-l2-tener",
+          "es": "tener",
+          "ar": "عنده / يحصل له",
+          "hint": "تينير",
+          "exampleEs": "Tuve un problema pequeño.",
+          "exampleAr": "حصلي مشكلة صغيرة.",
+          "note": "في الماضي: tuve، tuviste، tuvo، tuvimos، tuvieron"
+        },
+        {
+          "id": "a2-u1-l2-poder",
+          "es": "poder",
+          "ar": "يقدر",
+          "hint": "بودير",
+          "exampleEs": "No pude entrar al hotel.",
+          "exampleAr": "مقدرتش أدخل الفندق.",
+          "note": "في الماضي: pude، pudiste، pudo، pudimos، pudieron"
+        },
+        {
+          "id": "a2-u1-l2-gerente",
+          "es": "el gerente",
+          "ar": "المدير",
+          "hint": "إل خيرينتي",
+          "exampleEs": "El gerente vino y me ayudó.",
+          "exampleAr": "المدير جه وساعدني.",
+          "note": "في أمريكا اللاتينية بيقولوا gerente لمدير الفندق أو الشركة"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: ما قدرتش أروح امبارح",
+        "answer": "No pude ir ayer.",
+        "accepted": [
+          "no pude ir ayer",
+          "ayer no pude ir"
+        ],
+        "explanationAr": "poder في الماضي مع أنا بيبقى pude، وبعدها الفعل في المصدر: pude ir."
+      }
+    },
+    {
+      "id": "a2-u1-l3",
+      "unit": 1,
+      "index": 3,
+      "titleAr": "زمان في الحي",
+      "objectiveAr": "توصف حاجة كانت بتتعمل دايمًا في الماضي باستخدام الماضي الناقص",
+      "grammarNoteAr": "الماضي الناقص (imperfecto) بتستخدمه للوصف والعادات في الماضي. الأفعال اللي بـ -ar بتاخد: -aba، -abas، -aba، -ábamos، -aban (jugaba، jugabas...). واللي بـ -er أو -ir بتاخد: -ía، -ías، -ía، -íamos، -ían (comía، vivía). وكمان أفعال شاذة: era (كان)، tenía (كان عنده)، estaba (كان)، iba (كان بيروح)، veía (كان بيشوف).",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Lucía",
+          "es": "¿Cómo era tu barrio cuando eras niño?",
+          "ar": "حيّك كان عامل إيه وانت صغير؟"
+        },
+        {
+          "speaker": "Tomás",
+          "es": "Era pequeño y tranquilo. Había una plaza y muchos árboles.",
+          "ar": "كان صغير وهادي. كان فيه ساحة وشجر كتير."
+        },
+        {
+          "speaker": "Lucía",
+          "es": "¿Y qué hacías en las tardes?",
+          "ar": "وكنت بتعمل إيه بعد الضهر؟"
+        },
+        {
+          "speaker": "Tomás",
+          "es": "Jugaba con mis vecinos y veía dibujos animados en casa.",
+          "ar": "كنت بلعب مع جيراني وبتفرج على كارتون في البيت."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي كان بيعمله توماس بعد الضهر وهو صغير؟",
+        "options": [
+          "كان بيلعب مع جيرانه ويتفرج على كارتون",
+          "كان بيذاكر في البيت",
+          "كان بيروح النادي",
+          "كان بيساعد أبوه في الدكان"
+        ],
+        "answerAr": "كان بيلعب مع جيرانه ويتفرج على كارتون",
+        "explanationAr": "توماس بيقول Jugaba con mis vecinos y veía dibujos animados، ودي عادات كانت بتتكرر في الماضي، عشان كده جت بالماضي الناقص."
+      },
+      "vocab": [
+        {
+          "id": "a2-u1-l3-barrio",
+          "es": "el barrio",
+          "ar": "الحي",
+          "hint": "إل باريو",
+          "exampleEs": "Mi barrio era pequeño y tranquilo.",
+          "exampleAr": "حيّي كان صغير وهادي.",
+          "note": "في أمريكا اللاتينية barrio يعني الحي اللي ساكن فيه"
+        },
+        {
+          "id": "a2-u1-l3-plaza",
+          "es": "la plaza",
+          "ar": "الساحة / الميدان",
+          "hint": "لا بلاسا",
+          "exampleEs": "Jugábamos en la plaza del barrio.",
+          "exampleAr": "كنا بنلعب في ساحة الحي.",
+          "note": "المكان الواسع اللي في وسط الحي"
+        },
+        {
+          "id": "a2-u1-l3-jugar",
+          "es": "jugar",
+          "ar": "يلعب",
+          "hint": "خوغار",
+          "exampleEs": "De niño jugaba con mis vecinos.",
+          "exampleAr": "وانا صغير كنت بلعب مع جيراني.",
+          "note": "في الماضي الناقص: jugaba، jugabas، jugaba، jugábamos، jugaban"
+        },
+        {
+          "id": "a2-u1-l3-dibujos-animados",
+          "es": "los dibujos animados",
+          "ar": "الكارتون",
+          "hint": "لوس ديبوخوس أنيمادوس",
+          "exampleEs": "Veía dibujos animados en la tarde.",
+          "exampleAr": "كنت بتفرج على كارتون بعد الضهر.",
+          "note": "بالجمع دايمًا: dibujos animados"
+        },
+        {
+          "id": "a2-u1-l3-de-pequeno",
+          "es": "de pequeño",
+          "ar": "وانت صغير",
+          "hint": "دي بيكينيو",
+          "exampleEs": "De pequeño vivía con mis abuelos.",
+          "exampleAr": "وانا صغير كنت عايش مع جدي وجدتي.",
+          "note": "للمؤنث de pequeña"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: وانا صغير كنت بلعب في الساحة",
+        "answer": "De pequeño jugaba en la plaza.",
+        "accepted": [
+          "de pequeno jugaba en la plaza",
+          "de pequeno yo jugaba en la plaza",
+          "cuando era pequeno jugaba en la plaza"
+        ],
+        "explanationAr": "العادة في الماضي بتتحكي بالماضي الناقص: jugaba مش jugué."
+      }
+    },
+    {
+      "id": "a2-u1-l4",
+      "unit": 1,
+      "index": 4,
+      "titleAr": "قصة حصلت في المكتب",
+      "objectiveAr": "تفرّق بين الحدث اللي حصل والحاجة اللي كانت شغالة في الخلفية",
+      "grammarNoteAr": "في الحكاية، الخلفية والوصف بييجوا بالماضي الناقص (estaba، escribía، era)، والحدث اللي قطعها بييجي بالماضي البسيط (sonó، se fue، pidió). يعني: Mientras yo escribía (الخلفية) se fue la luz (الحدث).",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "es": "Ayer estaba en la oficina cuando sonó el teléfono. Era mi jefa y me pidió un informe para la tarde. Mientras yo escribía, se fue la luz, pero al final entregué todo a tiempo.",
+          "ar": "امبارح كنت في المكتب لما التليفون رن. كانت مديرتي وطلبت مني تقرير لبعد الضهر. وبينما أنا بكتب، النور قطع، بس في الآخر سلّمت كل حاجة في وقتها."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي حصل وهو بيكتب التقرير؟",
+        "options": [
+          "النور قطع",
+          "التليفون رن",
+          "المديرة خرجت",
+          "الكمبيوتر وقع"
+        ],
+        "answerAr": "النور قطع",
+        "explanationAr": "بيقول Mientras yo escribía, se fue la luz، يعني بينما كان بيكتب التقرير النور قطع."
+      },
+      "vocab": [
+        {
+          "id": "a2-u1-l4-sonar",
+          "es": "sonar",
+          "ar": "يرن",
+          "hint": "سونار",
+          "exampleEs": "Cuando sonó el teléfono, estaba en la oficina.",
+          "exampleAr": "لما التليفون رن، كنت في المكتب.",
+          "note": "بيستخدموه للتليفون والمنبه: sonó el teléfono، sonó la alarma"
+        },
+        {
+          "id": "a2-u1-l4-mientras",
+          "es": "mientras",
+          "ar": "بينما",
+          "hint": "ميينتراس",
+          "exampleEs": "Mientras yo escribía, se fue la luz.",
+          "exampleAr": "بينما أنا بكتب، النور قطع.",
+          "note": "بعد mientras الفعل غالبًا بييجي بالماضي الناقص"
+        },
+        {
+          "id": "a2-u1-l4-la-luz",
+          "es": "la luz",
+          "ar": "النور / الكهربا",
+          "hint": "لا لوس",
+          "exampleEs": "Se fue la luz en la oficina.",
+          "exampleAr": "النور قطع في المكتب.",
+          "note": "se fue la luz تعبير شائع يعني النور قطع"
+        },
+        {
+          "id": "a2-u1-l4-entregar",
+          "es": "entregar",
+          "ar": "يسلّم",
+          "hint": "إنتريغار",
+          "exampleEs": "Entregué el informe a tiempo.",
+          "exampleAr": "سلّمت التقرير في وقته.",
+          "note": "entregar حاجة لحد، ومنها la entrega (التسليم)"
+        },
+        {
+          "id": "a2-u1-l4-a-tiempo",
+          "es": "a tiempo",
+          "ar": "في الوقت",
+          "hint": "أ تييمبو",
+          "exampleEs": "Terminé el trabajo a tiempo.",
+          "exampleAr": "خلصت الشغل في وقته.",
+          "note": "عكسها tarde (متأخر)"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: بينما كنت بكتب، التليفون رن",
+        "answer": "Mientras escribía, sonó el teléfono.",
+        "accepted": [
+          "mientras escribia sono el telefono",
+          "sono el telefono mientras escribia",
+          "mientras yo escribia sono el telefono"
+        ],
+        "explanationAr": "الخلفية بالماضي الناقص escribía، والحدث اللي قطعها بالماضي البسيط sonó."
+      }
+    },
+    {
+      "id": "a2-u1-l5",
+      "unit": 1,
+      "index": 5,
+      "titleAr": "جربت إيه قبل كده؟",
+      "objectiveAr": "تحكي عن تجارب حصلت في حياتك وفي وقت قريب باستخدام الماضي التام",
+      "grammarNoteAr": "الماضي التام (pretérito perfecto) بيتكون من he / has / ha / hemos / han + الـ participio. الـ participio للفعل اللي بـ -ar بيبقى -ado (probado)، وللي بـ -er أو -ir بيبقى -ido (comido، vivido). فيه شاذ: hecho، visto، dicho، puesto، vuelto. بنستخدمه للتجارب ولحاجة حصلت في وقت قريب أو السنة دي.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Camila",
+          "es": "¿Alguna vez has probado la comida peruana?",
+          "ar": "عمرك جربت الأكل البيروفي؟"
+        },
+        {
+          "speaker": "Diego",
+          "es": "Sí, he probado el ceviche dos veces. ¿Y tú?",
+          "ar": "أيوه، جربت السيفيتشي مرتين. وانت؟"
+        },
+        {
+          "speaker": "Camila",
+          "es": "Yo nunca he comido ceviche, pero he visto muchos videos.",
+          "ar": "أنا عمري ما أكلت سيفيتشي، بس شفت فيديوهات كتير."
+        },
+        {
+          "speaker": "Diego",
+          "es": "Te va a encantar. Este año he ido a un restaurante peruano increíble.",
+          "ar": "هيعجبك أوي. السنة دي رحت مطعم بيروفي تحفة."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي عمرها ما أكلته كاميلا؟",
+        "options": [
+          "السيفيتشي",
+          "الأرز بالدجاج",
+          "البيتزا",
+          "السمك المقلي"
+        ],
+        "answerAr": "السيفيتشي",
+        "explanationAr": "كاميلا بتقول Yo nunca he comido ceviche، يعني عمرها ما أكلت السيفيتشي."
+      },
+      "vocab": [
+        {
+          "id": "a2-u1-l5-he-probado",
+          "es": "he probado",
+          "ar": "جربت",
+          "hint": "إي بروبادو",
+          "exampleEs": "He probado la comida peruana.",
+          "exampleAr": "جربت الأكل البيروفي.",
+          "note": "من probar، والـ participio بتاعها probado"
+        },
+        {
+          "id": "a2-u1-l5-este-ano",
+          "es": "este año",
+          "ar": "السنة دي",
+          "hint": "إستي أنيو",
+          "exampleEs": "Este año he viajado mucho.",
+          "exampleAr": "السنة دي سافرت كتير.",
+          "note": "مع este año بنستخدم الماضي التام عادة"
+        },
+        {
+          "id": "a2-u1-l5-por-primera-vez",
+          "es": "por primera vez",
+          "ar": "لأول مرة",
+          "hint": "بور بريميرا فيث",
+          "exampleEs": "Por primera vez he cocinado paella.",
+          "exampleAr": "لأول مرة طبخت باييا.",
+          "note": "بتتقال لما تعمل حاجة أول مرة في حياتك"
+        },
+        {
+          "id": "a2-u1-l5-he-estado",
+          "es": "he estado",
+          "ar": "زرت / كنت في",
+          "hint": "إي إستادو",
+          "exampleEs": "He estado en Colombia dos veces.",
+          "exampleAr": "زرت كولومبيا مرتين.",
+          "note": "he estado = كنت في مكان، وبتستعمل كتير للسفر"
+        },
+        {
+          "id": "a2-u1-l5-has-visto",
+          "es": "¿has visto?",
+          "ar": "شفت؟",
+          "hint": "آس بيستو",
+          "exampleEs": "¿Has visto la película nueva?",
+          "exampleAr": "شفت الفيلم الجديد؟",
+          "note": "من ver، والـ participio بتاعها visto"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: شفت الفيلم الجديد؟",
+        "answer": "¿Has visto la película nueva?",
+        "accepted": [
+          "has visto la pelicula nueva",
+          "¿has visto la pelicula nueva?",
+          "ya viste la pelicula nueva"
+        ],
+        "explanationAr": "السؤال عن تجربة بيبقى بالماضي التام: ¿Has visto...? والـ participio بتاع ver هو visto."
+      }
+    },
+    {
+      "id": "a2-u2-l1",
+      "unit": 2,
+      "index": 1,
+      "titleAr": "أحسن من كده",
+      "objectiveAr": "تقارن بين حاجتين أو شخصين باستخدام المقارنة",
+      "grammarNoteAr": "للمقارنة بنستخدم más + صفة + que (أكتر من) أو menos + صفة + que (أقل من)، وللتساوي tan + صفة + como (زي... قد). وفيه صفات شاذة مش بتاخد más: mejor (أحسن)، peor (أسوأ)، mayor (أكبر)، menor (أصغر). متقولش más mejor أبدًا.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Sofía",
+          "es": "¿Cuál es mejor, este café o el de la esquina?",
+          "ar": "إيه الأحسن، القهوة دي ولا اللي في الركن؟"
+        },
+        {
+          "speaker": "Mateo",
+          "es": "El de la esquina es más rico y también es más barato.",
+          "ar": "اللي في الركن أطعم وكمان أرخص."
+        },
+        {
+          "speaker": "Sofía",
+          "es": "¿Y el servicio?",
+          "ar": "والخدمة؟"
+        },
+        {
+          "speaker": "Mateo",
+          "es": "El servicio es tan bueno como el de aquí, pero el lugar es menos ruidoso.",
+          "ar": "الخدمة زي هنا بالظبط، بس المكان هادي أكتر."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي ماتيو قاله عن قهوة الركن؟",
+        "options": [
+          "أطعم وأرخص",
+          "أغلى وأحسن",
+          "أقل لذاذة",
+          "أقرب من هنا"
+        ],
+        "answerAr": "أطعم وأرخص",
+        "explanationAr": "ماتيو بيقول El de la esquina es más rico y también es más barato، يعني أطعم وأرخص."
+      },
+      "vocab": [
+        {
+          "id": "a2-u2-l1-mas-que",
+          "es": "más ... que",
+          "ar": "أكتر من",
+          "hint": "ماس ... كي",
+          "exampleEs": "Este café es más rico que el otro.",
+          "exampleAr": "القهوة دي أطعم من التانية.",
+          "note": "más بتتحط بين الصفة و que"
+        },
+        {
+          "id": "a2-u2-l1-menos-que",
+          "es": "menos ... que",
+          "ar": "أقل من",
+          "hint": "مينوس ... كي",
+          "exampleEs": "El lugar es menos ruidoso que el centro.",
+          "exampleAr": "المكان هادي أقل من وسط البلد.",
+          "note": "عكس más ... que"
+        },
+        {
+          "id": "a2-u2-l1-tan-como",
+          "es": "tan ... como",
+          "ar": "زي ... قد",
+          "hint": "تان ... كومو",
+          "exampleEs": "El servicio es tan bueno como el de aquí.",
+          "exampleAr": "الخدمة زي هنا بالظبط.",
+          "note": "للمقارنة بالتساوي: tan + صفة + como"
+        },
+        {
+          "id": "a2-u2-l1-mejor",
+          "es": "mejor",
+          "ar": "أحسن",
+          "hint": "ميخور",
+          "exampleEs": "Este café es mejor que el otro.",
+          "exampleAr": "القهوة دي أحسن من التانية.",
+          "note": "بتتحط بدل más bueno، ومتقلش más mejor"
+        },
+        {
+          "id": "a2-u2-l1-peor",
+          "es": "peor",
+          "ar": "أسوأ",
+          "hint": "بييور",
+          "exampleEs": "El tráfico es peor en la tarde.",
+          "exampleAr": "الزحمة أسوأ بعد الضهر.",
+          "note": "عكس mejor، وبتتحط بدل más malo"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: القهوة دي أطعم من التانية",
+        "answer": "Este café es más rico que el otro.",
+        "accepted": [
+          "este cafe es mas rico que el otro",
+          "este cafe es mas rico que el otro cafe"
+        ],
+        "explanationAr": "المقارنة: más + الصفة + que. rico هنا بمعنى أطعم."
+      }
+    },
+    {
+      "id": "a2-u2-l2",
+      "unit": 2,
+      "index": 2,
+      "titleAr": "الأحسن في المدينة",
+      "objectiveAr": "تقول إن حاجة هي الأحسن أو الأسوأ في مجموعة",
+      "grammarNoteAr": "التفضيل: el / la / los / las + más + صفة + de (أحسن واحد في). لاحظ إننا بنقول de مش que: el más caro del barrio. ومع mejor و peor: el mejor، la mejor، el peor. و de + el بتتحول del.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Valeria",
+          "es": "¿Cuál es el mejor restaurante de la ciudad?",
+          "ar": "إيه أحسن مطعم في المدينة؟"
+        },
+        {
+          "speaker": "Andrés",
+          "es": "Para mí, es el restaurante de la plaza. Tiene la mejor comida de la zona.",
+          "ar": "بالنسبة لي، مطعم الميدان. عنده أحسن أكل في المنطقة."
+        },
+        {
+          "speaker": "Valeria",
+          "es": "¿Y es caro?",
+          "ar": "وغالي؟"
+        },
+        {
+          "speaker": "Andrés",
+          "es": "Es el más caro del barrio, pero vale la pena.",
+          "ar": "ده الأغلى في الحي، بس يستاهل."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه رأي أندريس في مطعم الميدان؟",
+        "options": [
+          "أحسن مطعم في المنطقة بس أغلى واحد",
+          "أرخص مطعم في المدينة",
+          "مش حلو خالص",
+          "بعيد عن البيت"
+        ],
+        "answerAr": "أحسن مطعم في المنطقة بس أغلى واحد",
+        "explanationAr": "أندريس بيقول إنه عنده la mejor comida de la zona بس هو el más caro del barrio."
+      },
+      "vocab": [
+        {
+          "id": "a2-u2-l2-el-mejor",
+          "es": "el mejor",
+          "ar": "الأحسن",
+          "hint": "إل ميخور",
+          "exampleEs": "Es el mejor restaurante de la ciudad.",
+          "exampleAr": "ده أحسن مطعم في المدينة.",
+          "note": "المؤنث la mejor، والجمع los mejores"
+        },
+        {
+          "id": "a2-u2-l2-el-mas-caro",
+          "es": "el más caro",
+          "ar": "الأغلى",
+          "hint": "إل ماس كارو",
+          "exampleEs": "Es el más caro del barrio.",
+          "exampleAr": "ده الأغلى في الحي.",
+          "note": "في التفضيل بنستخدم de مش que: el más caro del barrio"
+        },
+        {
+          "id": "a2-u2-l2-la-zona",
+          "es": "la zona",
+          "ar": "المنطقة",
+          "hint": "لا ثونا",
+          "exampleEs": "Tiene la mejor comida de la zona.",
+          "exampleAr": "عنده أحسن أكل في المنطقة.",
+          "note": "زونـا = منطقة، وممكن تسمع área برضه"
+        },
+        {
+          "id": "a2-u2-l2-vale-la-pena",
+          "es": "vale la pena",
+          "ar": "يستاهل",
+          "hint": "فالي لا بينا",
+          "exampleEs": "Es caro, pero vale la pena.",
+          "exampleAr": "غالي بس يستاهل.",
+          "note": "تعبير جاهز: vale la pena = يستاهل"
+        },
+        {
+          "id": "a2-u2-l2-el-peor",
+          "es": "el peor",
+          "ar": "الأسوأ",
+          "hint": "إل بييور",
+          "exampleEs": "Es el peor día de la semana.",
+          "exampleAr": "ده أسوأ يوم في الأسبوع.",
+          "note": "عكس el mejor"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: ده أحسن مطعم في المدينة",
+        "answer": "Es el mejor restaurante de la ciudad.",
+        "accepted": [
+          "es el mejor restaurante de la ciudad",
+          "este es el mejor restaurante de la ciudad"
+        ],
+        "explanationAr": "التفضيل بـ el mejor + الاسم + de: el mejor restaurante de la ciudad."
+      }
+    },
+    {
+      "id": "a2-u2-l3",
+      "unit": 2,
+      "index": 3,
+      "titleAr": "اشتريته ولبسته",
+      "objectiveAr": "تستخدم ضمائر المفعول به المباشر بدل ما تكرر اسم الحاجة",
+      "grammarNoteAr": "ضمائر المفعول به المباشر هي lo (مذكر مفرد)، la (مؤنث مفرد)، los (جمع مذكر)، las (جمع مؤنث). بتحل محل الحاجة اللي اتكلمنا عنها وبتيجي قبل الفعل: Compré el vestido → Lo compré. وممكن تتعلق بالمصدر: voy a comprarlo.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Camila",
+          "es": "¿Compraste el vestido azul?",
+          "ar": "اشتريت الفستان الأزرق؟"
+        },
+        {
+          "speaker": "Lucía",
+          "es": "Sí, lo compré ayer. ¿Y los zapatos?",
+          "ar": "أيوه، اشتريته امبارح. والجزمة؟"
+        },
+        {
+          "speaker": "Camila",
+          "es": "Los vi, pero no los compré porque estaban caros.",
+          "ar": "شفتها، بس ما اشتريتهاش عشان كانت غالية."
+        },
+        {
+          "speaker": "Lucía",
+          "es": "¡Qué lástima! La tienda tiene descuento hasta el domingo.",
+          "ar": "خسارة! المحل عليه خصم لحد يوم الأحد."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي كاميلا عملته مع الجزمة؟",
+        "options": [
+          "شافتها بس ما اشتريتهاش",
+          "اشترتها",
+          "جربتها",
+          "رجّعتها"
+        ],
+        "answerAr": "شافتها بس ما اشتريتهاش",
+        "explanationAr": "كاميلا بتقول Los vi, pero no los compré، يعني شافت الجزمة بس ما اشترتهاش."
+      },
+      "vocab": [
+        {
+          "id": "a2-u2-l3-el-vestido",
+          "es": "el vestido",
+          "ar": "الفستان",
+          "hint": "إل بيستيدو",
+          "exampleEs": "¿Compraste el vestido azul?",
+          "exampleAr": "اشتريت الفستان الأزرق؟",
+          "note": "el vestido = فستان، ومنها vestirse (يلبس)"
+        },
+        {
+          "id": "a2-u2-l3-los-zapatos",
+          "es": "los zapatos",
+          "ar": "الجزمة",
+          "hint": "لوس ثاباتوس",
+          "exampleEs": "Los zapatos estaban caros.",
+          "exampleAr": "الجزمة كانت غالية.",
+          "note": "في الإسباني zapatos (زي sapato بالبرتغالي)"
+        },
+        {
+          "id": "a2-u2-l3-el-descuento",
+          "es": "el descuento",
+          "ar": "الخصم",
+          "hint": "إل ديسكوينتو",
+          "exampleEs": "La tienda tiene descuento hasta el domingo.",
+          "exampleAr": "المحل عليه خصم لحد يوم الأحد.",
+          "note": "descuento = تخفيض، وممكن تقول estar en descuento"
+        },
+        {
+          "id": "a2-u2-l3-lo-compre",
+          "es": "lo compré",
+          "ar": "اشتريته",
+          "hint": "لو كومبري",
+          "exampleEs": "Lo compré ayer.",
+          "exampleAr": "اشتريته امبارح.",
+          "note": "lo بترجع على حاجة مذكر مفرد، وبتيجي قبل الفعل"
+        },
+        {
+          "id": "a2-u2-l3-los-vi",
+          "es": "los vi",
+          "ar": "شفتهم",
+          "hint": "لوس في",
+          "exampleEs": "Los vi en la tienda.",
+          "exampleAr": "شفتهم في المحل.",
+          "note": "los للجمع المذكر، وبتيجي قبل vi"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: اشتريته امبارح",
+        "answer": "Lo compré ayer.",
+        "accepted": [
+          "lo compre ayer",
+          "ayer lo compre"
+        ],
+        "explanationAr": "لما نتكلم عن الفستان (مذكر مفرد) بنستخدم lo قبل الفعل: Lo compré ayer."
+      }
+    },
+    {
+      "id": "a2-u2-l4",
+      "unit": 2,
+      "index": 4,
+      "titleAr": "قولّي عليه",
+      "objectiveAr": "تستخدم ضمائر المفعول به غير المباشر تقول لحد عملت إيه",
+      "grammarNoteAr": "ضمائر المفعول غير المباشر: me (لي)، te (ليك)، le (ليه/ليها)، nos (لينا)، les (ليهم). بتيجي قبل الفعل: Le dije a mi mamá. ولما تجتمع مع lo / la / los / las، الاتنين الأولانيين le / les بيتحولوا لـ se: Se lo mandé (بعتلُه هو).",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Diego",
+          "es": "¿Le dijiste a tu mamá que llegamos tarde?",
+          "ar": "قلت لمامتك إحنا هنتأخر؟"
+        },
+        {
+          "speaker": "Tomás",
+          "es": "Sí, le mandé un mensaje. Se lo mandé hace una hora.",
+          "ar": "أيوه، بعتلها رسالة. بعتلها هي من ساعة."
+        },
+        {
+          "speaker": "Diego",
+          "es": "¿Y ella te contestó?",
+          "ar": "وهي ردّت عليك؟"
+        },
+        {
+          "speaker": "Tomás",
+          "es": "Sí, me dijo que no hay problema.",
+          "ar": "أيوه، قالتلي إن مفيش مشكلة."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي عمله توماس عشان يبلّغ أمه؟",
+        "options": [
+          "بعتها رسالة",
+          "كلمها بالتليفون",
+          "زارها في البيت",
+          "قالها في الآخر"
+        ],
+        "answerAr": "بعتها رسالة",
+        "explanationAr": "توماس بيقول le mandé un mensaje، يعني بعتلها رسالة."
+      },
+      "vocab": [
+        {
+          "id": "a2-u2-l4-le-dije",
+          "es": "le dije",
+          "ar": "قلتله",
+          "hint": "لي ديخي",
+          "exampleEs": "Le dije la verdad a mi mamá.",
+          "exampleAr": "قلت لأمي الحقيقة.",
+          "note": "le بترجع على حد مفرد، ولد أو بنت"
+        },
+        {
+          "id": "a2-u2-l4-me-dijo",
+          "es": "me dijo",
+          "ar": "قالي",
+          "hint": "مي ديخو",
+          "exampleEs": "Me dijo que no hay problema.",
+          "exampleAr": "قالي إن مفيش مشكلة.",
+          "note": "me = لي، و dijo = قال"
+        },
+        {
+          "id": "a2-u2-l4-le-mande",
+          "es": "le mandé",
+          "ar": "بعتلُه",
+          "hint": "لي مانديه",
+          "exampleEs": "Le mandé un mensaje a mi mamá.",
+          "exampleAr": "بعتلأمي رسالة.",
+          "note": "mandar = يبعت، و mensaje = رسالة"
+        },
+        {
+          "id": "a2-u2-l4-se-lo",
+          "es": "se lo",
+          "ar": "هو ليه / هو له",
+          "hint": "سي لو",
+          "exampleEs": "Se lo mandé hace una hora.",
+          "exampleAr": "بعتلُه هو من ساعة.",
+          "note": "لما يجتمع le / les مع lo / la بيتحولوا se: se lo، se la"
+        },
+        {
+          "id": "a2-u2-l4-contestar",
+          "es": "contestar",
+          "ar": "يرد",
+          "hint": "كونتيستار",
+          "exampleEs": "Ella me contestó rápido.",
+          "exampleAr": "ردّت عليا بسرعة.",
+          "note": "contestar = يرد، وممكن contestar el teléfono = يرد على التليفون"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: بعتلُه رسالة امبارح",
+        "answer": "Le mandé un mensaje ayer.",
+        "accepted": [
+          "le mande un mensaje ayer",
+          "ayer le mande un mensaje"
+        ],
+        "explanationAr": "le = ليه، و mandé = بعت. ترتيب: le + الفعل + un mensaje."
+      }
+    },
+    {
+      "id": "a2-u2-l5",
+      "unit": 2,
+      "index": 5,
+      "titleAr": "ناوي أعمل إيه",
+      "objectiveAr": "تحكي عن خططك القريبة باستخدام ir a + الفعل",
+      "grammarNoteAr": "للمستقبل القريب بنستخدم ir a + فعل في المصدر: voy a visitar، vas a hacer، va a empezar، vamos a cocinar، van a llegar. التصريف: voy، vas، va، vamos، van. ودي أسهل طريقة تتكلم عن خططك.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Sofía",
+          "es": "¿Qué vas a hacer este fin de semana?",
+          "ar": "هتعمل إيه الويك إند ده؟"
+        },
+        {
+          "speaker": "Mateo",
+          "es": "Voy a visitar a mi familia y después vamos a cocinar juntos.",
+          "ar": "هزور عيلتي وبعدين هنطبخ مع بعض."
+        },
+        {
+          "speaker": "Sofía",
+          "es": "¿Y el lunes?",
+          "ar": "ويوم الاتنين؟"
+        },
+        {
+          "speaker": "Mateo",
+          "es": "El lunes voy a empezar un curso de fotografía.",
+          "ar": "يوم الاتنين هبدأ كورس تصوير."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي هيعمله ماتيو يوم الاتنين؟",
+        "options": [
+          "هيبدأ كورس تصوير",
+          "هيزور عيلته",
+          "هيطبخ مع عيلته",
+          "هيسافر"
+        ],
+        "answerAr": "هيبدأ كورس تصوير",
+        "explanationAr": "ماتيو بيقول El lunes voy a empezar un curso de fotografía، يعني يوم الاتنين هبدأ كورس تصوير."
+      },
+      "vocab": [
+        {
+          "id": "a2-u2-l5-voy-a",
+          "es": "voy a",
+          "ar": "هـ (أنا)",
+          "hint": "بوي أ",
+          "exampleEs": "Voy a visitar a mi familia.",
+          "exampleAr": "هزور عيلتي.",
+          "note": "voy a + فعل في المصدر"
+        },
+        {
+          "id": "a2-u2-l5-vas-a",
+          "es": "vas a",
+          "ar": "هـ (انت)",
+          "hint": "باس أ",
+          "exampleEs": "¿Qué vas a hacer?",
+          "exampleAr": "هتعمل إيه؟",
+          "note": "من ir: voy، vas، va، vamos، van"
+        },
+        {
+          "id": "a2-u2-l5-vamos-a",
+          "es": "vamos a",
+          "ar": "هنـ / تعالوا",
+          "hint": "باموس أ",
+          "exampleEs": "Vamos a cocinar juntos.",
+          "exampleAr": "هنطبخ مع بعض.",
+          "note": "vamos a + مصدر = هنعمل أو تعالوا نعمل"
+        },
+        {
+          "id": "a2-u2-l5-el-curso",
+          "es": "el curso",
+          "ar": "الكورس",
+          "hint": "إل كورسو",
+          "exampleEs": "Voy a empezar un curso de fotografía.",
+          "exampleAr": "هبدأ كورس تصوير.",
+          "note": "curso = دورة أو كورس"
+        },
+        {
+          "id": "a2-u2-l5-juntos",
+          "es": "juntos",
+          "ar": "مع بعض",
+          "hint": "خونتوس",
+          "exampleEs": "Vamos a estudiar juntos.",
+          "exampleAr": "هنذاكر مع بعض.",
+          "note": "للمؤنث juntas"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: هزور عيلتي بكرة",
+        "answer": "Voy a visitar a mi familia mañana.",
+        "accepted": [
+          "voy a visitar a mi familia manana",
+          "manana voy a visitar a mi familia"
+        ],
+        "explanationAr": "المستقبل القريب: voy a + المصدر visitar + a mi familia."
+      }
+    },
+    {
+      "id": "a2-u3-l1",
+      "unit": 3,
+      "index": 1,
+      "titleAr": "في المحل",
+      "objectiveAr": "تسأل عن المقاس وتقيس الهدوم وتدفع في المحل",
+      "grammarNoteAr": "لما تقيس حاجة على نفسك بنستخدم probarse: me pruebo، te pruebas، se prueba. وممكن الضمير يتعلق بالفعل في المصدر: puede probárselo. المقاس بنقوله talla، والدفع بـ con tarjeta (بالكارت) أو en efectivo (كاش).",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Valeria",
+          "es": "Disculpe, ¿tiene este vestido en talla M?",
+          "ar": "لو سمحت، عندك الفستان ده مقاس M؟"
+        },
+        {
+          "speaker": "Vendedor",
+          "es": "Sí, claro. Puede probárselo en el probador.",
+          "ar": "أيوه طبعًا. تقدر تقيسه في غرفة القياس."
+        },
+        {
+          "speaker": "Valeria",
+          "es": "Gracias. ¿Puedo pagar con tarjeta?",
+          "ar": "شكرًا. أقدر أدفع بالكارت؟"
+        },
+        {
+          "speaker": "Vendedor",
+          "es": "Sí, aceptamos tarjeta y también efectivo.",
+          "ar": "أيوه، بنقبل الكارت وكاش برضه."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "فين تقدر فاليريا تقيس الفستان؟",
+        "options": [
+          "في غرفة القياس",
+          "عند الكاشير",
+          "بره المحل",
+          "في المخزن"
+        ],
+        "answerAr": "في غرفة القياس",
+        "explanationAr": "البياع بيقول Puede probárselo en el probador، يعني تقدر تقيسه في غرفة القياس."
+      },
+      "vocab": [
+        {
+          "id": "a2-u3-l1-la-talla",
+          "es": "la talla",
+          "ar": "المقاس",
+          "hint": "لا تايا",
+          "exampleEs": "¿Tiene este vestido en talla M?",
+          "exampleAr": "عندك الفستان ده مقاس M؟",
+          "note": "talla للملابس والأحذية"
+        },
+        {
+          "id": "a2-u3-l1-el-probador",
+          "es": "el probador",
+          "ar": "غرفة القياس",
+          "hint": "إل بروبادور",
+          "exampleEs": "Puede probárselo en el probador.",
+          "exampleAr": "تقدر تقيسه في غرفة القياس.",
+          "note": "من probar (يجرب)"
+        },
+        {
+          "id": "a2-u3-l1-probarse",
+          "es": "probarse",
+          "ar": "يقيس (على نفسه)",
+          "hint": "بروبارسي",
+          "exampleEs": "Me quiero probar estos zapatos.",
+          "exampleAr": "عايز أقيس الجزمة دي.",
+          "note": "me pruebo، te pruebas، se prueba"
+        },
+        {
+          "id": "a2-u3-l1-en-efectivo",
+          "es": "en efectivo",
+          "ar": "كاش",
+          "hint": "إن إيفيكتيفو",
+          "exampleEs": "¿Puedo pagar en efectivo?",
+          "exampleAr": "أقدر أدفع كاش؟",
+          "note": "عكسها con tarjeta (بالكارت)"
+        },
+        {
+          "id": "a2-u3-l1-la-tarjeta",
+          "es": "la tarjeta",
+          "ar": "الكارت",
+          "hint": "لا تاريخيتا",
+          "exampleEs": "Aceptamos tarjeta.",
+          "exampleAr": "بنقبل الكارت.",
+          "note": "tarjeta de crédito = كارت ائتمان"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: أقدر أقيسه؟",
+        "answer": "¿Me lo puedo probar?",
+        "accepted": [
+          "me lo puedo probar",
+          "puedo probarmelo",
+          "¿puedo probarmelo?"
+        ],
+        "explanationAr": "مع probarse الضمير me بتيجي قبل الفعل: me lo puedo probar، أو تتعلق بالمصدر: puedo probármelo."
+      }
+    },
+    {
+      "id": "a2-u3-l2",
+      "unit": 3,
+      "index": 2,
+      "titleAr": "في السفر",
+      "objectiveAr": "تتعامل في الفندق والمطار وتفهم كلام الحجز والتأخير",
+      "grammarNoteAr": "في الفندق بيقولوا reserva a nombre de (حجز باسم) و ¿me permite...? (ممكن حضرتك...؟). و hay = فيه. ولما تسأل عن التأخير: ¿Hay retraso? والطابق: el tercer piso.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Camila",
+          "es": "Buenas tardes, tengo una reserva a nombre de Camila Ruiz.",
+          "ar": "مساء الخير، عندي حجز باسم كاميلا رويز."
+        },
+        {
+          "speaker": "Recepcionista",
+          "es": "Bienvenida. ¿Me permite su pasaporte, por favor?",
+          "ar": "أهلًا وسهلًا. ممكن حضرتك الباسبور، لو سمحت؟"
+        },
+        {
+          "speaker": "Camila",
+          "es": "Claro. ¿Hay retraso en el vuelo de mañana?",
+          "ar": "طبعًا. فيه تأخير في طيارة بكرة؟"
+        },
+        {
+          "speaker": "Recepcionista",
+          "es": "No, sale a tiempo. Su habitación está en el tercer piso.",
+          "ar": "لا، بتقوم في وقتها. أوضتك في الدور التالت."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي كاميلا بتسأل عنه؟",
+        "options": [
+          "إذا كان فيه تأخير في الطيارة",
+          "عن سعر الأوضة",
+          "عن مكان الفطار",
+          "عن شنطتها"
+        ],
+        "answerAr": "إذا كان فيه تأخير في الطيارة",
+        "explanationAr": "كاميلا بتسأل ¿Hay retraso en el vuelo de mañana?، يعني فيه تأخير في الطيارة ولا لأ."
+      },
+      "vocab": [
+        {
+          "id": "a2-u3-l2-el-pasaporte",
+          "es": "el pasaporte",
+          "ar": "الباسبور",
+          "hint": "إل باسابورتي",
+          "exampleEs": "¿Me permite su pasaporte?",
+          "exampleAr": "ممكن حضرتك الباسبور؟",
+          "note": "بيتطلب في الفندق والمطار"
+        },
+        {
+          "id": "a2-u3-l2-la-reserva",
+          "es": "la reserva",
+          "ar": "الحجز",
+          "hint": "لا ريسيرفا",
+          "exampleEs": "Tengo una reserva a nombre de Camila.",
+          "exampleAr": "عندي حجز باسم كاميلا.",
+          "note": "a nombre de = باسم"
+        },
+        {
+          "id": "a2-u3-l2-el-equipaje",
+          "es": "el equipaje",
+          "ar": "الشنط / الأمتعة",
+          "hint": "إل إيكيباخي",
+          "exampleEs": "Mi equipaje está en la habitación.",
+          "exampleAr": "شنطي في الأوضة.",
+          "note": "مش بيتجمع عادة: el equipaje"
+        },
+        {
+          "id": "a2-u3-l2-el-retraso",
+          "es": "el retraso",
+          "ar": "التأخير",
+          "hint": "إل ريتيراسو",
+          "exampleEs": "¿Hay retraso en el vuelo?",
+          "exampleAr": "فيه تأخير في الطيارة؟",
+          "note": "retrasarse = يتأخر"
+        },
+        {
+          "id": "a2-u3-l2-el-asiento",
+          "es": "el asiento",
+          "ar": "الكرسي",
+          "hint": "إل أسيينتو",
+          "exampleEs": "Quiero un asiento junto a la ventana.",
+          "exampleAr": "عايز كرسي جنب الشباك.",
+          "note": "في الطيارة والقطر والسينما"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: فيه تأخير في الطيارة؟",
+        "answer": "¿Hay retraso en el vuelo?",
+        "accepted": [
+          "hay retraso en el vuelo",
+          "¿hay retraso en el vuelo?"
+        ],
+        "explanationAr": "hay = فيه، retraso = تأخير، en el vuelo = في الطيارة."
+      }
+    },
+    {
+      "id": "a2-u3-l3",
+      "unit": 3,
+      "index": 3,
+      "titleAr": "عند الدكتور",
+      "objectiveAr": "توصف أعراضك عند الدكتور وتفهم التعليمات",
+      "grammarNoteAr": "الوجع في الإسباني بيتقال بـ doler: me duele la cabeza (صداعي بيوجعني)، ولو الجمع me duelen los pies. وبنجيب الفعل مع الضمير المناسب: me، te، le. السخونية: tener fiebre. وتعليمات الدكتور الرسمية: tome، vaya.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Tomás",
+          "es": "Buenos días, doctora. Me duele la garganta y tengo fiebre.",
+          "ar": "صباح الخير يا دكتورة. زوري بيوجعني وعندي سخونية."
+        },
+        {
+          "speaker": "Doctora",
+          "es": "¿Desde cuándo tiene esos síntomas?",
+          "ar": "من إمتى عندك الأعراض دي؟"
+        },
+        {
+          "speaker": "Tomás",
+          "es": "Desde ayer. También me duele la cabeza.",
+          "ar": "من امبارح. وكمان دماغي بتوجعني."
+        },
+        {
+          "speaker": "Doctora",
+          "es": "Tome estas pastillas y vaya a la farmacia con esta receta.",
+          "ar": "خد الحبايات دي وروح للصيدلية بالروشتة دي."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه الأعراض اللي توماس قالها للدكتورة؟",
+        "options": [
+          "وجع في الزور وسخونية وصداع",
+          "مغص في بطنه",
+          "كحة بس",
+          "وجع في ركبته"
+        ],
+        "answerAr": "وجع في الزور وسخونية وصداع",
+        "explanationAr": "توماس بيقول me duele la garganta y tengo fiebre، وبعدين me duele la cabeza."
+      },
+      "vocab": [
+        {
+          "id": "a2-u3-l3-me-duele",
+          "es": "me duele",
+          "ar": "بيوجعني",
+          "hint": "مي دويله",
+          "exampleEs": "Me duele la garganta.",
+          "exampleAr": "زوري بيوجعني.",
+          "note": "لو الجمع: me duelen los pies"
+        },
+        {
+          "id": "a2-u3-l3-la-fiebre",
+          "es": "la fiebre",
+          "ar": "السخونية",
+          "hint": "لا فييبره",
+          "exampleEs": "Tengo fiebre desde ayer.",
+          "exampleAr": "عندي سخونية من امبارح.",
+          "note": "tener fiebre = عنده سخونية"
+        },
+        {
+          "id": "a2-u3-l3-la-pastilla",
+          "es": "la pastilla",
+          "ar": "الحبايه",
+          "hint": "لا باستيا",
+          "exampleEs": "Tome estas pastillas.",
+          "exampleAr": "خد الحبايات دي.",
+          "note": "pastilla = حبايه دوا"
+        },
+        {
+          "id": "a2-u3-l3-la-receta",
+          "es": "la receta",
+          "ar": "الروشتة",
+          "hint": "لا ريسيتا",
+          "exampleEs": "Vaya a la farmacia con esta receta.",
+          "exampleAr": "روح للصيدلية بالروشتة دي.",
+          "note": "receta = روشتة دكتور، وكمان وصفة أكل"
+        },
+        {
+          "id": "a2-u3-l3-la-farmacia",
+          "es": "la farmacia",
+          "ar": "الصيدلية",
+          "hint": "لا فارماسيا",
+          "exampleEs": "¿Dónde hay una farmacia cerca?",
+          "exampleAr": "فيه صيدلية قريبة فين؟",
+          "note": "farmacéutico = الصيدلي"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: زوري بيوجعني",
+        "answer": "Me duele la garganta.",
+        "accepted": [
+          "me duele la garganta"
+        ],
+        "explanationAr": "doler مع الحاجة الواحدة: me duele + la garganta."
+      }
+    },
+    {
+      "id": "a2-u3-l4",
+      "unit": 3,
+      "index": 4,
+      "titleAr": "مكالمة تليفون",
+      "objectiveAr": "تتعامل في مكالمة تليفون وتسيب رسالة وتطلب حد",
+      "grammarNoteAr": "في أمريكا اللاتينية بيردوا بـ ¿Aló?، وفي إسبانيا ¿Diga?. marcar = يتصل برقم، dejar un mensaje = يسيب رسالة، ¿me puede comunicar con...? = ممكن توصلني بـ...؟، و equivocarse = يغلط.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Lucía",
+          "es": "¿Aló? ¿Me puede comunicar con el doctor Ramos?",
+          "ar": "ألو؟ ممكن توصلني بالدكتور راموس؟"
+        },
+        {
+          "speaker": "Recepcionista",
+          "es": "Un momento... Lo siento, no está. ¿Quiere dejar un mensaje?",
+          "ar": "لحظة... للأسف مش موجود. تحب تسيب رسالة؟"
+        },
+        {
+          "speaker": "Lucía",
+          "es": "Sí, por favor. Dígale que llame a Lucía.",
+          "ar": "أيوه لو سمحت. قولّي له يكلم لوسيا."
+        },
+        {
+          "speaker": "Recepcionista",
+          "es": "Perfecto. ¿Me repite su número, por favor?",
+          "ar": "تمام. ممكن تقوليلي الرقم تاني، لو سمحت؟"
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي لوسيا عايزاه؟",
+        "options": [
+          "تتكلم مع الدكتور راموس",
+          "تحجز موعد",
+          "تسأل عن الفلوس",
+          "تبعت رسالة"
+        ],
+        "answerAr": "تتكلم مع الدكتور راموس",
+        "explanationAr": "لوسيا بتسأل ¿Me puede comunicar con el doctor Ramos?، يعني عايزة تكلم الدكتور راموس."
+      },
+      "vocab": [
+        {
+          "id": "a2-u3-l4-alo",
+          "es": "¿aló?",
+          "ar": "ألو",
+          "hint": "ألو",
+          "exampleEs": "¿Aló? ¿Quién habla?",
+          "exampleAr": "ألو؟ مين معايا؟",
+          "note": "في أمريكا اللاتينية ¿aló?، وفي إسبانيا ¿diga?"
+        },
+        {
+          "id": "a2-u3-l4-marcar",
+          "es": "marcar",
+          "ar": "يتصل",
+          "hint": "ماركار",
+          "exampleEs": "Marqué el número equivocado.",
+          "exampleAr": "اتصلت بالرقم الغلط.",
+          "note": "marcar un número = يتصل برقم"
+        },
+        {
+          "id": "a2-u3-l4-dejar-un-mensaje",
+          "es": "dejar un mensaje",
+          "ar": "يسيب رسالة",
+          "hint": "ديخار أون مينساخي",
+          "exampleEs": "¿Quiere dejar un mensaje?",
+          "exampleAr": "تحب تسيب رسالة؟",
+          "note": "dejar = يسيب"
+        },
+        {
+          "id": "a2-u3-l4-comunicar",
+          "es": "comunicar",
+          "ar": "يوصل (بحد)",
+          "hint": "كومونيكار",
+          "exampleEs": "¿Me puede comunicar con el doctor?",
+          "exampleAr": "ممكن توصلني بالدكتور؟",
+          "note": "¿me comunica con...? = ممكن تكلمني بـ...؟"
+        },
+        {
+          "id": "a2-u3-l4-equivocado",
+          "es": "equivocado",
+          "ar": "غلط",
+          "hint": "إيكيبوكادو",
+          "exampleEs": "Me equivoqué de número.",
+          "exampleAr": "غلطت في الرقم.",
+          "note": "equivocarse = يغلط"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: ممكن تسيب رسالة؟",
+        "answer": "¿Puede dejar un mensaje?",
+        "accepted": [
+          "puede dejar un mensaje",
+          "¿quiere dejar un mensaje?",
+          "quiere dejar un mensaje"
+        ],
+        "explanationAr": "dejar un mensaje = يسيب رسالة، والسؤال المؤدب: ¿Puede dejar un mensaje?"
+      }
+    },
+    {
+      "id": "a2-u3-l5",
+      "unit": 3,
+      "index": 5,
+      "titleAr": "في الشغل",
+      "objectiveAr": "تتكلم عن مهام الشغل والتقارير والمواعيد",
+      "grammarNoteAr": "في الشغل: la oficina = المكتب، el jefe / la jefa = المدير، el informe = التقرير، la tarea = المهمة، el horario = المواعيد. ولما تقول هبعت: lo voy a enviar، والضمير lo بتيجي قبل voy. و antes de las cinco = قبل الخمسة.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Andrés",
+          "es": "¿Ya terminaste el informe para el jefe?",
+          "ar": "خلصت التقرير بتاع المدير؟"
+        },
+        {
+          "speaker": "Valeria",
+          "es": "Casi. Lo voy a enviar antes de las cinco.",
+          "ar": "تقريبًا. هبعته قبل الخمسة."
+        },
+        {
+          "speaker": "Andrés",
+          "es": "Recuerda que mañana cambia el horario de la oficina.",
+          "ar": "افتكر إن مواعيد المكتب بتتغير بكرة."
+        },
+        {
+          "speaker": "Valeria",
+          "es": "Sí, lo tengo anotado. Entro a las diez.",
+          "ar": "أيوه، مكتوب عندي. هدخل الساعة عشرة."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي فاليريا هتعمله قبل الخمسة؟",
+        "options": [
+          "هتبعت التقرير",
+          "هتقابل المدير",
+          "هتغير موعد الشغل",
+          "هتخلّص الشغل كله"
+        ],
+        "answerAr": "هتبعت التقرير",
+        "explanationAr": "فاليريا بتقول Lo voy a enviar antes de las cinco، يعني هتبعت التقرير قبل الخمسة."
+      },
+      "vocab": [
+        {
+          "id": "a2-u3-l5-la-oficina",
+          "es": "la oficina",
+          "ar": "المكتب",
+          "hint": "لا أوفيسينا",
+          "exampleEs": "El horario de la oficina cambió.",
+          "exampleAr": "مواعيد المكتب اتغيرت.",
+          "note": "مكتب الشغل، ومش desk (ده escritorio)"
+        },
+        {
+          "id": "a2-u3-l5-el-informe",
+          "es": "el informe",
+          "ar": "التقرير",
+          "hint": "إل إنفورميه",
+          "exampleEs": "Voy a enviar el informe.",
+          "exampleAr": "هبعت التقرير.",
+          "note": "informe = تقرير"
+        },
+        {
+          "id": "a2-u3-l5-el-jefe",
+          "es": "el jefe",
+          "ar": "المدير",
+          "hint": "إل خيفي",
+          "exampleEs": "El jefe pidió el informe.",
+          "exampleAr": "المدير طلب التقرير.",
+          "note": "المؤنث la jefa"
+        },
+        {
+          "id": "a2-u3-l5-la-tarea",
+          "es": "la tarea",
+          "ar": "المهمة / الواجب",
+          "hint": "لا تارييا",
+          "exampleEs": "Terminé la tarea a tiempo.",
+          "exampleAr": "خلصت المهمة في وقتها.",
+          "note": "tarea = مهمة شغل أو واجب مدرسة"
+        },
+        {
+          "id": "a2-u3-l5-el-horario",
+          "es": "el horario",
+          "ar": "المواعيد",
+          "hint": "إل أوراريو",
+          "exampleEs": "Mañana cambia el horario de la oficina.",
+          "exampleAr": "بكرة مواعيد المكتب بتتغير.",
+          "note": "horario = جدول المواعيد"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: هبعت التقرير قبل الخمسة",
+        "answer": "Voy a enviar el informe antes de las cinco.",
+        "accepted": [
+          "voy a enviar el informe antes de las cinco",
+          "voy a enviar el informe antes de las 5",
+          "lo voy a enviar antes de las cinco"
+        ],
+        "explanationAr": "المستقبل القريب voy a enviar، و antes de las cinco = قبل الخمسة."
+      }
+    },
+    {
+      "id": "a2-u4-l1",
+      "unit": 4,
+      "index": 1,
+      "titleAr": "نخرج النهاردة؟",
+      "objectiveAr": "تعزم حد وتتفق معاه على ميعاد ومكان",
+      "grammarNoteAr": "للخطة: ¿Estás libre...? (عندك وقت؟)، ¿Qué tal si + فعل مضارع؟ (إيه رأيك لو...؟)، nos vemos (نتقابل)، te espero (هستناك). وبنقول الساعة بـ a las siete y media.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Sofía",
+          "es": "¿Estás libre el viernes en la noche?",
+          "ar": "فاضية يوم الجمعة بالليل؟"
+        },
+        {
+          "speaker": "Mateo",
+          "es": "Sí, ¿qué tal si vamos al cine?",
+          "ar": "أيوه، إيه رأيك لو رحنا السينما؟"
+        },
+        {
+          "speaker": "Sofía",
+          "es": "Me encanta. ¿A qué hora nos vemos?",
+          "ar": "بحبها. نتقابل الساعة كام؟"
+        },
+        {
+          "speaker": "Mateo",
+          "es": "Te espero en la entrada a las siete y media.",
+          "ar": "هستناك عند المدخل الساعة سبعة ونص."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "فين ومتى هيتقابلوا؟",
+        "options": [
+          "عند مدخل السينما الساعة سبعة ونص",
+          "في الكافيه الساعة تمانية",
+          "في البيت الساعة سبعة",
+          "عند المطعم الساعة سبعة"
+        ],
+        "answerAr": "عند مدخل السينما الساعة سبعة ونص",
+        "explanationAr": "ماتيو بيقول Te espero en la entrada a las siete y media، يعني عند المدخل الساعة سبعة ونص."
+      },
+      "vocab": [
+        {
+          "id": "a2-u4-l1-estas-libre",
+          "es": "¿estás libre?",
+          "ar": "عندك وقت؟ / فاضي؟",
+          "hint": "إستاس ليبره",
+          "exampleEs": "¿Estás libre el viernes?",
+          "exampleAr": "فاضي يوم الجمعة؟",
+          "note": "libre = فاضي، وعكسها ocupado (مشغول)"
+        },
+        {
+          "id": "a2-u4-l1-que-tal-si",
+          "es": "¿qué tal si...?",
+          "ar": "إيه رأيك لو...؟",
+          "hint": "كي تال سي",
+          "exampleEs": "¿Qué tal si vamos al cine?",
+          "exampleAr": "إيه رأيك لو رحنا السينما؟",
+          "note": "بعدها فعل في المضارع"
+        },
+        {
+          "id": "a2-u4-l1-nos-vemos",
+          "es": "nos vemos",
+          "ar": "نتقابل",
+          "hint": "نوس فيموس",
+          "exampleEs": "¿A qué hora nos vemos?",
+          "exampleAr": "نتقابل الساعة كام؟",
+          "note": "من ver، حرفيًا بنشوف بعض"
+        },
+        {
+          "id": "a2-u4-l1-te-espero",
+          "es": "te espero",
+          "ar": "هستناك",
+          "hint": "تي إسبيرو",
+          "exampleEs": "Te espero en la entrada.",
+          "exampleAr": "هستناك عند المدخل.",
+          "note": "من esperar = يستنى"
+        },
+        {
+          "id": "a2-u4-l1-la-entrada",
+          "es": "la entrada",
+          "ar": "المدخل / التذكرة",
+          "hint": "لا إينترادا",
+          "exampleEs": "Te espero en la entrada del cine.",
+          "exampleAr": "هستناك عند مدخل السينما.",
+          "note": "entrada = المدخل، وكمان التذكرة"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: إيه رأيك لو رحنا السينما؟",
+        "answer": "¿Qué tal si vamos al cine?",
+        "accepted": [
+          "que tal si vamos al cine",
+          "¿que tal si vamos al cine?"
+        ],
+        "explanationAr": "العرض على حد: ¿Qué tal si + فعل مضارع؟ = إيه رأيك لو...؟"
+      }
+    },
+    {
+      "id": "a2-u4-l2",
+      "unit": 4,
+      "index": 2,
+      "titleAr": "أولاً وبعدين",
+      "objectiveAr": "ترتّب أحداث حكايتك بكلمات زي الأول وبعدين وفي الآخر",
+      "grammarNoteAr": "لترتيب الحكاية: primero (أول حاجة)، después (بعد كده)، luego (بعدين)، entonces (فبعد كده)، al final (في الآخر). دي كلمات بتربط أحداث الماضي ببعضها وبتخلي الكلام متسلسل.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Valeria",
+          "es": "¿Cómo fue tu día?",
+          "ar": "يومك كان عامل إيه؟"
+        },
+        {
+          "speaker": "Andrés",
+          "es": "Primero fui al banco, después pasé al supermercado.",
+          "ar": "أول حاجة رحت البنك، وبعد كده عديت على السوبر ماركت."
+        },
+        {
+          "speaker": "Valeria",
+          "es": "¿Y luego?",
+          "ar": "وبعدين؟"
+        },
+        {
+          "speaker": "Andrés",
+          "es": "Luego llegué a casa y al final descansé un rato.",
+          "ar": "بعدين وصلت البيت وفي الآخر ارتحت شوية."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي عمله أندريس بعد البنك؟",
+        "options": [
+          "راح السوبر ماركت",
+          "رجع البيت",
+          "ارتاح شوية",
+          "راح الشغل"
+        ],
+        "answerAr": "راح السوبر ماركت",
+        "explanationAr": "أندريس بيقول Primero fui al banco, después pasé al supermercado، يعني بعد البنك راح السوبر ماركت."
+      },
+      "vocab": [
+        {
+          "id": "a2-u4-l2-primero",
+          "es": "primero",
+          "ar": "أول حاجة",
+          "hint": "بريميرو",
+          "exampleEs": "Primero fui al banco.",
+          "exampleAr": "أول حاجة رحت البنك.",
+          "note": "بريميرو = أولًا"
+        },
+        {
+          "id": "a2-u4-l2-despues",
+          "es": "después",
+          "ar": "بعد كده",
+          "hint": "ديسبويس",
+          "exampleEs": "Después pasé al supermercado.",
+          "exampleAr": "بعد كده عديت على السوبر ماركت.",
+          "note": "después de eso = بعد كده"
+        },
+        {
+          "id": "a2-u4-l2-luego",
+          "es": "luego",
+          "ar": "بعدين",
+          "hint": "لويفو",
+          "exampleEs": "Luego llegué a casa.",
+          "exampleAr": "بعدين وصلت البيت.",
+          "note": "luego = بعدين، زي después"
+        },
+        {
+          "id": "a2-u4-l2-entonces",
+          "es": "entonces",
+          "ar": "فبعد كده / إذن",
+          "hint": "إينتونسيس",
+          "exampleEs": "Entonces decidí quedarme en casa.",
+          "exampleAr": "فقررت أقعد في البيت.",
+          "note": "بتوصل الحدث بالنتيجة"
+        },
+        {
+          "id": "a2-u4-l2-al-final",
+          "es": "al final",
+          "ar": "في الآخر",
+          "hint": "آل فينال",
+          "exampleEs": "Al final descansé un rato.",
+          "exampleAr": "في الآخر ارتحت شوية.",
+          "note": "al final = في الآخر، عكس primero"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: أول حاجة رحت البنك وبعدين السوبر ماركت",
+        "answer": "Primero fui al banco y después pasé al supermercado.",
+        "accepted": [
+          "primero fui al banco y despues pase al supermercado",
+          "primero fui al banco y luego pase al supermercado"
+        ],
+        "explanationAr": "بنرتب الحكاية بـ primero و después، والأفعال كلها في الماضي البسيط: fui، pasé."
+      }
+    },
+    {
+      "id": "a2-u4-l3",
+      "unit": 4,
+      "index": 3,
+      "titleAr": "زمان كنا...",
+      "objectiveAr": "تحكي عن عاداتك القديمة باستخدام solía",
+      "grammarNoteAr": "solía + فعل في المصدر = كان معتاد يعمل حاجة: Solía ir = كنت بروح. ومعاها ظروف زي todos los días (كل يوم)، de vez en cuando (من وقت للتاني)، antes de (قبل).",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Lucía",
+          "es": "¿Qué solías hacer en verano cuando eras niña?",
+          "ar": "كنت بتعملي إيه في الصيف وانتي صغيرة؟"
+        },
+        {
+          "speaker": "Tomás",
+          "es": "Solía ir a la casa de mis abuelos. Todos los días nadaba en el río.",
+          "ar": "كنت بروح بيت جدي وجدتي. كل يوم كنت بعوم في النهر."
+        },
+        {
+          "speaker": "Lucía",
+          "es": "¿Y de vez en cuando?",
+          "ar": "ومن وقت للتاني؟"
+        },
+        {
+          "speaker": "Tomás",
+          "es": "De vez en cuando ayudaba a mi abuelo en el campo.",
+          "ar": "من وقت للتاني كنت بساعد جدي في الريف."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي كان توماس بيعمله كل يوم في الصيف؟",
+        "options": [
+          "كان بيعوم في النهر",
+          "كان بيساعد جده في الحقل",
+          "كان بيقرأ كتب",
+          "كان بيلعب كورة"
+        ],
+        "answerAr": "كان بيعوم في النهر",
+        "explanationAr": "توماس بيقول Todos los días nadaba en el río، يعني كل يوم كان بيعوم في النهر."
+      },
+      "vocab": [
+        {
+          "id": "a2-u4-l3-solia",
+          "es": "solía",
+          "ar": "كان معتاد",
+          "hint": "سوليا",
+          "exampleEs": "Solía ir a la casa de mis abuelos.",
+          "exampleAr": "كنت بروح بيت جدي وجدتي.",
+          "note": "solía + فعل في المصدر، للمذكر والمؤنث"
+        },
+        {
+          "id": "a2-u4-l3-todos-los-dias",
+          "es": "todos los días",
+          "ar": "كل يوم",
+          "hint": "تودوس لوس دياس",
+          "exampleEs": "Todos los días nadaba en el río.",
+          "exampleAr": "كل يوم كنت بعوم في النهر.",
+          "note": "todos los días = كل يوم"
+        },
+        {
+          "id": "a2-u4-l3-de-vez-en-cuando",
+          "es": "de vez en cuando",
+          "ar": "من وقت للتاني",
+          "hint": "دي بيس إن كواندو",
+          "exampleEs": "De vez en cuando ayudaba a mi abuelo.",
+          "exampleAr": "من وقت للتاني كنت بساعد جدي.",
+          "note": "de vez en cuando = ساعات"
+        },
+        {
+          "id": "a2-u4-l3-el-campo",
+          "es": "el campo",
+          "ar": "الريف / الحقل",
+          "hint": "إل كامبو",
+          "exampleEs": "Mi abuelo trabajaba en el campo.",
+          "exampleAr": "جدي كان بيشتغل في الريف.",
+          "note": "el campo = الريف، مش الملعب"
+        },
+        {
+          "id": "a2-u4-l3-nadar",
+          "es": "nadar",
+          "ar": "يعوم",
+          "hint": "نادار",
+          "exampleEs": "Nadaba en el río.",
+          "exampleAr": "كنت بعوم في النهر.",
+          "note": "nadar = يعوم، والمكان la piscina (حمام السباحة)"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: كل يوم كنت بعوم في النهر",
+        "answer": "Todos los días nadaba en el río.",
+        "accepted": [
+          "todos los dias nadaba en el rio",
+          "todos los dias yo nadaba en el rio"
+        ],
+        "explanationAr": "العادة القديمة بالماضي الناقص: nadaba، ومعاها todos los días."
+      }
+    },
+    {
+      "id": "a2-u4-l4",
+      "unit": 4,
+      "index": 4,
+      "titleAr": "حكاية سفر",
+      "objectiveAr": "تحكي حكاية سفر كاملة بالماضي بين الأحداث والخلفية",
+      "grammarNoteAr": "في الحكاية بنخلط الماضي البسيط للأحداث (viajé، llegamos، hablamos، encontró) والماضي الناقص للخلفية (no había، era). ولاحظ no había = ما كانش فيه، و a nuestro nombre = باسمنا.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "es": "El año pasado viajé a México con dos amigos. Cuando llegamos al hotel, no había reserva a nuestro nombre. Hablamos con la recepcionista y ella nos encontró una habitación. Al final fue un viaje increíble.",
+          "ar": "السنة اللي فاتت سافرت المكسيك مع صاحبيين. لما وصلنا الفندق، ما كانش فيه حجز باسمنا. اتكلمنا مع موظفة الاستقبال وهي لقّتنا أوضة. في الآخر كانت رحلة تحفة."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه المشكلة اللي حصلت لما وصلوا الفندق؟",
+        "options": [
+          "ما كانش فيه حجز باسمهم",
+          "كان الفندق مقفول",
+          "ضاعت شنطهم",
+          "ما كانش فيه أوضة فاضية"
+        ],
+        "answerAr": "ما كانش فيه حجز باسمهم",
+        "explanationAr": "بيقول Cuando llegamos al hotel, no había reserva a nuestro nombre، يعني ما كانش فيه حجز باسمهم."
+      },
+      "vocab": [
+        {
+          "id": "a2-u4-l4-el-ano-pasado",
+          "es": "el año pasado",
+          "ar": "السنة اللي فاتت",
+          "hint": "إل أنيو باسادو",
+          "exampleEs": "El año pasado viajé a México.",
+          "exampleAr": "السنة اللي فاتت سافرت المكسيك.",
+          "note": "وكمان el mes pasado (الشهر اللي فات)"
+        },
+        {
+          "id": "a2-u4-l4-llegar",
+          "es": "llegar",
+          "ar": "يوصل",
+          "hint": "ليغار",
+          "exampleEs": "Cuando llegamos al hotel...",
+          "exampleAr": "لما وصلنا الفندق...",
+          "note": "llegar a = يوصل لـ"
+        },
+        {
+          "id": "a2-u4-l4-no-habia",
+          "es": "no había",
+          "ar": "ما كانش فيه",
+          "hint": "نو أبيا",
+          "exampleEs": "No había reserva a nuestro nombre.",
+          "exampleAr": "ما كانش فيه حجز باسمنا.",
+          "note": "había = كان فيه، ونفيها no había"
+        },
+        {
+          "id": "a2-u4-l4-encontrar",
+          "es": "encontrar",
+          "ar": "يلاقي",
+          "hint": "إينكونترار",
+          "exampleEs": "Ella nos encontró una habitación.",
+          "exampleAr": "لقّتلنا أوضة.",
+          "note": "في الماضي: encontré، encontró"
+        },
+        {
+          "id": "a2-u4-l4-increible",
+          "es": "increíble",
+          "ar": "تحفة / مذهل",
+          "hint": "إنكرييبل",
+          "exampleEs": "Fue un viaje increíble.",
+          "exampleAr": "كانت رحلة تحفة.",
+          "note": "increíble = تحفة"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: ما كانش فيه حجز باسمنا",
+        "answer": "No había reserva a nuestro nombre.",
+        "accepted": [
+          "no habia reserva a nuestro nombre",
+          "no habia ninguna reserva a nuestro nombre"
+        ],
+        "explanationAr": "الخلفية بالماضي الناقص: no había = ما كانش فيه، و a nuestro nombre = باسمنا."
+      }
+    },
+    {
+      "id": "a2-u4-l5",
+      "unit": 4,
+      "index": 5,
+      "titleAr": "اللي عملته واللي هعمله",
+      "objectiveAr": "تلخص اللي عملته السنة دي وتقول خططك الجاية",
+      "grammarNoteAr": "مراجعة: الماضي البسيط للأحداث (hice، empecé)، والماضي التام للتجارب (he terminado)، والمستقبل القريب للخطط (voy a dejar، voy a seguir). و dejar de + مصدر = يبطّل، empezar a + مصدر = يبدأ.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Camila",
+          "es": "¿Qué tal te fue este año?",
+          "ar": "السنة دي كانت عاملة إيه معاك؟"
+        },
+        {
+          "speaker": "Diego",
+          "es": "Bien. Hice muchas cosas, pero todavía no he terminado un curso que empecé.",
+          "ar": "كويسة. عملت حاجات كتير، بس لسه ما خلصتش كورس بدأته."
+        },
+        {
+          "speaker": "Camila",
+          "es": "¿Y qué vas a hacer el año que viene?",
+          "ar": "وهتعمل إيه السنة الجاية؟"
+        },
+        {
+          "speaker": "Diego",
+          "es": "Voy a dejar de gastar tanto y voy a seguir con el curso.",
+          "ar": "هبطّل أصرف كتير كده وهكمل الكورس."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللي دييغو ناوي يعمله السنة الجاية؟",
+        "options": [
+          "هيبطّل يصرف كتير ويكمل الكورس",
+          "هيبدأ كورس جديد",
+          "هيسافر",
+          "هيغير شغل"
+        ],
+        "answerAr": "هيبطّل يصرف كتير ويكمل الكورس",
+        "explanationAr": "دييغو بيقول Voy a dejar de gastar tanto y voy a seguir con el curso."
+      },
+      "vocab": [
+        {
+          "id": "a2-u4-l5-el-proposito",
+          "es": "el propósito",
+          "ar": "الهدف / النية",
+          "hint": "إل بروبوسيتو",
+          "exampleEs": "Mi propósito es aprender más español.",
+          "exampleAr": "هدفي أتعلم إسباني أكتر.",
+          "note": "propósito = نية أو هدف"
+        },
+        {
+          "id": "a2-u4-l5-dejar-de",
+          "es": "dejar de",
+          "ar": "يبطّل",
+          "hint": "ديخار دي",
+          "exampleEs": "Voy a dejar de gastar tanto.",
+          "exampleAr": "هبطّل أصرف كده.",
+          "note": "dejar de + مصدر = يبطّل"
+        },
+        {
+          "id": "a2-u4-l5-empezar-a",
+          "es": "empezar a",
+          "ar": "يبدأ",
+          "hint": "إمبيسار أ",
+          "exampleEs": "Empecé a estudiar francés.",
+          "exampleAr": "بدأت أدرس فرنساوي.",
+          "note": "empezar a + مصدر"
+        },
+        {
+          "id": "a2-u4-l5-seguir",
+          "es": "seguir",
+          "ar": "يكمل",
+          "hint": "سيغير",
+          "exampleEs": "Voy a seguir con el curso.",
+          "exampleAr": "هكمل الكورس.",
+          "note": "seguir = يكمل، وممكن seguir + مصدر"
+        },
+        {
+          "id": "a2-u4-l5-el-balance",
+          "es": "el balance",
+          "ar": "الحصيلة",
+          "hint": "إل بالانسيه",
+          "exampleEs": "Este año el balance es positivo.",
+          "exampleAr": "السنة دي الحصيلة إيجابية.",
+          "note": "balance = حصيلة أو مراجعة"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: هبطّل أصرف كتير",
+        "answer": "Voy a dejar de gastar mucho.",
+        "accepted": [
+          "voy a dejar de gastar mucho",
+          "voy a dejar de gastar tanto"
+        ],
+        "explanationAr": "dejar de + مصدر = يبطّل، ومع المستقبل القريب: voy a dejar de gastar."
+      }
+    }
+  ]
+}

@@ -29,18 +29,25 @@ data class TodaySummary(
     val week: List<DayActivity>,
 )
 
-class LearningRepository(private val db: HablaDatabase) {
+class LearningRepository(
+    private val db: HablaDatabase,
+    private val content: CourseSource = CourseContent,
+) {
     private val contentDao = db.contentDao()
     private val progressDao = db.progressDao()
 
     suspend fun seedIfNeeded(nowEpochMs: Long): AppResult<Unit> = runCatchingApp {
-        if (contentDao.lessonCount() == 0) {
-            contentDao.insertLessons(CourseContent.lessons())
-            contentDao.insertItems(CourseContent.items())
-            contentDao.insertAudioAssets(CourseContent.audioAssets())
-            contentDao.insertExercises(CourseContent.exercises())
+        // Re-runs when the bundled course grows, so an upgrade over an existing
+        // install picks up new lessons. Every insert ignores rows that are already
+        // there, which keeps the learner's progress and review schedule intact.
+        val bundledLessons = content.lessons()
+        if (contentDao.lessonCount() < bundledLessons.size) {
+            contentDao.insertLessons(bundledLessons)
+            contentDao.insertItems(content.items())
+            contentDao.insertAudioAssets(content.audioAssets())
+            contentDao.insertExercises(content.exercises())
             progressDao.insertReviewStates(
-                CourseContent.items().map { item ->
+                content.items().map { item ->
                     ReviewStateEntity(
                         itemId = item.id, state = LearningState.NEW.name,
                         dueAtEpochMs = nowEpochMs, intervalDays = 0.0,
@@ -53,10 +60,10 @@ class LearningRepository(private val db: HablaDatabase) {
             )
             contentDao.upsertContentVersion(
                 ContentVersionEntity(
-                    version = CourseContent.CONTENT_VERSION,
+                    version = content.contentVersion,
                     schemaCompatibleFrom = 1,
                     installedAtEpochMs = nowEpochMs,
-                    contentChecksum = "bundled-v${CourseContent.CONTENT_VERSION}",
+                    contentChecksum = "bundled-v${content.contentVersion}",
                 ),
             )
         }
@@ -87,7 +94,7 @@ class LearningRepository(private val db: HablaDatabase) {
             val due = progressDao.dueReviews(nowEpochMs, MAX_REVIEW_ITEMS)
             val reviewExercises = due.mapNotNull { state ->
                 val item = contentDao.item(state.itemId) ?: return@mapNotNull null
-                val distractors = CourseContent.items()
+                val distractors = content.items()
                     .filter { it.id != item.id && it.lessonId == item.lessonId }
                     .map { it.arabicMeaning }.take(3)
                 ExerciseEntity(
@@ -230,3 +237,4 @@ class LearningRepository(private val db: HablaDatabase) {
         const val RECENT_ANSWERS = 20
     }
 }
+
