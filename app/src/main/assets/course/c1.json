@@ -121,6 +121,125 @@
         {"id": "u1l5-5", "es": "no porque", "ar": "مش عشان", "hint": "نو بوركي", "exampleEs": "No lo hice porque me lo pidieras, sino porque quería.", "exampleAr": "ما عملتوش عشان إنت طلبته، عملته عشان أنا كنت عايز.", "note": "التركيبة بتنفي السبب وتصحّحه بـ sino porque. بعد porque المنفية الفعل ساعات بيبقى subjuntivo."}
       ],
       "production": {"promptAr": "اكتب بالإسباني: مش إني مش عايز، بس مش فاضي", "answer": "no es que no quiera es que no tengo tiempo", "accepted": ["no es que no quiera sino que no tengo tiempo", "no es que no quiera es que no tengo tiempo libre"], "explanationAr": "بعد no es que بنستخدم subjuntivo: quiera، وبعد es que بنرجع للـ indicativo لأنها حقيقة: no tengo tiempo."}
+    },
+    {
+      "id": "c1-u2-l1",
+      "unit": 2,
+      "index": 1,
+      "titleAr": "إنت وحضرتك والفروق الإقليمية",
+      "objectiveAr": "تعرف إمتى تقول tú وإمتى usted وإمتى vos، وتبقى طبيعي في أي بلد",
+      "grammarNoteAr": "في أمريكا اللاتينية ustedes هي الجمع في كل الأحوال، ومش vosotros زي إسبانيا. vos بتستخدم في الأرجنتين وأوروغواي وباراغواي وبعض أمريكا الوسطى، وتصريفها مختلف: vos sos، vos tenés، vos podés. usted مع الغرب والكبار والمواقف الرسمية، وفعلها زي الغائب: usted tiene. الغلط الشائع إن الأجنبي يستخدم tú مع كل الناس؛ في المكسيك وكولومبيا tú عادي بين الشباب، وفي الأرجنتين الأساسي vos.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "Buenas, ¿me traés un cortado?", "ar": "أهلاً، تجيبلي كورتادو؟"},
+        {"es": "Sí, ¿lo querés con leche deslactosada?", "ar": "أيوه، تحبه بلبن خالي اللاكتوز؟"},
+        {"es": "Común está bien. ¿Vos sos nueva acá?", "ar": "العادي تمام. إنت جديدة هنا؟"},
+        {"es": "Sí, empecé la semana pasada.", "ar": "أيوه، بدأت الأسبوع اللي فات."},
+        {"es": "¿Y ustedes hasta qué hora atienden?", "ar": "وانتو بتقفلوا الساعة كام؟"},
+        {"es": "Hasta las ocho. Ahí le llevo el café.", "ar": "لحد تمانية. أنا جايبالك القهوة دلوقتي."}
+      ],
+      "vocab": [
+        {"id": "u2l1-1", "es": "vos sos", "ar": "إنت (بالأرجنتيني)", "hint": "بوس سوس", "exampleEs": "¿Vos sos de acá?", "exampleAr": "إنت من هنا؟", "note": "في الأرجنتين وأوروغواي بيقولوا vos sos بدل tú eres. التصريف بيختلف في المضارع والأمر بس، والباقي زي ما هو."},
+        {"id": "u2l1-2", "es": "usted", "ar": "حضرتك", "hint": "أوستيد", "exampleEs": "¿Usted es el dueño?", "exampleAr": "حضرتك صاحب المكان؟", "note": "بتستخدمها مع الكبار والغرب وفي الشغل الرسمي. فعلها زي الغائب: usted es، usted tiene."},
+        {"id": "u2l1-3", "es": "ustedes", "ar": "انتو", "hint": "أوستيديس", "exampleEs": "¿Ustedes vienen mañana?", "exampleAr": "انتو جايين بكرة؟", "note": "الجمع الوحيد في أمريكا اللاتينية، رسمي أو عادي. vosotros بتاعة إسبانيا بس."},
+        {"id": "u2l1-4", "es": "¿me regala?", "ar": "ممكن تديني؟", "hint": "مي ريغالا", "exampleEs": "¿Me regala un tinto, por favor?", "exampleAr": "ممكن تديني قهوة سادة، لو سمحت؟", "note": "طريقة كولومبية مؤدبة للطلب في الكافيه أو المحل. tinto في كولومبيا معناها قهوة سادة، مش نبيت."},
+        {"id": "u2l1-5", "es": "con permiso", "ar": "عن إذنك", "hint": "كون بيرميسو", "exampleEs": "Con permiso, ¿me deja pasar?", "exampleAr": "عن إذنك، تسمح لي أعدي؟", "note": "بتتقال لما تعدي قدام حد أو تدخل مكان، وبتنفع مع الغرب والكبار."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: حضرتك صاحب المكان؟", "answer": "usted es el dueño", "accepted": ["usted es el dueno", "es usted el dueño"], "explanationAr": "مع usted الفعل بيبقى زي الغائب: usted es، مش usted eres."}
+    },
+    {
+      "id": "c1-u2-l2",
+      "unit": 2,
+      "index": 2,
+      "titleAr": "الطلب بأدب",
+      "objectiveAr": "تطلب حاجة من حد من غير ما تبان أمر أو قلة أدب",
+      "grammarNoteAr": "الإسباني المؤدب بيبعّد الطلب عن نفسه: ¿Te importaría...? و¿Serías tan amable de...? وكمان بيستخدم الـ conditional والـ imperfecto عشان يلطّف: Quería pedirte un favor، مش quiero. في أمريكا اللاتينية كمان si no es mucha molestia و¿me haces el favor de...? بيخففوا الطلب جدًا، وبتنفع مع الغرب والزمايل الجداد.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "Buenos días, disculpa. ¿Te importaría revisar este informe antes de la reunión?", "ar": "صباح الخير، معلش. تزعل لو تراجع التقرير ده قبل الاجتماع؟"},
+        {"es": "Claro, no hay problema. ¿Para qué hora lo necesitas?", "ar": "طبعًا، مفيش مشكلة. محتاجه للساعة كام؟"},
+        {"es": "Antes de las once, si no es mucha molestia.", "ar": "قبل الحداشر، لو مش هيزعجك."},
+        {"es": "Listo. Oye, quería pedirte un favor yo también.", "ar": "تمام. بص، أنا كمان كنت عايز أطلب منك خدمة."},
+        {"es": "Dime, ¿me haces el favor de avisarme si se retrasa la reunión?", "ar": "قول، تعمل معروف وتبلغني لو الاجتماع اتأخر؟"},
+        {"es": "Con todo gusto.", "ar": "بكل سرور."}
+      ],
+      "vocab": [
+        {"id": "u2l2-1", "es": "¿te importaría?", "ar": "تزعل لو؟", "hint": "تي إمبورتاريا", "exampleEs": "¿Te importaría cerrar la ventana?", "exampleAr": "تزعل لو تقفل الشباك؟", "note": "طلب مؤدب جدًا، وبعده مصدر أو que + subjuntivo: ¿Te importaría cerrar? / ¿Te importaría que cerrara?"},
+        {"id": "u2l2-2", "es": "si no es mucha molestia", "ar": "لو مش هيزعجك", "hint": "سي نو إس موتشا مولستيا", "exampleEs": "Si no es mucha molestia, ¿me ayudas un momento?", "exampleAr": "لو مش هيزعجك، تساعدني لحظة؟", "note": "بتتقال قبل الطلب عشان تخففه، وبتنفع مع حد مش قريب منك."},
+        {"id": "u2l2-3", "es": "quería pedirte", "ar": "كنت عايز أطلب منك", "hint": "كيريا بيديرتي", "exampleEs": "Quería pedirte un favor.", "exampleAr": "كنت عايز أطلب منك خدمة.", "note": "الـ imperfecto هنا مش ماضي، ده تأدب. quería ألطف من quiero في الطلبات."},
+        {"id": "u2l2-4", "es": "de pronto", "ar": "ممكن", "hint": "دي برونتو", "exampleEs": "De pronto nos vemos mañana.", "exampleAr": "ممكن نتقابل بكرة.", "note": "في كولومبيا de pronto معناها يمكن، مش بسرعة زي إسبانيا."},
+        {"id": "u2l2-5", "es": "¿me haces el favor de?", "ar": "تعمل معروف وتـ؟", "hint": "مي أسيس إل فابور دي", "exampleEs": "¿Me haces el favor de llamarme más tarde?", "exampleAr": "تعمل معروف وتكلمني بعدين؟", "note": "طلب مباشر بس مؤدب، شائع جدًا في أمريكا اللاتينية، وبيتقال للغرب والأصحاب."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: تزعل لو تقفل الشباك؟", "answer": "te importaría cerrar la ventana", "accepted": ["te importaria cerrar la ventana", "te importaría que cerrara la ventana"], "explanationAr": "بعد ¿te importaría? بنستخدم المصدر cerrar، أو que + subjuntivo: que cerrara."}
+    },
+    {
+      "id": "c1-u2-l3",
+      "unit": 2,
+      "index": 3,
+      "titleAr": "الإيميل الرسمي",
+      "objectiveAr": "تكتب شكوى أو طلب رسمي بالإسباني من غير ما تبان قليل الأدب",
+      "grammarNoteAr": "الإيميل الرسمي في أمريكا اللاتينية بيبدأ بـ Estimado señor / Estimados señores أو Buenos días، وبيستخدم usted في كل حتة. Por medio del presente me dirijo a usted بتبقى في الخطابات الرسمية جدًا، وQuedo atento (أو atenta) بتقفل الإيميل. متنساش adjunto (مرفق) وagradezco de antemano (شاكر ليك مقدمًا). الهدف من الرسمي مش الزينة، الهدف إن كلامك يبقى محدد ومحترم.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "Estimados señores: Por medio del presente me dirijo a ustedes para presentar una queja por el pedido 4471, recibido el 3 de enero. El producto llegó con la caja abierta y sin uno de los accesorios anunciados. Adjunto las fotos del paquete y el comprobante de pago. Solicito el reemplazo del producto o, en su defecto, la devolución del importe. Agradezco de antemano su respuesta y quedo atento a cualquier información adicional que necesiten. Atentamente, R. Salas.", "ar": "السادة المحترمين: بموجب هذا الخطاب أتوجه إليكم لتقديم شكوى بخصوص الطلب 4471، اللي استلمته في 3 يناير. المنتج وصل وكرتونته مفتوحة، وناقصه واحد من الملحقات المعلن عنها. مرفق صور الشحنة وإيصال الدفع. أطلب استبدال المنتج أو، لو مش ممكن، استرداد المبلغ. شاكر ليكم ردكم مقدمًا، وفي انتظار أي معلومات إضافية تحتاجوها. مع خالص التحية، ر. سالاس."}
+      ],
+      "vocab": [
+        {"id": "u2l3-1", "es": "por medio del presente", "ar": "بموجب هذا الخطاب", "hint": "بور ميديو ديل بريزينتي", "exampleEs": "Por medio del presente me dirijo a usted para solicitar un reembolso.", "exampleAr": "بموجب هذا الخطاب أتوجه لحضرتك لطلب استرداد المبلغ.", "note": "صيغة رسمية جدًا، للخطابات والشكاوى الرسمية بس، مش لإيميل عادي لزميل."},
+        {"id": "u2l3-2", "es": "me dirijo a usted", "ar": "أتوجه لحضرتك", "hint": "مي ديريخو أأوستيد", "exampleEs": "Me dirijo a usted para presentar una queja.", "exampleAr": "أتوجه لحضرتك لتقديم شكوى.", "note": "افتتاحية رسمية. بعدها بتشرح الموضوع بـ para + مصدر."},
+        {"id": "u2l3-3", "es": "adjunto", "ar": "مرفق", "hint": "أدخونتو", "exampleEs": "Adjunto la factura y el comprobante de pago.", "exampleAr": "مرفق الفاتورة وإيصال الدفع.", "note": "بتتقال قبل الاسم أو بعده، والاتنين صح. لو المرفقات كتير: adjuntos."},
+        {"id": "u2l3-4", "es": "agradezco de antemano", "ar": "شاكر مقدمًا", "hint": "أغراديسكو دي أنتي مانو", "exampleEs": "Agradezco de antemano su respuesta.", "exampleAr": "شاكر لحضرتك ردك مقدمًا.", "note": "قفلة مؤدبة شائعة في الشكاوى والطلبات الرسمية."},
+        {"id": "u2l3-5", "es": "quedo atento", "ar": "في انتظار ردك", "hint": "كيدو أتنتو", "exampleEs": "Quedo atento a su respuesta.", "exampleAr": "في انتظار رد حضرتك.", "note": "قفلة رسمية. لو الكاتب ست: quedo atenta. مقبولة عادي في الإيميل الرسمي."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: مرفق الفاتورة", "answer": "adjunto la factura", "accepted": ["adjunto factura", "adjunto la factura y el comprobante"], "explanationAr": "adjunto معناها مرفق، وبتيجي قبل الاسم على طول: adjunto la factura."}
+    },
+    {
+      "id": "c1-u2-l4",
+      "unit": 2,
+      "index": 4,
+      "titleAr": "كلام الشارع",
+      "objectiveAr": "تفهم أشهر كلمات المكسيك والأرجنتين والكاريبي، وتعرف إمتى تستخدمها",
+      "grammarNoteAr": "الكلام العامي بيختلف جدًا بين البلاد، ومش مطلوب منك تفهم كل حاجة، بس لازم تعرف أشهر الكلمات وإمتى تنفع. güey في المكسيك (يا صاحبي)، che في الأرجنتين (يا إنت)، pana في فنزويلا والدومينيكان، ¿qué más? في كولومبيا (إيه الأخبار). القاعدة الأهم: معظم الكلام ده بين الأصحاب بس، ومش بيتقال في موقف رسمي ولا مع حد كبير.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Qué onda, güey? ¿Ya viste el partido?", "ar": "إيه الأخبار يا صاحبي؟ شفت الماتش؟"},
+        {"es": "Sí, no manches, estuvo buenísimo.", "ar": "أيوه، ما تبالغش، كان جامد جدًا."},
+        {"es": "¿Y luego? ¿Vamos por unos tacos?", "ar": "وبعدين؟ نروح ناكل تاكوس؟"},
+        {"es": "Sale. Invito yo, pero pagas el refresco.", "ar": "ماشي. أنا عازم، بس إنت تدفع المشروب."},
+        {"es": "Va. Y de paso me cuentas del trabajo.", "ar": "تمام. وبالمرة تحكيلي عن الشغل."}
+      ],
+      "vocab": [
+        {"id": "u2l4-1", "es": "güey", "ar": "يا صاحبي", "hint": "غويي", "exampleEs": "¿Qué onda, güey?", "exampleAr": "إيه الأخبار يا صاحبي؟", "note": "مكسيكية، بين الأصحاب بس. في موقف رسمي بتبقى قلة أدب."},
+        {"id": "u2l4-2", "es": "che", "ar": "يا إنت", "hint": "تشي", "exampleEs": "Che, ¿me pasás el mate?", "exampleAr": "يا إنت، تديني المتة؟", "note": "أرجنتينية وأوروغوايانية، بتتقال قبل الكلام عشان تلفت النظر، وبتفرق النبرة بين الود والاستفزاز."},
+        {"id": "u2l4-3", "es": "¿qué más?", "ar": "إيه الأخبار؟", "hint": "كي ماس", "exampleEs": "¿Qué más, parce? ¿Cómo va todo?", "exampleAr": "إيه الأخبار يا صاحبي؟ الدنيا ماشية إزاي؟", "note": "تحية كولومبية شائعة جدًا، مش سؤال حقيقي محتاج تفاصيل."},
+        {"id": "u2l4-4", "es": "pana", "ar": "صاحبي", "hint": "بانا", "exampleEs": "Ese pana es de confianza.", "exampleAr": "الصاحب ده موثوق.", "note": "فنزويلا والدومينيكان وبورتوريكو. في بلاد تانية ممكن ما تفهمهاش."},
+        {"id": "u2l4-5", "es": "sale", "ar": "ماشي", "hint": "سالي", "exampleEs": "Sale, nos vemos a las cinco.", "exampleAr": "ماشي، نتقابل الساعة خمسة.", "note": "sale مكسيكية، dale أرجنتينية، listo كولومبية. vale إسبانية أكتر منها لاتينية."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: ماشي، نتقابل الساعة خمسة (بالأسلوب المكسيكي)", "answer": "sale nos vemos a las cinco", "accepted": ["sale nos vemos a las cinco", "va nos vemos a las cinco"], "explanationAr": "sale هي ماشي بالمكسيكي، وva كمان مقبولة في نفس السياق."}
+    },
+    {
+      "id": "c1-u2-l5",
+      "unit": 2,
+      "index": 5,
+      "titleAr": "الهزار والحدود",
+      "objectiveAr": "تفهم الهزار الإسباني، وتعرف إمتى السخرية تبقى مش هزار",
+      "grammarNoteAr": "الهزار الإسباني بيعتمد على النبرة والسياق أكتر من الكلمات. تعبيرات زي no manches (ما تبالغش) وestar de malas (مزاجك وحش) وtomar el pelo (بتضحك عليّا) آمنة بين الأصحاب. لكن السخرية من شخص أو لهجة أو بلد ممكن تزعل، خصوصًا مع ناس ما تعرفهاش. عبارة sin ánimo de ofender (من غير زعل) بتخفف النقد، بس مش بتنقذ جملة وحشة.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Y qué le dijiste a Marina?", "ar": "وقلت لمارينا إيه؟"},
+        {"es": "Le dije que su idea era original, pero con sarcasmo.", "ar": "قلتلها إن فكرتها أصلية، بس بسخرية."},
+        {"es": "Ay, no. Le cayó mal, seguro.", "ar": "يا خبر. أكيد زعلت."},
+        {"es": "No era mi intención. Ya le escribí para disculparme.", "ar": "ما كانش قصدي. كتبتلها خلاص أعتذر."},
+        {"es": "Sí, hazlo. Sin ánimo de ofender, pero tu sarcasmo no siempre se entiende.", "ar": "أيوه اعمل كده. من غير زعل، بس سخريتك مش دايمًا بتتفهم."},
+        {"es": "Lo sé. Hoy ando de malas y se me sale.", "ar": "عارف. النهاردة مزاجي وحش والكلام بيخرج لوحده."}
+      ],
+      "vocab": [
+        {"id": "u2l5-1", "es": "no manches", "ar": "ما تبالغش", "hint": "نو مانتشيس", "exampleEs": "No manches, ¿en serio ganaste?", "exampleAr": "بجد؟ إنت كسبت فعلًا؟", "note": "مكسيكية، بتعبّر عن المفاجأة أو عدم التصديق. النسخة الأقوى no mames بين الأصحاب المقربين بس."},
+        {"id": "u2l5-2", "es": "tomar el pelo", "ar": "يضحك عليك", "hint": "تومار إل بيلو", "exampleEs": "¿Me estás tomando el pelo?", "exampleAr": "إنت بتضحك عليّا؟", "note": "تعبير آمن ومش إهانة، معناه بتمزح معايا أو بتضحك عليّا."},
+        {"id": "u2l5-3", "es": "estar de malas", "ar": "مزاجه وحش", "hint": "إستار دي مالاس", "exampleEs": "Hoy estoy de malas, ni me hables.", "exampleAr": "النهاردة مزاجي وحش، ما تكلمنيش.", "note": "في المكسيك معناها يومك وحش أو مزاجك مش تمام، ومش إهانة لحد."},
+        {"id": "u2l5-4", "es": "sin ánimo de ofender", "ar": "من غير زعل", "hint": "سين أنيمو دي أوفيندر", "exampleEs": "Sin ánimo de ofender, ese plan no me convence.", "exampleAr": "من غير زعل، الخطة دي مش مقنعاني.", "note": "بتخفف النقد، بس النقد نفسه لازم يبقى محترم. لو الجملة إهانة، العبارة دي مش بتنقذها."},
+        {"id": "u2l5-5", "es": "caer mal", "ar": "مش داخل دماغي", "hint": "كاير مال", "exampleEs": "Me cae mal esa gente que nunca escucha.", "exampleAr": "الناس اللي ما بتسمعش دي مش داخلة دماغي.", "note": "بتتكلم عن شخص مش موجود، وبرضو أحسن تتقال في سياق مش هيتنقل. me cae bien عكسها."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: إنت بتضحك عليّا؟", "answer": "me estás tomando el pelo", "accepted": ["me estas tomando el pelo", "¿me estás tomando el pelo?"], "explanationAr": "tomar el pelo معناها يضحك عليك، والتركيبة estás tomando معناها بتعمل كده دلوقتي."}
     }
   ]
 }
