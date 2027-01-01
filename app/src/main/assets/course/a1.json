@@ -840,6 +840,980 @@
         ],
         "explanationAr": "بنقول me levanto وبعدها a las + الرقم للساعة"
       }
+    },
+    {
+      "id": "a1-u3-l11",
+      "unit": 3,
+      "index": 11,
+      "titleAr": "في المطعم",
+      "objectiveAr": "تطلب أكل وشرب في مطعم وتطلب الحساب",
+      "grammarNoteAr": "عشان تطلب بحاجة مؤدبة بنقول quisiera (كنت عايز) أو quiero (عايز)، وبعدها الاسم على طول من غير أداة زيادة: quisiera una sopa. و¿Qué desea pedir? معناها تحب تطلب إيه؟ وpedir فعل شاذ في المضارع: yo pido.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Mesero",
+          "es": "Buenas tardes, ¿qué desea pedir?",
+          "ar": "مساء الخير، تحب تطلب إيه؟"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Quisiera una sopa y pollo con arroz, por favor.",
+          "ar": "عايزة شوربة وفراخ مع رز، من فضلك."
+        },
+        {
+          "speaker": "Mesero",
+          "es": "¿Y para tomar?",
+          "ar": "وللشرب؟"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Agua sin gas, gracias.",
+          "ar": "مية بدون غاز، شكرًا."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "آنا طلبت تشرب إيه؟",
+        "options": [
+          "مية بدون غاز",
+          "عصير برتقان",
+          "قهوة باللبن",
+          "شاي بليمون"
+        ],
+        "answerAr": "مية بدون غاز",
+        "explanationAr": "آنا قالت Agua sin gas, gracias، يعني مية بدون غاز."
+      },
+      "vocab": [
+        {
+          "id": "l11-el-menu",
+          "es": "el menú",
+          "ar": "المنيو",
+          "hint": "إل مينو",
+          "exampleEs": "¿Me trae el menú, por favor?",
+          "exampleAr": "تجيبلي المنيو، من فضلك؟",
+          "note": "كلمة مذكرة: el menú"
+        },
+        {
+          "id": "l11-pedir",
+          "es": "pedir",
+          "ar": "يطلب",
+          "hint": "بيدير",
+          "exampleEs": "¿Qué desea pedir?",
+          "exampleAr": "تحب تطلب إيه؟",
+          "note": "في المضارع: pido، pides، pide"
+        },
+        {
+          "id": "l11-el-pollo",
+          "es": "el pollo",
+          "ar": "الفراخ",
+          "hint": "إل بويو",
+          "exampleEs": "Quiero pollo con arroz.",
+          "exampleAr": "عايز فراخ مع رز.",
+          "note": "معناها كمان الدجاجة الحية"
+        },
+        {
+          "id": "l11-la-sopa",
+          "es": "la sopa",
+          "ar": "الشوربة",
+          "hint": "لا سوبا",
+          "exampleEs": "Quisiera una sopa de pollo.",
+          "exampleAr": "عايزة شوربة فراخ.",
+          "note": "منها sopa de verduras، شوربة خضار"
+        },
+        {
+          "id": "l11-agua-sin-gas",
+          "es": "agua sin gas",
+          "ar": "مية بدون غاز",
+          "hint": "أغوا سين غاس",
+          "exampleEs": "Una botella de agua sin gas.",
+          "exampleAr": "إزازة مية بدون غاز.",
+          "note": "عكسها agua con gas، مية بغاز"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: عايز فراخ مع رز",
+        "answer": "quiero pollo con arroz",
+        "accepted": [
+          "quiero pollo con arroz",
+          "quisiera pollo con arroz"
+        ],
+        "explanationAr": "بنطلب بـ quiero أو quisiera، وبعدها الاسم من غير أداة زيادة."
+      }
+    },
+    {
+      "id": "a1-u3-l12",
+      "unit": 3,
+      "index": 12,
+      "titleAr": "الألوان والملابس",
+      "objectiveAr": "تقول لون الحاجة وتسأل عن سعرها",
+      "grammarNoteAr": "الصفة في الإسباني بتيجي بعد الاسم وبتطابق معاه في النوع والعدد: camisa blanca، pantalones negros. واللون اللي أصله اسم زي naranja بيفضل زي ما هو للمذكر والمؤنث.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Cliente",
+          "es": "¿Tiene esta camisa en azul?",
+          "ar": "عندك القميص ده بالأزرق؟"
+        },
+        {
+          "speaker": "Vendedora",
+          "es": "Sí, y también en blanco y negro.",
+          "ar": "أيوه، وكمان بالأبيض والأسود."
+        },
+        {
+          "speaker": "Cliente",
+          "es": "Me gusta el azul. ¿Cuánto cuesta?",
+          "ar": "عجبني الأزرق. بكام؟"
+        },
+        {
+          "speaker": "Vendedora",
+          "es": "Cuesta veinte dólares.",
+          "ar": "بعشرين دولار."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه اللون اللي عجب العميل؟",
+        "options": [
+          "الأزرق",
+          "الأبيض",
+          "الأسود",
+          "الأحمر"
+        ],
+        "answerAr": "الأزرق",
+        "explanationAr": "العميل قال Me gusta el azul، يعني عجبني الأزرق، وبعدها سأل عن السعر."
+      },
+      "vocab": [
+        {
+          "id": "l12-la-camisa",
+          "es": "la camisa",
+          "ar": "القميص",
+          "hint": "لا كاميسا",
+          "exampleEs": "Esta camisa es blanca.",
+          "exampleAr": "القميص ده أبيض.",
+          "note": "كلمة مؤنثة حتى لو اللبس رجالي"
+        },
+        {
+          "id": "l12-el-color",
+          "es": "el color",
+          "ar": "اللون",
+          "hint": "إل كولور",
+          "exampleEs": "¿De qué color es?",
+          "exampleAr": "لونه إيه؟",
+          "note": "الجمع: los colores"
+        },
+        {
+          "id": "l12-azul",
+          "es": "azul",
+          "ar": "أزرق",
+          "hint": "أسول",
+          "exampleEs": "Me gusta el azul.",
+          "exampleAr": "عجبني الأزرق.",
+          "note": "نفس الشكل للمذكر والمؤنث"
+        },
+        {
+          "id": "l12-negro",
+          "es": "negro",
+          "ar": "أسود",
+          "hint": "نيغرو",
+          "exampleEs": "Quiero pantalones negros.",
+          "exampleAr": "عايز بنطلون أسود.",
+          "note": "بتتطابق: negra، negros، negras"
+        },
+        {
+          "id": "l12-la-ropa",
+          "es": "la ropa",
+          "ar": "الهدوم",
+          "hint": "لا روبا",
+          "exampleEs": "La ropa de verano es ligera.",
+          "exampleAr": "هدوم الصيف خفيفة.",
+          "note": "كلمة جمع في المعنى ومفرد في الشكل"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: القميص أبيض",
+        "answer": "la camisa es blanca",
+        "accepted": [
+          "la camisa es blanca"
+        ],
+        "explanationAr": "camisa مؤنثة، فالصفة بتيجي مؤنثة برضه: blanca مش blanco."
+      }
+    },
+    {
+      "id": "a1-u3-l13",
+      "unit": 3,
+      "index": 13,
+      "titleAr": "المدينة والأماكن",
+      "objectiveAr": "تسأل لو فيه مكان قريب وتقول الأماكن في المدينة",
+      "grammarNoteAr": "لما نتكلم عن وجود حاجة بنستخدم hay (فيه): hay una farmacia. لكن لما نحدد مكان حاجة معينة بنستخدم está أو están: la farmacia está cerca. وhay ملهاش جمع وبتنفع للمفرد والجمع.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Turista",
+          "es": "Disculpe, ¿hay una farmacia cerca?",
+          "ar": "لو سمحت، فيه صيدلية قريبة؟"
+        },
+        {
+          "speaker": "Vecino",
+          "es": "Sí, hay una en la esquina.",
+          "ar": "أيوه، فيه واحدة على الناصية."
+        },
+        {
+          "speaker": "Turista",
+          "es": "¿Y un supermercado?",
+          "ar": "وفيه سوبر ماركت؟"
+        },
+        {
+          "speaker": "Vecino",
+          "es": "El supermercado está en la calle siguiente.",
+          "ar": "السوبر ماركت في الشارع اللي بعده."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "فين الصيدلية؟",
+        "options": [
+          "على الناصية",
+          "في الشارع اللي بعده",
+          "جنب المستشفى",
+          "في المحطة"
+        ],
+        "answerAr": "على الناصية",
+        "explanationAr": "الجار قال hay una en la esquina، يعني فيه واحدة على الناصية."
+      },
+      "vocab": [
+        {
+          "id": "l13-la-calle",
+          "es": "la calle",
+          "ar": "الشارع",
+          "hint": "لا كايي",
+          "exampleEs": "Vivo en esta calle.",
+          "exampleAr": "أنا ساكن في الشارع ده.",
+          "note": "كلمة مؤنثة: la calle"
+        },
+        {
+          "id": "l13-la-esquina",
+          "es": "la esquina",
+          "ar": "الناصية",
+          "hint": "لا إسكينا",
+          "exampleEs": "La farmacia está en la esquina.",
+          "exampleAr": "الصيدلية على الناصية.",
+          "note": "المكان اللي بيتقابل فيه شارعين"
+        },
+        {
+          "id": "l13-el-banco",
+          "es": "el banco",
+          "ar": "البنك",
+          "hint": "إل بانكو",
+          "exampleEs": "El banco abre a las nueve.",
+          "exampleAr": "البنك بيفتح الساعة تسعة.",
+          "note": "كلمة مذكرة: el banco"
+        },
+        {
+          "id": "l13-cerca",
+          "es": "cerca",
+          "ar": "قريب",
+          "hint": "سيركا",
+          "exampleEs": "El hotel está cerca.",
+          "exampleAr": "الفندق قريب.",
+          "note": "عكسها lejos، بعيد"
+        },
+        {
+          "id": "l13-el-supermercado",
+          "es": "el supermercado",
+          "ar": "السوبر ماركت",
+          "hint": "إل سوبيرميركادو",
+          "exampleEs": "El supermercado está abierto.",
+          "exampleAr": "السوبر ماركت فاتح.",
+          "note": "مركبة من súper + mercado"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: فيه صيدلية قريبة؟",
+        "answer": "¿hay una farmacia cerca?",
+        "accepted": [
+          "hay una farmacia cerca"
+        ],
+        "explanationAr": "السؤال عن الوجود بيبدأ بـ hay، وبعدها المكان، وcerca في الآخر."
+      }
+    },
+    {
+      "id": "a1-u3-l14",
+      "unit": 3,
+      "index": 14,
+      "titleAr": "الاتجاهات",
+      "objectiveAr": "تفهم وتدي اتجاهات بسيطة في الشارع",
+      "grammarNoteAr": "أوامر الاتجاه بتيجي في صيغة الأمر المؤدب: gire (لف)، siga (كمل)، cruce (اعدي). ولما تقول إن حاجة على إيديك بنستخدم a la derecha وa la izquierda، وtodo recto معناها على طول.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Turista",
+          "es": "¿Cómo llego al museo?",
+          "ar": "أوصل للمتحف إزاي؟"
+        },
+        {
+          "speaker": "Policía",
+          "es": "Siga todo recto y gire a la derecha.",
+          "ar": "كمل على طول ولف يمين."
+        },
+        {
+          "speaker": "Turista",
+          "es": "¿Está lejos?",
+          "ar": "هو بعيد؟"
+        },
+        {
+          "speaker": "Policía",
+          "es": "No, está a cinco minutos a pie.",
+          "ar": "لأ، على خمس دقايق مشي."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "الشرطي قال للراجل يعمل إيه الأول؟",
+        "options": [
+          "يكمل على طول",
+          "يلف شمال",
+          "يعدي الشارع",
+          "يركب تاكسي"
+        ],
+        "answerAr": "يكمل على طول",
+        "explanationAr": "الشرطي قال Siga todo recto y gire a la derecha، يعني يكمل على طول وبعدين يلف يمين."
+      },
+      "vocab": [
+        {
+          "id": "l14-a-la-derecha",
+          "es": "a la derecha",
+          "ar": "على اليمين",
+          "hint": "آ لا ديريتشا",
+          "exampleEs": "Gire a la derecha.",
+          "exampleAr": "لف يمين.",
+          "note": "عكسها a la izquierda"
+        },
+        {
+          "id": "l14-a-la-izquierda",
+          "es": "a la izquierda",
+          "ar": "على الشمال",
+          "hint": "آ لا إسكييردا",
+          "exampleEs": "El banco está a la izquierda.",
+          "exampleAr": "البنك على الشمال.",
+          "note": "izquierda فيها z قبل e"
+        },
+        {
+          "id": "l14-todo-recto",
+          "es": "todo recto",
+          "ar": "على طول",
+          "hint": "تودو ريكتو",
+          "exampleEs": "Siga todo recto.",
+          "exampleAr": "كمل على طول.",
+          "note": "في أمريكا اللاتينية بيقولوا derecho كمان"
+        },
+        {
+          "id": "l14-girar",
+          "es": "girar",
+          "ar": "يلف",
+          "hint": "خيرار",
+          "exampleEs": "Tiene que girar en la esquina.",
+          "exampleAr": "لازم تلف عند الناصية.",
+          "note": "الأمر المؤدب: gire"
+        },
+        {
+          "id": "l14-a-pie",
+          "es": "a pie",
+          "ar": "مشي",
+          "hint": "آ بيي",
+          "exampleEs": "Vamos al parque a pie.",
+          "exampleAr": "هنروح الحديقة مشي.",
+          "note": "من pie، رجل"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: البنك على الشمال",
+        "answer": "el banco está a la izquierda",
+        "accepted": [
+          "el banco esta a la izquierda"
+        ],
+        "explanationAr": "بنستخدم está عشان نحدد مكان حاجة معينة، وa la izquierda معناها على الشمال."
+      }
+    },
+    {
+      "id": "a1-u3-l15",
+      "unit": 3,
+      "index": 15,
+      "titleAr": "المواصلات",
+      "objectiveAr": "تقول بتروح فين بإيه وتسأل المشوار بياخد قد إيه",
+      "grammarNoteAr": "بنقول ir en + وسيلة المواصلات: en autobús، en metro، en coche، لكن مع المشي بنقول a pie. ولما تسأل عن وقت المشوار بنقول ¿cuánto tarda? يعني بياخد وقت قد إيه.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Luis",
+          "es": "¿Cómo vas al trabajo?",
+          "ar": "بتروح الشغل إزاي؟"
+        },
+        {
+          "speaker": "Marta",
+          "es": "Voy en metro. ¿Y tú?",
+          "ar": "بروح بالمترو. وانت؟"
+        },
+        {
+          "speaker": "Luis",
+          "es": "Yo voy en autobús, pero hoy hay mucho tráfico.",
+          "ar": "أنا بروح بالأتوبيس، بس النهاردة فيه زحمة كتير."
+        },
+        {
+          "speaker": "Marta",
+          "es": "El metro tarda veinte minutos.",
+          "ar": "المترو بياخد عشرين دقيقة."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "مارتا بتروح الشغل بإيه؟",
+        "options": [
+          "بالمترو",
+          "بالأتوبيس",
+          "بالعربية",
+          "مشي"
+        ],
+        "answerAr": "بالمترو",
+        "explanationAr": "مارتا قالت Voy en metro، يعني بروح بالمترو، ولويس بيروح بالأتوبيس."
+      },
+      "vocab": [
+        {
+          "id": "l15-el-autobus",
+          "es": "el autobús",
+          "ar": "الأتوبيس",
+          "hint": "إل أوتوبوس",
+          "exampleEs": "Voy en autobús.",
+          "exampleAr": "بروح بالأتوبيس.",
+          "note": "الجمع: los autobuses"
+        },
+        {
+          "id": "l15-el-metro",
+          "es": "el metro",
+          "ar": "المترو",
+          "hint": "إل ميترو",
+          "exampleEs": "El metro es más rápido.",
+          "exampleAr": "المترو أسرع.",
+          "note": "بنقول كمان el tren subterráneo"
+        },
+        {
+          "id": "l15-el-coche",
+          "es": "el coche",
+          "ar": "العربية",
+          "hint": "إل كوتشي",
+          "exampleEs": "Mi padre va en coche.",
+          "exampleAr": "بابا بيروح بالعربية.",
+          "note": "في أمريكا اللاتينية بيقولوا el carro"
+        },
+        {
+          "id": "l15-el-billete",
+          "es": "el billete",
+          "ar": "التذكرة",
+          "hint": "إل بيييتي",
+          "exampleEs": "¿Dónde compro el billete?",
+          "exampleAr": "أشتري التذكرة منين؟",
+          "note": "في أمريكا اللاتينية: el boleto"
+        },
+        {
+          "id": "l15-cuanto-tarda",
+          "es": "¿cuánto tarda?",
+          "ar": "بياخد وقت قد إيه؟",
+          "hint": "كوانتو تاردا",
+          "exampleEs": "¿Cuánto tarda el viaje?",
+          "exampleAr": "المشوار بياخد قد إيه؟",
+          "note": "من tardar، ياخد وقت"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: المشوار بياخد عشرين دقيقة",
+        "answer": "el viaje tarda veinte minutos",
+        "accepted": [
+          "el viaje tarda veinte minutos"
+        ],
+        "explanationAr": "tardar معناها ياخد وقت، وبنقول tarda مع المشوار المفرد."
+      }
+    },
+    {
+      "id": "a1-u4-l16",
+      "unit": 4,
+      "index": 16,
+      "titleAr": "الطقس والفصول",
+      "objectiveAr": "تتكلم عن الجو النهاردة والفصول",
+      "grammarNoteAr": "الطقس في الإسباني بيتكلم بفعل hacer في أغلب الحالات: hace frío، hace calor، hace sol. لكن مع المطر والثلج بنستخدم الفعل نفسه من غير فاعل: llueve، nieva.",
+      "minutes": 10,
+      "dialogue": [
+        {
+          "speaker": "Sara",
+          "es": "¿Qué tiempo hace hoy?",
+          "ar": "الجو عامل إيه النهاردة؟"
+        },
+        {
+          "speaker": "Tomás",
+          "es": "Hace mucho calor. ¿Vamos a la playa?",
+          "ar": "فيه حر شديد. نروح البحر؟"
+        },
+        {
+          "speaker": "Sara",
+          "es": "Mejor mañana. Dicen que llueve por la tarde.",
+          "ar": "أحسن بكرة. بيقولوا بتمطر بعد الضهر."
+        },
+        {
+          "speaker": "Tomás",
+          "es": "Vale, mañana hace menos calor.",
+          "ar": "ماشي، بكرة الحر أقل."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "ليه سارة قالت نأجل البحر لبكرة؟",
+        "options": [
+          "لأنهم بيقولوا بتمطر",
+          "لأنها مشغولة",
+          "لأن الجو برد",
+          "لأن البحر بعيد"
+        ],
+        "answerAr": "لأنهم بيقولوا بتمطر",
+        "explanationAr": "سارة قالت Dicen que llueve por la tarde، يعني بيقولوا بتمطر بعد الضهر، فالأحسن بكرة."
+      },
+      "vocab": [
+        {
+          "id": "l16-hace-frio",
+          "es": "hace frío",
+          "ar": "الجو برد",
+          "hint": "آسي فريو",
+          "exampleEs": "Hoy hace frío.",
+          "exampleAr": "النهاردة الجو برد.",
+          "note": "من فعل hacer، مش من ser"
+        },
+        {
+          "id": "l16-hace-calor",
+          "es": "hace calor",
+          "ar": "الجو حر",
+          "hint": "آسي كالور",
+          "exampleEs": "En verano hace calor.",
+          "exampleAr": "في الصيف الجو حر.",
+          "note": "عكسها hace frío"
+        },
+        {
+          "id": "l16-el-sol",
+          "es": "el sol",
+          "ar": "الشمس",
+          "hint": "إل سول",
+          "exampleEs": "Hoy hace sol.",
+          "exampleAr": "النهاردة فيه شمس.",
+          "note": "hace sol يعني فيه شمس"
+        },
+        {
+          "id": "l16-llueve",
+          "es": "llueve",
+          "ar": "بتمطر",
+          "hint": "يويبي",
+          "exampleEs": "Llueve mucho en abril.",
+          "exampleAr": "بتمطر كتير في أبريل.",
+          "note": "من الفعل llover، وبيتقال من غير فاعل"
+        },
+        {
+          "id": "l16-el-verano",
+          "es": "el verano",
+          "ar": "الصيف",
+          "hint": "إل بيرانو",
+          "exampleEs": "El verano es muy caluroso.",
+          "exampleAr": "الصيف حر جدًا.",
+          "note": "الفصول: primavera، verano، otoño، invierno"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: النهاردة الجو حر",
+        "answer": "hoy hace calor",
+        "accepted": [
+          "hoy hace calor",
+          "hace calor hoy"
+        ],
+        "explanationAr": "الطقس بيتكلم بفعل hacer: hace calor، والنهاردة hoy."
+      }
+    },
+    {
+      "id": "a1-u4-l17",
+      "unit": 4,
+      "index": 17,
+      "titleAr": "الهوايات",
+      "objectiveAr": "تقول بتحب تعمل إيه في وقت فراغك وتسأل غيرك",
+      "grammarNoteAr": "مع gustar الفاعل هو الحاجة اللي بتعجبك مش انت: me gusta el fútbol، ولو الحاجة جمع بنقول me gustan los libros. ولما تقول إنك بتحب تعمل حاجة بنستخدم المصدر: me gusta leer.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Nuria",
+          "es": "¿Qué te gusta hacer en tu tiempo libre?",
+          "ar": "بتحب تعمل إيه في وقت فراغك؟"
+        },
+        {
+          "speaker": "Pablo",
+          "es": "Me gusta leer y jugar al fútbol. ¿Y a ti?",
+          "ar": "بحب أقرا وألعب كورة. وانت؟"
+        },
+        {
+          "speaker": "Nuria",
+          "es": "A mí me gusta la música, pero no me gusta cantar.",
+          "ar": "أنا بحب المزيكا، بس مش بحب أغني."
+        },
+        {
+          "speaker": "Pablo",
+          "es": "Yo tampoco canto bien.",
+          "ar": "أنا كمان مش بغني كويس."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "إيه الحاجة اللي نوريا مش بتحبها؟",
+        "options": [
+          "الغنا",
+          "المزيكا",
+          "القراية",
+          "الكورة"
+        ],
+        "answerAr": "الغنا",
+        "explanationAr": "نوريا قالت no me gusta cantar، يعني مش بتحب تغني، بس بتحب المزيكا."
+      },
+      "vocab": [
+        {
+          "id": "l17-el-tiempo-libre",
+          "es": "el tiempo libre",
+          "ar": "وقت الفراغ",
+          "hint": "إل تييمبو ليبره",
+          "exampleEs": "¿Qué haces en tu tiempo libre?",
+          "exampleAr": "بتعمل إيه في وقت فراغك؟",
+          "note": "libre معناها فاضي أو حر"
+        },
+        {
+          "id": "l17-me-gusta",
+          "es": "me gusta",
+          "ar": "أنا بحب",
+          "hint": "مي غوستا",
+          "exampleEs": "Me gusta la música.",
+          "exampleAr": "أنا بحب المزيكا.",
+          "note": "مع الجمع: me gustan"
+        },
+        {
+          "id": "l17-leer",
+          "es": "leer",
+          "ar": "يقرا",
+          "hint": "ليير",
+          "exampleEs": "Me gusta leer novelas.",
+          "exampleAr": "بحب أقرا روايات.",
+          "note": "مع الضمير yo بنقول leo"
+        },
+        {
+          "id": "l17-jugar-al-futbol",
+          "es": "jugar al fútbol",
+          "ar": "يلعب كورة",
+          "hint": "خوغار آل فوتبول",
+          "exampleEs": "Juego al fútbol los viernes.",
+          "exampleAr": "بلعب كورة يوم الجمعة.",
+          "note": "jugar + a + el بتبقى al"
+        },
+        {
+          "id": "l17-cantar",
+          "es": "cantar",
+          "ar": "يغني",
+          "hint": "كانتار",
+          "exampleEs": "No me gusta cantar.",
+          "exampleAr": "مش بحب أغني.",
+          "note": "فعل قياسي بينتهي بـ -ar"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: بحب أقرا",
+        "answer": "me gusta leer",
+        "accepted": [
+          "me gusta leer"
+        ],
+        "explanationAr": "مع المصدر بنستخدم me gusta مش me gustan، لأن اللي بعدها فعل مش جمع."
+      }
+    },
+    {
+      "id": "a1-u4-l18",
+      "unit": 4,
+      "index": 18,
+      "titleAr": "الشغل والمدرسة",
+      "objectiveAr": "تقول بتشتغل إيه وفين وبقالك قد إيه",
+      "grammarNoteAr": "عشان تقول بتشتغل إيه بنقول soy + المهنة من غير أداة: soy profesor، مش soy un profesor. ولما تسأل حد بيشتغل إيه بنقول ¿en qué trabajas? وllevar + مدة معناها بقالي.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Jefa",
+          "es": "¿Dónde trabajas ahora?",
+          "ar": "بتشتغل فين دلوقتي؟"
+        },
+        {
+          "speaker": "Karim",
+          "es": "Trabajo en una escuela. Soy profesor de inglés.",
+          "ar": "بشتغل في مدرسة. أنا مدرس إنجليزي."
+        },
+        {
+          "speaker": "Jefa",
+          "es": "¿Y cuánto tiempo llevas allí?",
+          "ar": "وبقالك قد إيه هناك؟"
+        },
+        {
+          "speaker": "Karim",
+          "es": "Llevo dos años.",
+          "ar": "بقالي سنتين."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "كريم بيشتغل إيه؟",
+        "options": [
+          "مدرس إنجليزي",
+          "مهندس",
+          "مدير مدرسة",
+          "طالب"
+        ],
+        "answerAr": "مدرس إنجليزي",
+        "explanationAr": "كريم قال Soy profesor de inglés، يعني أنا مدرس إنجليزي، وبقاله سنتين في المدرسة."
+      },
+      "vocab": [
+        {
+          "id": "l18-la-oficina",
+          "es": "la oficina",
+          "ar": "المكتب",
+          "hint": "لا أوفيسينا",
+          "exampleEs": "Mi oficina está en el centro.",
+          "exampleAr": "مكتبي في وسط البلد.",
+          "note": "كلمة مؤنثة: la oficina"
+        },
+        {
+          "id": "l18-el-jefe",
+          "es": "el jefe",
+          "ar": "المدير",
+          "hint": "إل خيفي",
+          "exampleEs": "Mi jefe es muy amable.",
+          "exampleAr": "مديري لطيف جدًا.",
+          "note": "المؤنث: la jefa"
+        },
+        {
+          "id": "l18-la-escuela",
+          "es": "la escuela",
+          "ar": "المدرسة",
+          "hint": "لا إسكويْلا",
+          "exampleEs": "Los niños van a la escuela.",
+          "exampleAr": "العيال بيروحوا المدرسة.",
+          "note": "في أمريكا اللاتينية بيقولوا colegio كمان"
+        },
+        {
+          "id": "l18-el-horario",
+          "es": "el horario",
+          "ar": "المواعيد",
+          "hint": "إل أوراريو",
+          "exampleEs": "Mi horario empieza a las ocho.",
+          "exampleAr": "مواعيدي بتبدأ الساعة تمانية.",
+          "note": "منها horario de trabajo، مواعيد الشغل"
+        },
+        {
+          "id": "l18-el-estudiante",
+          "es": "el estudiante",
+          "ar": "الطالب",
+          "hint": "إل إستوديانتي",
+          "exampleEs": "Soy estudiante de español.",
+          "exampleAr": "أنا طالب إسباني.",
+          "note": "المؤنث: la estudiante"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: أنا مدرس",
+        "answer": "soy profesor",
+        "accepted": [
+          "soy profesor",
+          "yo soy profesor"
+        ],
+        "explanationAr": "المهنة بعد soy بتتقال من غير أداة: soy profesor."
+      }
+    },
+    {
+      "id": "a1-u4-l19",
+      "unit": 4,
+      "index": 19,
+      "titleAr": "الصحة والجسم",
+      "objectiveAr": "تقول إيه اللي بيوجعك عند الدكتور",
+      "grammarNoteAr": "لما حاجة بتوجعك بنقول me duele + العضو لو مفرد، وme duelen لو جمع: me duele la cabeza، me duelen los pies. والعضو بياخد la مش mi. وبنستخدم tener مع الأعراض: tengo fiebre.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Paciente",
+          "es": "Buenos días, me duele la cabeza.",
+          "ar": "صباح الخير، راسي بيوجعني."
+        },
+        {
+          "speaker": "Doctora",
+          "es": "¿Desde cuándo?",
+          "ar": "بقالك قد إيه؟"
+        },
+        {
+          "speaker": "Paciente",
+          "es": "Desde ayer. También tengo fiebre.",
+          "ar": "من امبارح. وكمان عندي سخونية."
+        },
+        {
+          "speaker": "Doctora",
+          "es": "Tiene que descansar y tomar esta medicina.",
+          "ar": "لازم ترتاح وتاخد الدوا ده."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "المريض بيشتكي من إيه؟",
+        "options": [
+          "صداع وسخونية",
+          "مغص في بطنه",
+          "كحة شديدة",
+          "وجع في رجله"
+        ],
+        "answerAr": "صداع وسخونية",
+        "explanationAr": "المريض قال me duele la cabeza وtengo fiebre، يعني راسه بيوجعه وعنده سخونية."
+      },
+      "vocab": [
+        {
+          "id": "l19-me-duele",
+          "es": "me duele",
+          "ar": "بيوجعني",
+          "hint": "مي دويلي",
+          "exampleEs": "Me duele el estómago.",
+          "exampleAr": "بطني بيوجعني.",
+          "note": "مع الجمع: me duelen"
+        },
+        {
+          "id": "l19-la-cabeza",
+          "es": "la cabeza",
+          "ar": "الراس",
+          "hint": "لا كابيسا",
+          "exampleEs": "Me duele la cabeza.",
+          "exampleAr": "راسي بتوجعني.",
+          "note": "بنقول la cabeza من غير mi"
+        },
+        {
+          "id": "l19-la-fiebre",
+          "es": "la fiebre",
+          "ar": "السخونية",
+          "hint": "لا فيبري",
+          "exampleEs": "Tengo fiebre.",
+          "exampleAr": "عندي سخونية.",
+          "note": "بتيجي مع tener مش مع ser"
+        },
+        {
+          "id": "l19-el-medico",
+          "es": "el médico",
+          "ar": "الدكتور",
+          "hint": "إل ميديكو",
+          "exampleEs": "Necesito ir al médico.",
+          "exampleAr": "محتاج أروح للدكتور.",
+          "note": "المؤنث: la médica"
+        },
+        {
+          "id": "l19-descansar",
+          "es": "descansar",
+          "ar": "يرتاح",
+          "hint": "ديسكانسار",
+          "exampleEs": "Tiene que descansar.",
+          "exampleAr": "لازم يرتاح.",
+          "note": "عكسها trabajar"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: راسي بيوجعني",
+        "answer": "me duele la cabeza",
+        "accepted": [
+          "me duele la cabeza"
+        ],
+        "explanationAr": "بنقول me duele + العضو، والعضو بياخد la مش mi: me duele la cabeza."
+      }
+    },
+    {
+      "id": "a1-u4-l20",
+      "unit": 4,
+      "index": 20,
+      "titleAr": "خطط بكرة",
+      "objectiveAr": "تحكي هتعمل إيه بكرة وتخطط مع حد",
+      "grammarNoteAr": "عشان تتكلم عن حاجة هتعملها قريب بنقول ir a + المصدر: voy a estudiar، vamos a salir. الفعل ir لوحده معناه أروح، لكن مع a والمصدر بيعمل المستقبل القريب.",
+      "minutes": 12,
+      "dialogue": [
+        {
+          "speaker": "Elena",
+          "es": "¿Qué vas a hacer mañana?",
+          "ar": "هتعمل إيه بكرة؟"
+        },
+        {
+          "speaker": "Sami",
+          "es": "Voy a estudiar por la mañana y luego voy a ver a mi familia.",
+          "ar": "هذاكر الصبح وبعدها هشوف عيلتي."
+        },
+        {
+          "speaker": "Elena",
+          "es": "Nosotros vamos a salir por la noche. ¿Vienes?",
+          "ar": "احنا هنخرج بالليل. هتيجي؟"
+        },
+        {
+          "speaker": "Sami",
+          "es": "Sí, claro. Te llamo por la tarde.",
+          "ar": "أيوه طبعًا. هكلمك بعد الضهر."
+        }
+      ],
+      "comprehension": {
+        "questionAr": "سامي هيعمل إيه الصبح؟",
+        "options": [
+          "هذاكر",
+          "هيخرج بالليل",
+          "هيشوف صحابه",
+          "هيشتري هدوم"
+        ],
+        "answerAr": "هذاكر",
+        "explanationAr": "سامي قال Voy a estudiar por la mañana، يعني هذاكر الصبح، وبعدها هيشوف عيلته."
+      },
+      "vocab": [
+        {
+          "id": "l20-voy-a",
+          "es": "voy a",
+          "ar": "هـ (للمستقبل)",
+          "hint": "بوي آ",
+          "exampleEs": "Voy a estudiar.",
+          "exampleAr": "هذاكر.",
+          "note": "ir a + المصدر للمستقبل القريب"
+        },
+        {
+          "id": "l20-manana",
+          "es": "mañana",
+          "ar": "بكرة",
+          "hint": "مانيانا",
+          "exampleEs": "Mañana voy a salir.",
+          "exampleAr": "بكرة هخرج.",
+          "note": "mañana por la mañana يعني بكرة الصبح"
+        },
+        {
+          "id": "l20-estudiar",
+          "es": "estudiar",
+          "ar": "يذاكر",
+          "hint": "إستوديار",
+          "exampleEs": "Voy a estudiar español.",
+          "exampleAr": "هذاكر إسباني.",
+          "note": "فعل قياسي بينتهي بـ -ar"
+        },
+        {
+          "id": "l20-luego",
+          "es": "luego",
+          "ar": "بعدها",
+          "hint": "لوغو",
+          "exampleEs": "Estudio y luego descanso.",
+          "exampleAr": "بذاكر وبعدها أرتاح.",
+          "note": "معناها بعد شوية"
+        },
+        {
+          "id": "l20-salir",
+          "es": "salir",
+          "ar": "يخرج",
+          "hint": "سالير",
+          "exampleEs": "Vamos a salir esta noche.",
+          "exampleAr": "هنخرج الليلة.",
+          "note": "منها la salida، الخروج"
+        }
+      ],
+      "production": {
+        "promptAr": "اكتب بالإسباني: هخرج بكرة",
+        "answer": "voy a salir mañana",
+        "accepted": [
+          "voy a salir mañana",
+          "mañana voy a salir"
+        ],
+        "explanationAr": "المستقبل القريب بـ ir a + المصدر: voy a salir، وبعدها الوقت mañana."
+      }
     }
   ]
 }
