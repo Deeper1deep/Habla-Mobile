@@ -37,10 +37,12 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import android.provider.Settings
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
@@ -180,11 +182,17 @@ fun BackTopBar(title: String, onBack: () -> Unit, modifier: Modifier = Modifier)
 /** Round play button with a short ripple ring while the clip sounds. */
 @Composable
 fun AudioButton(onPlay: () -> Boolean, modifier: Modifier = Modifier, size: Dp = 80.dp) {
+    val context = LocalContext.current
+    // Compose scales its own animations with the system setting; the pulse below is a
+    // plain delay, so the animator scale has to be read by hand to honour reduced motion.
+    val reduceMotion = remember(context) {
+        Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
+    }
     var playing by remember { mutableStateOf(0) }
     var failed by remember { mutableStateOf(false) }
     var ringOn by remember { mutableStateOf(false) }
-    LaunchedEffect(playing) {
-        if (playing > 0) {
+    LaunchedEffect(playing, reduceMotion) {
+        if (playing > 0 && !reduceMotion) {
             ringOn = true
             delay(450)
             ringOn = false
