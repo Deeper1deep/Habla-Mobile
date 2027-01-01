@@ -1,0 +1,466 @@
+{
+  "level": "B2",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "b2-u1-l1",
+      "unit": 1,
+      "index": 1,
+      "titleAr": "مشاعري من الموقف",
+      "objectiveAr": "تعبر عن مشاعرك من حاجة حصلت باستخدام صيغة الشرط",
+      "grammarNoteAr": "صيغة الشرط (subjuntivo) بتيجي بعد تعبير عن مشاعر: me alegra que، me molesta que، me da igual que. التصريف: خد صيغة أنا في المضارع، شيل -o، وحط النهايات المعاكسة: hablo ← hable، como ← coma، vivo ← viva.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "Me alegra que estés aquí.", "ar": "بيفرحني إنك هنا." },
+        { "es": "Gracias. Qué lástima que Ana no pueda venir.", "ar": "شكرًا. يا خسارة إن آنا مش قادرة تيجي." },
+        { "es": "Me da igual que seamos pocos.", "ar": "مش فارقة معايا إننا قليلين." },
+        { "es": "Ojalá que la próxima vez vengan todos.", "ar": "يا ريت المرة الجاية كلهم ييجوا." }
+      ],
+      "vocab": [
+        { "id": "b2-u1-l1-me-alegra-que", "es": "me alegra que", "ar": "يفرحني إن", "hint": "مي أليغرا كي", "exampleEs": "Me alegra que estés aquí.", "exampleAr": "بيفرحني إنك هنا.", "note": "التعبير + que + شرط على طول، لأن اللي بعده مش حقيقة بنحكيها" },
+        { "id": "b2-u1-l1-me-molesta-que", "es": "me molesta que", "ar": "يضايقني إن", "hint": "مي مولستا كي", "exampleEs": "Me molesta que lleguen tarde.", "exampleAr": "بيضايقني إنهم يتأخروا.", "note": "molestar هنا انزعاج، مش إيذاء شخص" },
+        { "id": "b2-u1-l1-me-da-igual", "es": "me da igual", "ar": "مش فارقة معايا", "hint": "مي دا إغوال", "exampleEs": "Me da igual que llueva.", "exampleAr": "مش فارقة معايا لو تمطر.", "note": "بعدها que + شرط، وبتعبر عن اللامبالاة" },
+        { "id": "b2-u1-l1-que-lastima", "es": "qué lástima que", "ar": "يا خسارة إن", "hint": "كي لاستيما كي", "exampleEs": "Qué lástima que no puedas venir.", "exampleAr": "يا خسارة إنك مش قادر تيجي.", "note": "بتعبر عن الأسف، وبعدها شرط على طول" },
+        { "id": "b2-u1-l1-ojala-que", "es": "ojalá que", "ar": "يا ريت إن", "hint": "أوخالا كي", "exampleEs": "Ojalá que todo salga bien.", "exampleAr": "يا ريت كل حاجة تطلع كويسة.", "note": "ojalá لوحدها أو ojalá que، والاتنين بشرط" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: بيفرحني إنك هنا", "answer": "Me alegra que estés aquí.", "accepted": ["me alegra que estes aqui"], "explanationAr": "me alegra que + شرط: estar مع أنت بيبقى estés." }
+    },
+    {
+      "id": "b2-u1-l2",
+      "unit": 1,
+      "index": 2,
+      "titleAr": "مش متأكد",
+      "objectiveAr": "تعبر عن الشك وعدم التأكد بصيغة الشرط",
+      "grammarNoteAr": "لو مش متأكد أو بتنفي، بتيجي صيغة الشرط: no creo que sea، dudo que venga، es poco probable que llueva. لكن لو متأكد بتقول creo que es، من غير شرط.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Crees que viene a la fiesta?", "ar": "شايف إنه هييجي الحفلة؟" },
+        { "es": "Dudo que venga. Puede ser que esté ocupado.", "ar": "بشك إنه ييجي. ممكن يكون مشغول." },
+        { "es": "Es poco probable, sí. ¿Y Ana?", "ar": "مش محتمل، أيوه. وآنا؟" },
+        { "es": "Seguro que ella viene; no creo que falte.", "ar": "أكيد هي تيجي؛ مش شايف إنها تغيب." }
+      ],
+      "vocab": [
+        { "id": "b2-u1-l2-dudo-que", "es": "dudo que", "ar": "بشك إن", "hint": "دودو كي", "exampleEs": "Dudo que llegue a tiempo.", "exampleAr": "بشك إنه يوصل في الوقت.", "note": "dudar + que + شرط دايمًا" },
+        { "id": "b2-u1-l2-no-creo-que", "es": "no creo que", "ar": "مش شايف إن", "hint": "نو كريو كي", "exampleEs": "No creo que sea verdad.", "exampleAr": "مش شايف إن ده صح.", "note": "no creo que بشرط، لكن creo que بمضارع" },
+        { "id": "b2-u1-l2-poco-probable", "es": "es poco probable", "ar": "مش محتمل", "hint": "إس بوكو بروبابلي", "exampleEs": "Es poco probable que ganemos.", "exampleAr": "مش محتمل إننا نكسب.", "note": "عكسها es muy probable que، والاتنين بشرط" },
+        { "id": "b2-u1-l2-puede-ser", "es": "puede ser que", "ar": "ممكن يكون إن", "hint": "بويدي سير كي", "exampleEs": "Puede ser que esté ocupado.", "exampleAr": "ممكن يكون مشغول.", "note": "puede ser que + شرط، وبتعبر عن احتمال" },
+        { "id": "b2-u1-l2-seguro-que", "es": "seguro que", "ar": "أكيد إن", "hint": "سيغورو كي", "exampleEs": "Seguro que ya salió.", "exampleAr": "أكيد إنه خرج خلاص.", "note": "seguro que بتاخد المضارع لأنها بتعبر عن تأكد" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: مش شايف إن ده صح", "answer": "No creo que sea verdad.", "accepted": ["no creo que sea verdad", "No creo que esto sea verdad.", "no creo que esto sea verdad"], "explanationAr": "no creo que + شرط: ser مع الحاجة اللي مش معروفة بيبقى sea." }
+    },
+    {
+      "id": "b2-u1-l3",
+      "unit": 1,
+      "index": 3,
+      "titleAr": "لو كان الأمر بيدي",
+      "objectiveAr": "تفترض حاجة مش موجودة وتقول نتيجتها",
+      "grammarNoteAr": "الشرط الماضي (imperfecto de subjuntivo) بيستخدم في الفروض اللي مش حقيقية: si tuviera dinero، viajaría. تكوينه من صيغة هم في الماضي: tuvieron ← tuviera، hicieron ← hiciera، dijeron ← dijera.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "Si tuviera más dinero, viajaría contigo.", "ar": "لو كان معايا فلوس أكتر، كنت سافرت معاك." },
+        { "es": "Ojalá pudieras. Hablas como si el dinero fuera el único problema.", "ar": "يا ريت تقدر. بتتكلم كأن الفلوس هي المشكلة الوحيدة." },
+        { "es": "Aun cuando tuviera el dinero, el trabajo no me deja.", "ar": "حتى لو كان معايا الفلوس، الشغل مش سايبني." },
+        { "es": "Bueno, algún día.", "ar": "طيب، يوم من الأيام." }
+      ],
+      "vocab": [
+        { "id": "b2-u1-l3-si-tuviera", "es": "si tuviera", "ar": "لو كان معايا", "hint": "سي توفييرا", "exampleEs": "Si tuviera tiempo, viajaría más.", "exampleAr": "لو كان معايا وقت، كنت سافرت أكتر.", "note": "si + شرط ماضي، والنتيجة بصيغة الشرط condicional" },
+        { "id": "b2-u1-l3-si-pudiera", "es": "si pudiera", "ar": "لو قدرت", "hint": "سي بوذيرا", "exampleEs": "Si pudiera, te ayudaría.", "exampleAr": "لو قدرت، كنت ساعدتك.", "note": "poder في الشرط الماضي = pudiera" },
+        { "id": "b2-u1-l3-como-si", "es": "como si", "ar": "كأن", "hint": "كومو سي", "exampleEs": "Habla como si fuera experto.", "exampleAr": "بيتكلم كأنه خبير.", "note": "como si + شرط ماضي دايمًا، حتى لو الكلام عن الحاضر" },
+        { "id": "b2-u1-l3-ojala-pudiera", "es": "ojalá pudiera", "ar": "يا ريت أقدر", "hint": "أوخالا بوذيرا", "exampleEs": "Ojalá pudiera ir contigo.", "exampleAr": "يا ريت أقدر أروح معاك.", "note": "ojalá + شرط ماضي = أمنية صعبة أو مستحيلة" },
+        { "id": "b2-u1-l3-aun-cuando", "es": "aun cuando", "ar": "حتى لو", "hint": "أون كواندو", "exampleEs": "Aun cuando quisiera, no podría.", "exampleAr": "حتى لو كنت عايز، مش هقدر.", "note": "aun cuando + شرط، وبتعبر عن تنازل" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: لو كان معايا وقت، كنت سافرت أكتر", "answer": "Si tuviera tiempo, viajaría más.", "accepted": ["si tuviera tiempo viajaria mas", "Viajaría más si tuviera tiempo.", "viajaria mas si tuviera tiempo"], "explanationAr": "الشرط بـ si tuviera، والنتيجة بـ viajaría من صيغة الشرط." }
+    },
+    {
+      "id": "b2-u1-l4",
+      "unit": 1,
+      "index": 4,
+      "titleAr": "لو كنت عرفت",
+      "objectiveAr": "تتكلم عن ماضي مكانش ممكن يتغير",
+      "grammarNoteAr": "لو بتتكلم عن ماضي فات ومش ممكن يتغير: si hubiera sabido، habría hecho. التركيب: si + hubiera + اسم المفعول، والنتيجة habría + اسم المفعول.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Por qué no fuiste al viaje?", "ar": "ليه مروحتش الرحلة؟" },
+        { "es": "Si hubiera sabido antes, habría ido.", "ar": "لو كنت عرفت قبل كده، كنت رحت." },
+        { "es": "De haber sabido, te habría avisado.", "ar": "لو كنت عرفت، كنت بلغتك." },
+        { "es": "Lo sé. Me arrepiento de no haber preguntado.", "ar": "عارف. أنا نادم إني مسألتش." }
+      ],
+      "vocab": [
+        { "id": "b2-u1-l4-hubiera", "es": "hubiera", "ar": "كان (مع اسم المفعول)", "hint": "أوبييرا", "exampleEs": "Si hubiera estudiado, habría aprobado.", "exampleAr": "لو كنت ذاكرت، كنت نجحت.", "note": "hubiera + اسم المفعول = فرض في الماضي" },
+        { "id": "b2-u1-l4-habria", "es": "habría", "ar": "كان هـ (مع اسم المفعول)", "hint": "أبريا", "exampleEs": "Habría llegado antes.", "exampleAr": "كان هيوصل قبل كده.", "note": "habría + اسم المفعول = النتيجة اللي مكانتش" },
+        { "id": "b2-u1-l4-de-haber-sabido", "es": "de haber sabido", "ar": "لو كنت عرفت", "hint": "دي أبيسير سابيدو", "exampleEs": "De haber sabido, no vengo.", "exampleAr": "لو كنت عرفت، مجيتش.", "note": "بديل لـ si hubiera sabido، وبييجي في أول الجملة" },
+        { "id": "b2-u1-l4-arrepentirse", "es": "arrepentirse", "ar": "يندم", "hint": "أريبنغيرسي", "exampleEs": "Me arrepiento de no haber ido.", "exampleAr": "أنا نادم إني مروحتش.", "note": "arrepentirse de + مصدر أو اسم" },
+        { "id": "b2-u1-l4-en-ese-caso", "es": "en ese caso", "ar": "في الحالة دي", "hint": "إن إيسي كاسو", "exampleEs": "En ese caso, habría esperado.", "exampleAr": "في الحالة دي، كنت استنيت.", "note": "بتستخدم للتعليق على فرض اتقال" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: لو كنت عرفت، كنت رحت", "answer": "Si hubiera sabido, habría ido.", "accepted": ["si hubiera sabido habria ido", "De haber sabido, habría ido.", "de haber sabido habria ido"], "explanationAr": "الشرط بـ hubiera sabido، والنتيجة بـ habría ido." }
+    },
+    {
+      "id": "b2-u1-l5",
+      "unit": 1,
+      "index": 5,
+      "titleAr": "قبل و بعد وبشرط",
+      "objectiveAr": "تربط جمل بصيغة الشرط باستخدام الروابط الصح",
+      "grammarNoteAr": "شوية روابط بتيجي مع الشرط على طول: para que (عشان حد يعمل حاجة)، antes de que (قبل ما)، a menos que (إلا لو)، en cuanto (أول ما)، con tal de que (بشرط إن).",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "Voy a salir en cuanto termine la tarea.", "ar": "هخرج أول ما أخلص الواجب." },
+        { "es": "Llámame antes de que salgas, para que no te espere.", "ar": "كلمني قبل ما تخرج، عشان ماستنكش." },
+        { "es": "Bueno, a menos que se me olvide.", "ar": "طيب، إلا لو نسيت." },
+        { "es": "Puedes salir con tal de que me avises.", "ar": "ممكن تخرج بشرط إنك تبلغني." }
+      ],
+      "vocab": [
+        { "id": "b2-u1-l5-para-que", "es": "para que", "ar": "عشان", "hint": "بارا كي", "exampleEs": "Te lo digo para que lo sepas.", "exampleAr": "بقولك عشان تعرف.", "note": "para que + شرط لما الفاعل بيتغير، و para + مصدر لو الفاعل واحد" },
+        { "id": "b2-u1-l5-a-menos-que", "es": "a menos que", "ar": "إلا لو", "hint": "آ مينوس كي", "exampleEs": "Voy a ir, a menos que llueva.", "exampleAr": "هرح، إلا لو المطر نزل.", "note": "a menos que + شرط دايمًا" },
+        { "id": "b2-u1-l5-antes-de-que", "es": "antes de que", "ar": "قبل ما", "hint": "أنتيس دي كي", "exampleEs": "Llámame antes de que salgas.", "exampleAr": "كلمني قبل ما تخرج.", "note": "قبل ما + شرط، ومش بنقول antes de que sales" },
+        { "id": "b2-u1-l5-en-cuanto", "es": "en cuanto", "ar": "أول ما", "hint": "إن كوانتو", "exampleEs": "En cuanto llegues, avísame.", "exampleAr": "أول ما توصل، بلغني.", "note": "en cuanto + شرط لما الكلام عن المستقبل" },
+        { "id": "b2-u1-l5-con-tal-de-que", "es": "con tal de que", "ar": "بشرط إن", "hint": "كون تال دي كي", "exampleEs": "Puedes salir con tal de que vuelvas temprano.", "exampleAr": "ممكن تخرج بشرط إنك ترجع بدري.", "note": "بتحدد الشرط اللي بيسمح بالحاجة" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: كلمني قبل ما تخرج", "answer": "Llámame antes de que salgas.", "accepted": ["llamame antes de que salgas"], "explanationAr": "antes de que + شرط: salir مع أنت بيبقى salgas." }
+    },
+    {
+      "id": "b2-u2-l1",
+      "unit": 2,
+      "index": 1,
+      "titleAr": "أرتب كلامي",
+      "objectiveAr": "تعرض فكرة بترتيب واضح وتقفلها بخلاصة",
+      "grammarNoteAr": "لما تعرض فكرة، رتبها بروابط: en primer lugar (في المقام الأول)، por un lado ... por otro lado (من ناحية ... ومن ناحية تانية)، además (وكمان)، en resumen (باختصار)، sin duda (من غير شك).",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Qué opinas del plan?", "ar": "رأيك في الخطة؟" },
+        { "es": "Por un lado, es barato; por otro lado, es lento.", "ar": "من ناحية، رخيصة؛ ومن ناحية تانية، بطيئة." },
+        { "es": "En primer lugar, el tiempo es el problema.", "ar": "في المقام الأول، الوقت هو المشكلة." },
+        { "es": "En resumen: no es buena idea, sin duda.", "ar": "باختصار: مش فكرة كويسة، من غير شك." }
+      ],
+      "vocab": [
+        { "id": "b2-u2-l1-en-primer-lugar", "es": "en primer lugar", "ar": "في المقام الأول", "hint": "إن بريمير لوغار", "exampleEs": "En primer lugar, el costo es alto.", "exampleAr": "في المقام الأول، التكلفة عالية.", "note": "بتفتح بيها النقطة الأولى، وبعدها en segundo lugar" },
+        { "id": "b2-u2-l1-por-un-lado", "es": "por un lado", "ar": "من ناحية", "hint": "بور أون لادو", "exampleEs": "Por un lado, es barato.", "exampleAr": "من ناحية، هو رخيص.", "note": "لو بدأت بـ por un lado لازم تكمل بـ por otro lado" },
+        { "id": "b2-u2-l1-ademas", "es": "además", "ar": "وكمان", "hint": "أديماس", "exampleEs": "Además, tenemos poco tiempo.", "exampleAr": "وكمان، معانا وقت قليل.", "note": "بتضيف نقطة في نفس الاتجاه" },
+        { "id": "b2-u2-l1-en-resumen", "es": "en resumen", "ar": "باختصار", "hint": "إن ريسومين", "exampleEs": "En resumen, no es buena idea.", "exampleAr": "باختصار، مش فكرة كويسة.", "note": "بتقفل الكلام كله في سطر" },
+        { "id": "b2-u2-l1-sin-duda", "es": "sin duda", "ar": "من غير شك", "hint": "سين دودا", "exampleEs": "Sin duda, es la mejor opción.", "exampleAr": "من غير شك، دي أحسن اختيار.", "note": "بتأكد النقطة اللي بعدها" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: باختصار، مش فكرة كويسة", "answer": "En resumen, no es una buena idea.", "accepted": ["en resumen no es una buena idea", "En resumen, no es buena idea.", "en resumen no es buena idea"], "explanationAr": "en resumen بتيجي في الأول وبعدها فاصلة، وبعدها الخلاصة." }
+    },
+    {
+      "id": "b2-u2-l2",
+      "unit": 2,
+      "index": 2,
+      "titleAr": "بس بتحفظ",
+      "objectiveAr": "تدي رأي متوازن من غير ما تغلق الباب",
+      "grammarNoteAr": "عشان تدي رأي متوازن: si bien (رغم إن)، aun así (حتى مع كده)، de todos modos (على أي حال)، hasta cierto punto (لحد ما)، en cierto modo (بشكل ما).",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "Si bien el plan es caro, puede funcionar.", "ar": "رغم إن الخطة غالية، ممكن تنجح." },
+        { "es": "Hasta cierto punto estoy de acuerdo.", "ar": "أنا موافق لحد ما." },
+        { "es": "De todos modos, necesitamos decidir hoy.", "ar": "على أي حال، لازم نقرر النهاردة." },
+        { "es": "Aun así, quiero ver otra opción.", "ar": "حتى مع كده، عايز أشوف اختيار تاني." }
+      ],
+      "vocab": [
+        { "id": "b2-u2-l2-si-bien", "es": "si bien", "ar": "رغم إن", "hint": "سي بيين", "exampleEs": "Si bien es caro, lo compraría.", "exampleAr": "رغم إنه غالي، كنت هشتريه.", "note": "si bien رسمية أكتر من aunque" },
+        { "id": "b2-u2-l2-aun-asi", "es": "aun así", "ar": "حتى مع كده", "hint": "أون آسي", "exampleEs": "Es difícil; aun así, lo intentaré.", "exampleAr": "صعب؛ حتى مع كده، هجرب.", "note": "aun así بتقف لوحدها وبعدها فاصلة" },
+        { "id": "b2-u2-l2-de-todos-modos", "es": "de todos modos", "ar": "على أي حال", "hint": "دي تودوس مودوس", "exampleEs": "No importa; de todos modos voy.", "exampleAr": "مش مهم؛ على أي حال أنا رايح.", "note": "بتقفل النقاش وبتأكد القرار" },
+        { "id": "b2-u2-l2-hasta-cierto-punto", "es": "hasta cierto punto", "ar": "لحد ما", "hint": "أستا سييرتو بونتو", "exampleEs": "Estoy de acuerdo hasta cierto punto.", "exampleAr": "أنا موافق لحد ما.", "note": "بتخفف الموافقة، وبتسيب مجال للاعتراض" },
+        { "id": "b2-u2-l2-en-cierto-modo", "es": "en cierto modo", "ar": "بشكل ما", "hint": "إن سييرتو مودو", "exampleEs": "En cierto modo, tienes razón.", "exampleAr": "بشكل ما، معاك حق.", "note": "زي hasta cierto punto في التخفيف" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: أنا موافق لحد ما", "answer": "Estoy de acuerdo hasta cierto punto.", "accepted": ["estoy de acuerdo hasta cierto punto", "Hasta cierto punto estoy de acuerdo.", "hasta cierto punto estoy de acuerdo"], "explanationAr": "hasta cierto punto بتيجي في الآخر، وبتخفف الموافقة." }
+    },
+    {
+      "id": "b2-u2-l3",
+      "unit": 2,
+      "index": 3,
+      "titleAr": "هو قال إيه",
+      "objectiveAr": "تنقل كلام حد تاني من غير ما تغيره",
+      "grammarNoteAr": "لما تنقل كلام حد: dijo que + جملة، me preguntó si (سألني إذا)، comentó que (علّق إن). الفعل جوه الكلام المنقول بيرجع خطوة للماضي: dijo que vendría.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Qué dijo el gerente?", "ar": "المدير قال إيه؟" },
+        { "es": "Comentó que el proyecto era urgente.", "ar": "علّق إن المشروع مستعجل." },
+        { "es": "¿Y te preguntó si podías quedarte?", "ar": "وسألك إذا كنت تقدر تقعد؟" },
+        { "es": "Sí, me preguntó si iba a quedarme. Al parecer, todo es para hoy.", "ar": "أيوه، سألني إذا كنت هقعد. على ما يبدو، كله النهاردة." }
+      ],
+      "vocab": [
+        { "id": "b2-u2-l3-me-pregunto-si", "es": "me preguntó si", "ar": "سألني إذا", "hint": "مي بريغونتو سي", "exampleEs": "Me preguntó si iba a ir.", "exampleAr": "سألني إذا كنت هرح.", "note": "السؤال المنقول بيتحول لـ si" },
+        { "id": "b2-u2-l3-comento-que", "es": "comentó que", "ar": "علّق إن", "hint": "كومينتو كي", "exampleEs": "Comentó que el plan era bueno.", "exampleAr": "علّق إن الخطة كانت كويسة.", "note": "comentar أهدى من decir" },
+        { "id": "b2-u2-l3-segun", "es": "según", "ar": "حسب", "hint": "سيغون", "exampleEs": "Según el periódico, va a llover.", "exampleAr": "حسب الجريدة، هتمطر.", "note": "según + مصدر المعلومة، مش رأيك" },
+        { "id": "b2-u2-l3-al-parecer", "es": "al parecer", "ar": "على ما يبدو", "hint": "آل باريسير", "exampleEs": "Al parecer, ya salieron.", "exampleAr": "على ما يبدو، خرجوا خلاص.", "note": "بتنقل معلومة مش متأكد منها" },
+        { "id": "b2-u2-l3-supuestamente", "es": "supuestamente", "ar": "المفروض إن", "hint": "سوبويستامينتي", "exampleEs": "Supuestamente, la junta terminó.", "exampleAr": "المفروض إن الاجتماع خلص.", "note": "بتشير إن المعلومة مش مؤكدة" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: سألني إذا كنت هرح", "answer": "Me preguntó si iba a ir.", "accepted": ["me pregunto si iba a ir", "Me preguntó si iría.", "me pregunto si iria"], "explanationAr": "me preguntó si + الجملة في الماضي: iba a ir." }
+    },
+    {
+      "id": "b2-u2-l4",
+      "unit": 2,
+      "index": 4,
+      "titleAr": "أكد ونفى ووضح",
+      "objectiveAr": "تستخدم أفعال النقل الصح في الكلام الرسمي",
+      "grammarNoteAr": "أفعال النقل بتفرق في المعنى: aclarar (يوضح)، señalar (يشير)، insistir en que (يلح إن)، negar que (ينفي إن). negar و insistir في النفي بياخدوا شرط.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "El jefe negó que hubiera un problema.", "ar": "المدير نفى إن فيه مشكلة." },
+        { "es": "Insistió en que todo estaba bajo control.", "ar": "ألح إن كل حاجة تحت السيطرة." },
+        { "es": "Sí, pero aclaró que faltaban datos.", "ar": "أيوه، بس وضح إن فيه بيانات ناقصة." },
+        { "es": "Bueno, al final llegamos a un acuerdo.", "ar": "طيب، في الآخر وصلنا لاتفاق." }
+      ],
+      "vocab": [
+        { "id": "b2-u2-l4-aclarar", "es": "aclarar", "ar": "يوضح", "hint": "أكلارار", "exampleEs": "Quiero aclarar un punto.", "exampleAr": "عايز أوضح نقطة.", "note": "aclarar يعني توضح معلومة، مش تنور حد" },
+        { "id": "b2-u2-l4-senalar", "es": "señalar", "ar": "يشير إلى", "hint": "سينيار", "exampleEs": "Señaló que faltaban datos.", "exampleAr": "أشار إن فيه بيانات ناقصة.", "note": "señalar في الكلام الرسمي يعني يذكر نقطة" },
+        { "id": "b2-u2-l4-insistir", "es": "insistir en que", "ar": "يلح إن", "hint": "إنسيستير إن كي", "exampleEs": "Insistió en que era necesario.", "exampleAr": "ألح إنه ضروري.", "note": "insistir en que + جملة، ولو نفي بياخد شرط" },
+        { "id": "b2-u2-l4-negar", "es": "negar que", "ar": "ينفي إن", "hint": "نيغار كي", "exampleEs": "Negó que hubiera un problema.", "exampleAr": "نفى إن فيه مشكلة.", "note": "negar que + شرط على طول" },
+        { "id": "b2-u2-l4-acuerdo", "es": "el acuerdo", "ar": "الاتفاق", "hint": "إل أكويردو", "exampleEs": "Llegamos a un acuerdo.", "exampleAr": "وصلنا لاتفاق.", "note": "llegar a un acuerdo تعبير ثابت، وممكن alcanzar un acuerdo" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: وصلنا لاتفاق", "answer": "Llegamos a un acuerdo.", "accepted": ["llegamos a un acuerdo", "Alcanzamos un acuerdo.", "alcanzamos un acuerdo"], "explanationAr": "llegar في الماضي مع إحنا = llegamos، والتعبير الثابت llegar a un acuerdo." }
+    },
+    {
+      "id": "b2-u2-l5",
+      "unit": 2,
+      "index": 5,
+      "titleAr": "قد إيه أنا متأكد",
+      "objectiveAr": "تعبر عن درجة ثقتك في المعلومة",
+      "grammarNoteAr": "لما تتكلم عن احتمال: debe de (لازم يكون، تخمين)، es probable que (محتمل إن)، cabe la posibilidad (فيه احتمال)، al parecer، supuestamente. debe de + مصدر للتخمين، و debe + مصدر للواجب.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Dónde está Pedro?", "ar": "بيدرو فين؟" },
+        { "es": "Debe de estar en camino.", "ar": "لازم يكون في السكة." },
+        { "es": "Es probable que llegue tarde por el tráfico.", "ar": "محتمل يتأخر بسبب المرور." },
+        { "es": "Supuestamente salió temprano, pero cabe la posibilidad de que esté en otra reunión.", "ar": "المفروض إنه خرج بدري، بس فيه احتمال إنه في اجتماع تاني." }
+      ],
+      "vocab": [
+        { "id": "b2-u2-l5-debe-de", "es": "debe de", "ar": "لازم يكون", "hint": "ديبي دي", "exampleEs": "Debe de estar durmiendo.", "exampleAr": "لازم يكون نايم.", "note": "debe de تخمين، و debe لوحده واجب" },
+        { "id": "b2-u2-l5-es-probable", "es": "es probable que", "ar": "محتمل إن", "hint": "إس بروبابلي كي", "exampleEs": "Es probable que lleguen tarde.", "exampleAr": "محتمل إنهم يتأخروا.", "note": "es probable que + شرط" },
+        { "id": "b2-u2-l5-cabe-posibilidad", "es": "cabe la posibilidad", "ar": "فيه احتمال", "hint": "كابي لا بوسيبيلداد", "exampleEs": "Cabe la posibilidad de que llueva.", "exampleAr": "فيه احتمال إنها تمطر.", "note": "رسمية، وبعدها de que + شرط" },
+        { "id": "b2-u2-l5-al-parecer", "es": "al parecer", "ar": "على ما يبدو", "hint": "آل باريسير", "exampleEs": "Al parecer, no había nadie.", "exampleAr": "على ما يبدو، مكانش فيه حد.", "note": "بتنقل معلومة مش مؤكدة" },
+        { "id": "b2-u2-l5-supuestamente", "es": "supuestamente", "ar": "المفروض إن", "hint": "سوبويستامينتي", "exampleEs": "Supuestamente, el envío llegó ayer.", "exampleAr": "المفروض إن الشحنة وصلت امبارح.", "note": "بتشكك في صحة المعلومة من غير ما تنفيها" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: لازم يكون نايم", "answer": "Debe de estar durmiendo.", "accepted": ["debe de estar durmiendo", "Debe de estar dormido.", "debe de estar dormido"], "explanationAr": "debe de + مصدر للتخمين، و estar + -ndo للحاجة اللي شغالة دلوقتي." }
+    },
+    {
+      "id": "b2-u3-l1",
+      "unit": 3,
+      "index": 1,
+      "titleAr": "نتفق على شغل",
+      "objectiveAr": "تتفاوض على شغل بشروط واضحة",
+      "grammarNoteAr": "في التفاوض بنستخدم صيغ مؤدبة ومشروطة: ¿le parece si...? للاقتراح، و con la condición de que + شرط لتحديد الشرط. صيغة الشرط (condicional) بتلطف الطلب: ¿podría revisarlo?",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Le parece si bajamos el plazo a dos semanas?", "ar": "إيه رأيك لو نقلل المدة لأسبوعين؟" },
+        { "es": "Es posible, con una condición: necesitamos los datos hoy.", "ar": "ممكن، بشرط واحد: محتاجين البيانات النهاردة." },
+        { "es": "De acuerdo. Le envío la propuesta hoy mismo.", "ar": "تمام. هبعتلك العرض النهاردة نفس اليوم." },
+        { "es": "Perfecto, así llegamos a un acuerdo.", "ar": "تمام، كده وصلنا لاتفاق." }
+      ],
+      "vocab": [
+        { "id": "b2-u3-l1-propuesta", "es": "la propuesta", "ar": "الاقتراح أو العرض", "hint": "لا بروبويستا", "exampleEs": "Tengo una propuesta para el proyecto.", "exampleAr": "عندي اقتراح للمشروع.", "note": "propuesta عرض رسمي، مكتوب أو شفهي" },
+        { "id": "b2-u3-l1-plazo", "es": "el plazo", "ar": "المدة النهائية", "hint": "إل بلاسو", "exampleEs": "Necesitamos más plazo.", "exampleAr": "محتاجين مدة أكتر.", "note": "طلب تمديد المدة بيتقال pedir una extensión" },
+        { "id": "b2-u3-l1-negociar", "es": "negociar", "ar": "يتفاوض", "hint": "نيغوسيار", "exampleEs": "Vamos a negociar el precio.", "exampleAr": "هنتفاوض على السعر.", "note": "negociar على حاجة محددة، والاسم negociación" },
+        { "id": "b2-u3-l1-llegar-acuerdo", "es": "llegar a un acuerdo", "ar": "يوصلوا لاتفاق", "hint": "لوغار آ أون أكويردو", "exampleEs": "Llegamos a un acuerdo justo.", "exampleAr": "وصلنا لاتفاق عادل.", "note": "تعبير ثابت، وممكن تستخدم alcanzar un acuerdo" },
+        { "id": "b2-u3-l1-condicion", "es": "la condición", "ar": "الشرط", "hint": "لا كونديسيون", "exampleEs": "Acepto con una condición.", "exampleAr": "أوافق بشرط واحد.", "note": "con la condición de que + شرط" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: عندي اقتراح للمشروع", "answer": "Tengo una propuesta para el proyecto.", "accepted": ["tengo una propuesta para el proyecto", "Tengo una propuesta para el proyecto nuevo.", "tengo una propuesta para el proyecto nuevo"], "explanationAr": "tener مع أنا = tengo، و para + الاسم بيحدد الموضوع." }
+    },
+    {
+      "id": "b2-u3-l2",
+      "unit": 3,
+      "index": 2,
+      "titleAr": "أختلف من غير خناق",
+      "objectiveAr": "تعترض في الشغل وتحافظ على العلاقة",
+      "grammarNoteAr": "في الخلاف المهني: quisiera matizar (كنت عايز أوضح نقطة)، no estoy del todo de acuerdo (مش موافق تمامًا)، permítame objetar (اسمح لي أعترض). صيغة الشرط بتخلي الاعتراض مقبول.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "Quisiera matizar ese punto.", "ar": "كنت عايز أوضح النقطة دي." },
+        { "es": "Claro, adelante.", "ar": "أكيد، اتفضل." },
+        { "es": "No estoy del todo de acuerdo con el costo. Permítame objetar: hay otra solución.", "ar": "أنا مش موافق تمامًا على التكلفة. اسمح لي أعترض: فيه حل تاني." },
+        { "es": "Tiene razón. Aclaremos esto antes de decidir.", "ar": "معاك حق. نوضح الموضوع ده قبل ما نقرر." }
+      ],
+      "vocab": [
+        { "id": "b2-u3-l2-matizar", "es": "matizar", "ar": "يوضح أو يعدل", "hint": "ماتيسار", "exampleEs": "Quisiera matizar ese punto.", "exampleAr": "كنت عايز أوضح النقطة دي.", "note": "matizar يعني تضيف تفصيلة تغير المعنى" },
+        { "id": "b2-u3-l2-objetar", "es": "objetar", "ar": "يعترض", "hint": "أوبختار", "exampleEs": "Permítame objetar esa idea.", "exampleAr": "اسمح لي أعترض على الفكرة دي.", "note": "objetar رسمي، والاسم objeción" },
+        { "id": "b2-u3-l2-desacuerdo", "es": "el desacuerdo", "ar": "الخلاف", "hint": "إل ديساكويردو", "exampleEs": "Hay un desacuerdo en el equipo.", "exampleAr": "فيه خلاف في الفريق.", "note": "estar en desacuerdo يعني يختلف" },
+        { "id": "b2-u3-l2-solucion", "es": "la solución", "ar": "الحل", "hint": "لا سولوسيون", "exampleEs": "Propongo otra solución.", "exampleAr": "أقترح حل تاني.", "note": "solución مؤنث، والفعل resolver" },
+        { "id": "b2-u3-l2-aclarar", "es": "aclarar", "ar": "يوضح", "hint": "أكلارار", "exampleEs": "Déjeme aclarar mi posición.", "exampleAr": "خليني أوضح موقفي.", "note": "aclarar بينهي سوء الفهم" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: كنت عايز أوضح النقطة دي", "answer": "Quisiera matizar ese punto.", "accepted": ["quisiera matizar ese punto", "Me gustaría matizar ese punto.", "me gustaria matizar ese punto"], "explanationAr": "quisiera صيغة شرط من querer، وألطف من quiero." }
+    },
+    {
+      "id": "b2-u3-l3",
+      "unit": 3,
+      "index": 3,
+      "titleAr": "مشاكل المجتمع",
+      "objectiveAr": "تتكلم عن مشكلة اجتماعية وسببها ونتيجتها",
+      "grammarNoteAr": "لما تتكلم عن مشاكل اجتماعية، اربط السبب بالنتيجة: esto provoca (ده بيسبب)، se debe a (بيرجع لـ)، lo que genera (اللي بيخلق).",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "La vivienda está carísima en la ciudad.", "ar": "السكن في المدينة غالي جدًا." },
+        { "es": "Sí, y eso genera una brecha más grande.", "ar": "أيوه، وده بيخلق فجوة أكبر." },
+        { "es": "El desempleo también subió.", "ar": "البطالة كمان زادت." },
+        { "es": "La desigualdad y la pobreza van juntas, al final.", "ar": "عدم المساواة والفقر بيمشوا مع بعض في الآخر." }
+      ],
+      "vocab": [
+        { "id": "b2-u3-l3-desigualdad", "es": "la desigualdad", "ar": "عدم المساواة", "hint": "لا ديسيغوالداد", "exampleEs": "La desigualdad sigue creciendo.", "exampleAr": "عدم المساواة لسه بتزيد.", "note": "desigualdad عكسها igualdad" },
+        { "id": "b2-u3-l3-pobreza", "es": "la pobreza", "ar": "الفقر", "hint": "لا بوبريرا", "exampleEs": "La pobreza afecta a muchas familias.", "exampleAr": "الفقر بيأثر على عيلات كتير.", "note": "pobreza من pobre، واللي معناهه فقير" },
+        { "id": "b2-u3-l3-desempleo", "es": "el desempleo", "ar": "البطالة", "hint": "إل ديسيمبليو", "exampleEs": "El desempleo subió este año.", "exampleAr": "البطالة زادت السنة دي.", "note": "desempleo رسمي، وفي الكلام العادي estar sin trabajo" },
+        { "id": "b2-u3-l3-vivienda", "es": "la vivienda", "ar": "السكن", "hint": "لا بيبييندا", "exampleEs": "La vivienda es muy cara.", "exampleAr": "السكن غالي أوي.", "note": "vivienda السكن كمفهوم، مش بيت معين" },
+        { "id": "b2-u3-l3-brecha", "es": "la brecha", "ar": "الفجوة", "hint": "لا بريتشا", "exampleEs": "Hay una brecha entre ricos y pobres.", "exampleAr": "فيه فجوة بين الأغنياء والفقراء.", "note": "brecha de género يعني الفجوة بين الجنسين" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: السكن غالي أوي", "answer": "La vivienda es muy cara.", "accepted": ["la vivienda es muy cara", "La vivienda está muy cara.", "la vivienda esta muy cara"], "explanationAr": "vivienda مؤنث، فالصفة cara، و ser أو estar حسب المعنى اللي تقصده." }
+    },
+    {
+      "id": "b2-u3-l4",
+      "unit": 3,
+      "index": 4,
+      "titleAr": "البيئة والمناخ",
+      "objectiveAr": "تتكلم عن البيئة وتدي توصيات",
+      "grammarNoteAr": "في موضوع البيئة بنستخدم الشرط للتوصيات: es necesario que reduzcamos، conviene que ahorremos. وبنستخدم صيغة الأمر للتوعية: recicla، ahorra agua.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "La sequía está peor cada año.", "ar": "الجفاف بقى أسوأ كل سنة." },
+        { "es": "Es necesario que reduzcamos el consumo de agua.", "ar": "لازم نقلل استهلاك المية." },
+        { "es": "Y conviene que usemos más energía solar.", "ar": "وأحسن إننا نستخدم طاقة شمسية أكتر." },
+        { "es": "Sí, y reciclar ayuda, aunque no es suficiente.", "ar": "أيوه، وإعادة التدوير بتساعد، بس مش كفاية." }
+      ],
+      "vocab": [
+        { "id": "b2-u3-l4-cambio-climatico", "es": "el cambio climático", "ar": "تغير المناخ", "hint": "إل كامبيو كليماتيكو", "exampleEs": "El cambio climático es un problema global.", "exampleAr": "تغير المناخ مشكلة عالمية.", "note": "cambio climático تعبير ثابت" },
+        { "id": "b2-u3-l4-sequia", "es": "la sequía", "ar": "الجفاف", "hint": "لا سيكيا", "exampleEs": "La sequía duró meses.", "exampleAr": "الجفاف استمر شهور.", "note": "sequía من seco، واللي معناهه ناشف" },
+        { "id": "b2-u3-l4-reciclar", "es": "reciclar", "ar": "يعيد التدوير", "hint": "ريسيكلار", "exampleEs": "Reciclamos el plástico en casa.", "exampleAr": "بنعيد تدوير البلاستيك في البيت.", "note": "reciclar فعل، والاسم reciclaje" },
+        { "id": "b2-u3-l4-energia", "es": "la energía", "ar": "الطاقة", "hint": "لا إينيرخيا", "exampleEs": "La energía solar es más barata.", "exampleAr": "الطاقة الشمسية أرخص.", "note": "الطاقة النظيفة بتقال energía limpia" },
+        { "id": "b2-u3-l4-contaminacion", "es": "la contaminación", "ar": "التلوث", "hint": "لا كونтамиناسيون", "exampleEs": "La contaminación del aire empeoró.", "exampleAr": "تلوث الهوا بقى أسوأ.", "note": "contaminación من contaminar" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: لازم نقلل استهلاك المية", "answer": "Es necesario que reduzcamos el consumo de agua.", "accepted": ["es necesario que reduzcamos el consumo de agua", "Es necesario reducir el consumo de agua.", "es necesario reducir el consumo de agua"], "explanationAr": "es necesario que + شرط: reducir مع إحنا بيبقى reduzcamos." }
+    },
+    {
+      "id": "b2-u3-l5",
+      "unit": 3,
+      "index": 5,
+      "titleAr": "التكنولوجيا وحياتنا",
+      "objectiveAr": "توازن بين فايدة التكنولوجيا وضررها",
+      "grammarNoteAr": "بنوصف تأثير التكنولوجيا بـ permitir (يسمح)، facilitar (يسهل)، depender de (يعتمد على). ولو بتشير لنتيجة: lo que hace que + شرط.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "Paso cinco horas al día en la pantalla.", "ar": "بقعد خمس ساعات في اليوم قدام الشاشة." },
+        { "es": "Yo también. La dependencia del celular es real.", "ar": "أنا كمان. الاعتماد على الموبايل حقيقي." },
+        { "es": "Y compartimos datos sin leer nada.", "ar": "وبنشارك بيانات من غير ما نقرا حاجة." },
+        { "es": "Eso afecta la privacidad, aunque las aplicaciones ayudan mucho.", "ar": "ده بيأثر على الخصوصية، رغم إن التطبيقات بتساعد كتير." }
+      ],
+      "vocab": [
+        { "id": "b2-u3-l5-privacidad", "es": "la privacidad", "ar": "الخصوصية", "hint": "لا بريباسيداد", "exampleEs": "La privacidad es importante.", "exampleAr": "الخصوصية مهمة.", "note": "privacidad من privado، واللي معناهه خاص" },
+        { "id": "b2-u3-l5-datos", "es": "los datos", "ar": "البيانات", "hint": "لوس داتوس", "exampleEs": "Compartimos muchos datos sin pensar.", "exampleAr": "بنشارك بيانات كتير من غير ما نفكر.", "note": "datos جمع، ومفردها dato" },
+        { "id": "b2-u3-l5-pantalla", "es": "la pantalla", "ar": "الشاشة", "hint": "لا بانتايا", "exampleEs": "Paso horas frente a la pantalla.", "exampleAr": "بقعد ساعات قدام الشاشة.", "note": "pantalla الشاشة، وممكن معناها شاشة السينما" },
+        { "id": "b2-u3-l5-aplicacion", "es": "la aplicación", "ar": "التطبيق", "hint": "لا أبليكاسيون", "exampleEs": "Uso una aplicación para estudiar.", "exampleAr": "بستخدم تطبيق للمذاكرة.", "note": "في الكلام العادي بيقولوا app كمان" },
+        { "id": "b2-u3-l5-dependencia", "es": "la dependencia", "ar": "الاعتماد", "hint": "لا ديبيندينسيا", "exampleEs": "Hay mucha dependencia del celular.", "exampleAr": "فيه اعتماد كبير على الموبايل.", "note": "dependencia de + الاسم، والفعل depender" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: بقعد ساعات قدام الشاشة", "answer": "Paso horas frente a la pantalla.", "accepted": ["paso horas frente a la pantalla", "Paso horas delante de la pantalla.", "paso horas delante de la pantalla"], "explanationAr": "pasar مع أنا = paso، و frente a معناها قدام." }
+    },
+    {
+      "id": "b2-u4-l1",
+      "unit": 4,
+      "index": 1,
+      "titleAr": "فيلم وكتاب",
+      "objectiveAr": "تحلل حكاية وتقول رأيك فيها",
+      "grammarNoteAr": "لما تحلل حكاية: trata de (بيتكلم عن)، está basado en (مبني على)، el personaje principal (الشخصية الرئيسية). ولو بتدي رأي: me pareció + صفة، والترتيب بـ al principio و al final.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Viste la película?", "ar": "شفت الفيلم؟" },
+        { "es": "Sí, está basada en una novela famosa.", "ar": "أيوه، مبني على رواية مشهورة." },
+        { "es": "¿Y qué tal el desenlace?", "ar": "والنهاية عاملة إيه؟" },
+        { "es": "El personaje principal me gustó, pero el desenlace fue raro.", "ar": "الشخصية الرئيسية عجبتني، بس النهاية كانت غريبة." }
+      ],
+      "vocab": [
+        { "id": "b2-u4-l1-trama", "es": "la trama", "ar": "الحبكة", "hint": "لا تراما", "exampleEs": "La trama es complicada.", "exampleAr": "الحبكة معقدة.", "note": "trama حبكة العمل، مش القصة الحقيقية" },
+        { "id": "b2-u4-l1-personaje-principal", "es": "el personaje principal", "ar": "الشخصية الرئيسية", "hint": "إل بيرسوناخي برينسيبال", "exampleEs": "El personaje principal es un médico.", "exampleAr": "الشخصية الرئيسية دكتور.", "note": "principal معناها رئيسي، والجمع principales" },
+        { "id": "b2-u4-l1-desenlace", "es": "el desenlace", "ar": "النهاية", "hint": "إل ديسينلاسي", "exampleEs": "El desenlace fue inesperado.", "exampleAr": "النهاية كانت غير متوقعة.", "note": "desenlace نهاية الحكاية بعد التصعيد" },
+        { "id": "b2-u4-l1-basado-en", "es": "basado en", "ar": "مبني على", "hint": "باسادو إن", "exampleEs": "La película está basada en un libro.", "exampleAr": "الفيلم مبني على كتاب.", "note": "basado en + المصدر الأصلي، وبتطابق مع الاسم" },
+        { "id": "b2-u4-l1-director", "es": "el director", "ar": "المخرج", "hint": "إل ديريكتور", "exampleEs": "El director ganó un premio.", "exampleAr": "المخرج كسب جايزة.", "note": "director كمان معناها مدير" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: الفيلم مبني على كتاب", "answer": "La película está basada en un libro.", "accepted": ["la pelicula esta basada en un libro", "La película se basa en un libro.", "la pelicula se basa en un libro"], "explanationAr": "estar basada en + المصدر، والصفة بتطابق الفيلم المؤنث." }
+    },
+    {
+      "id": "b2-u4-l2",
+      "unit": 4,
+      "index": 2,
+      "titleAr": "العلاقات والمشاعر",
+      "objectiveAr": "تتكلم عن العلاقات بوصف هادي مش بانفعال",
+      "grammarNoteAr": "في العلاقات بنستخدم صيغ المشاعر: me hace sentir (بيخليني أحس)، me da confianza (بيديني ثقة)، lo que me molesta es que + شرط.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Cómo va la convivencia?", "ar": "العشرة ماشية إزاي؟" },
+        { "es": "Bien, aunque a veces hay celos.", "ar": "كويسة، رغم إن فيه غيرة ساعات." },
+        { "es": "Lo importante es la confianza.", "ar": "المهم هو الثقة." },
+        { "es": "Sí, y el apoyo en los momentos difíciles.", "ar": "أيوه، والدعم في الأوقات الصعبة." }
+      ],
+      "vocab": [
+        { "id": "b2-u4-l2-confianza", "es": "la confianza", "ar": "الثقة", "hint": "لا كونفيانزا", "exampleEs": "Hay confianza entre nosotros.", "exampleAr": "فيه ثقة بينا.", "note": "confianza من confiar، واللي معناهه يثق" },
+        { "id": "b2-u4-l2-celos", "es": "los celos", "ar": "الغيرة", "hint": "لوس سيلوس", "exampleEs": "Los celos dañan la relación.", "exampleAr": "الغيرة بتضر العلاقة.", "note": "celos غالبًا جمع، والفعل tener celos" },
+        { "id": "b2-u4-l2-apoyo", "es": "el apoyo", "ar": "الدعم", "hint": "إل أبويو", "exampleEs": "Gracias por tu apoyo.", "exampleAr": "شكرًا على دعمك.", "note": "apoyar فعل، و apoyo اسم" },
+        { "id": "b2-u4-l2-ruptura", "es": "la ruptura", "ar": "الانفصال", "hint": "لا روبتورا", "exampleEs": "La ruptura fue difícil.", "exampleAr": "الانفصال كان صعب.", "note": "romper فعل، و ruptura اسم" },
+        { "id": "b2-u4-l2-convivencia", "es": "la convivencia", "ar": "العشرة", "hint": "لا كونفيفينسيا", "exampleEs": "La convivencia necesita paciencia.", "exampleAr": "العشرة محتاجة صبر.", "note": "convivir فعل، و convivencia اسم" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: فيه ثقة بينا", "answer": "Hay confianza entre nosotros.", "accepted": ["hay confianza entre nosotros", "Hay confianza entre nosotros dos.", "hay confianza entre nosotros dos"], "explanationAr": "hay للموجود، و entre nosotros معناها بينا." }
+    },
+    {
+      "id": "b2-u4-l3",
+      "unit": 4,
+      "index": 3,
+      "titleAr": "الكلام الهزار",
+      "objectiveAr": "تفهم الكلام غير الرسمي وتستخدمه صح",
+      "grammarNoteAr": "في الكلام غير الرسمي: caer bien (يعجبك حد)، hacer caso (تسمع الكلام)، la indirecta (التلميح)، el chisme (الكلام على الناس). الفرق بين caer bien و querer مهم: caer bien إعجاب، querer حب.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Te cae bien mi primo?", "ar": "ابن عمي عاجبك؟" },
+        { "es": "Sí, me cae muy bien, aunque habla mucho.", "ar": "أيوه، عاجبني أوي، رغم إنه بيتكلم كتير." },
+        { "es": "Le mandé una indirecta y no hizo caso.", "ar": "بعتله تلميح وهو مسمعش الكلام." },
+        { "es": "Jaja, fue una broma. No te enojes.", "ar": "هههه، كان هزار. متزعلش." }
+      ],
+      "vocab": [
+        { "id": "b2-u4-l3-caer-bien", "es": "caer bien", "ar": "يعجبك حد", "hint": "كايير بيين", "exampleEs": "Tu hermano me cae muy bien.", "exampleAr": "أخوك عاجبني أوي.", "note": "caer bien مش بمعنى حب، دي إعجاب بالشخصية" },
+        { "id": "b2-u4-l3-hacer-caso", "es": "hacer caso", "ar": "يسمع الكلام", "hint": "أسير كاسو", "exampleEs": "No le hagas caso.", "exampleAr": "متسمعش كلامه.", "note": "hacer caso a alguien يعني يهتم بكلامه" },
+        { "id": "b2-u4-l3-indirecta", "es": "la indirecta", "ar": "التلميح", "hint": "لا إنديريكتا", "exampleEs": "Me mandó una indirecta.", "exampleAr": "بعتلي تلميح.", "note": "indirecta عكسها directa" },
+        { "id": "b2-u4-l3-chisme", "es": "el chisme", "ar": "الكلام على الناس", "hint": "إل تشيسمي", "exampleEs": "No me gustan los chismes.", "exampleAr": "مش بحب الكلام على الناس.", "note": "chisme كمان معناها حكاية صغيرة" },
+        { "id": "b2-u4-l3-broma", "es": "la broma", "ar": "الهزار", "hint": "لا بروما", "exampleEs": "Fue una broma, no te enojes.", "exampleAr": "كان هزار، متزعلش.", "note": "broma من bromear، و enojarse أكتر في أمريكا اللاتينية" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: أخوك عاجبني أوي", "answer": "Tu hermano me cae muy bien.", "accepted": ["tu hermano me cae muy bien", "Me cae muy bien tu hermano.", "me cae muy bien tu hermano"], "explanationAr": "caer bien بيتصرف مع الشخص: me cae، و muy bien بتقوي المعنى." }
+    },
+    {
+      "id": "b2-u4-l4",
+      "unit": 4,
+      "index": 4,
+      "titleAr": "إيميل رسمي",
+      "objectiveAr": "تكتب إيميل رسمي من أوله لآخره",
+      "grammarNoteAr": "الإيميل الرسمي: Estimado/a (عزيزي)، Le escribo para (بكتبلك عشان)، Le agradezco de antemano (أشكرك مقدمًا)، Atentamente (مع تحياتي). صيغة الشرط والضمير le أساسيين فيه.",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "Estimado señor García: Le escribo para solicitar información sobre el puesto.", "ar": "عزيزي السيد غارسيا: بكتبلك عشان أطلب معلومات عن الوظيفة." },
+        { "es": "Adjunto mi currículum y le agradezco de antemano su respuesta.", "ar": "مرفق سيرتي الذاتية وأشكرك مقدمًا على ردك." },
+        { "es": "Atentamente, Ahmed.", "ar": "مع تحياتي، أحمد." },
+        { "es": "Gracias, lo revisamos esta semana.", "ar": "شكرًا، هنراجعه الأسبوع ده." }
+      ],
+      "vocab": [
+        { "id": "b2-u4-l4-estimado", "es": "estimado", "ar": "عزيزي", "hint": "إستيمادو", "exampleEs": "Estimado señor García:", "exampleAr": "عزيزي السيد غارسيا:", "note": "في الإيميل الرسمي بتبدأ بيها وبعدها نقطتين" },
+        { "id": "b2-u4-l4-solicitar", "es": "solicitar", "ar": "يطلب", "hint": "سوليسيتار", "exampleEs": "Le escribo para solicitar información.", "exampleAr": "بكتبلك عشان أطلب معلومات.", "note": "solicitar أرقى من pedir، وبتنفع في الإيميلات" },
+        { "id": "b2-u4-l4-adjunto", "es": "adjunto", "ar": "مرفق", "hint": "أدخونتو", "exampleEs": "Adjunto el documento.", "exampleAr": "مرفق المستند.", "note": "adjunto بتيجي في آخر الإيميل قبل التوقيع" },
+        { "id": "b2-u4-l4-agradecer-antemano", "es": "agradecer de antemano", "ar": "يشكر مقدمًا", "hint": "أغراديسير دي أنتيمانو", "exampleEs": "Le agradezco de antemano su respuesta.", "exampleAr": "أشكرك مقدمًا على ردك.", "note": "تعبير رسمي شائع في الإيميلات" },
+        { "id": "b2-u4-l4-atentamente", "es": "atentamente", "ar": "مع تحياتي", "hint": "أتينتامينتي", "exampleEs": "Atentamente, Ahmed.", "exampleAr": "مع تحياتي، أحمد.", "note": "atentamente بتقفل الإيميل الرسمي" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: بكتبلك عشان أطلب معلومات", "answer": "Le escribo para solicitar información.", "accepted": ["le escribo para solicitar informacion", "Le escribo para pedir información.", "le escribo para pedir informacion"], "explanationAr": "le للاحترام، و para + مصدر بيحدد الهدف من الرسالة." }
+    },
+    {
+      "id": "b2-u4-l5",
+      "unit": 4,
+      "index": 5,
+      "titleAr": "خلاصة رأيي",
+      "objectiveAr": "تلخص رأي متوازن وتقرر في الآخر",
+      "grammarNoteAr": "لما تلخص رأي متوازن: a fin de cuentas (في الآخر)، en definitiva (في النهاية)، a mi parecer (في رأيي)، cabe destacar que (من المهم نذكر إن)، en la práctica (عمليًا).",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "En definitiva, ¿qué recomiendas?", "ar": "في النهاية، بتوصي بإيه؟" },
+        { "es": "A mi parecer, el plan es bueno, pero en la práctica necesita más tiempo.", "ar": "في رأيي، الخطة كويسة، بس عمليًا محتاجة وقت أكتر." },
+        { "es": "Cabe destacar que el costo bajó.", "ar": "من المهم نذكر إن التكلفة قلت." },
+        { "es": "A fin de cuentas, vale la pena intentarlo.", "ar": "في الآخر، تستاهل إننا نجربها." }
+      ],
+      "vocab": [
+        { "id": "b2-u4-l5-fin-de-cuentas", "es": "a fin de cuentas", "ar": "في الآخر", "hint": "آ فين دي كوينتاس", "exampleEs": "A fin de cuentas, es tu decisión.", "exampleAr": "في الآخر، ده قرارك.", "note": "بتقفل الكلام بحقيقة أساسية" },
+        { "id": "b2-u4-l5-en-definitiva", "es": "en definitiva", "ar": "في النهاية", "hint": "إن ديفينيتيبا", "exampleEs": "En definitiva, el plan funciona.", "exampleAr": "في النهاية، الخطة شغالة.", "note": "بتلخص كل الكلام اللي قبله" },
+        { "id": "b2-u4-l5-a-mi-parecer", "es": "a mi parecer", "ar": "في رأيي", "hint": "آ مي باريسير", "exampleEs": "A mi parecer, falta tiempo.", "exampleAr": "في رأيي، الوقت ناقص.", "note": "رسمية أكتر من en mi opinión" },
+        { "id": "b2-u4-l5-cabe-destacar", "es": "cabe destacar", "ar": "من المهم نذكر", "hint": "كابي ديستاكار", "exampleEs": "Cabe destacar que el costo bajó.", "exampleAr": "من المهم نذكر إن التكلفة قلت.", "note": "بتيجي أكتر في الكلام المكتوب والتقارير" },
+        { "id": "b2-u4-l5-en-la-practica", "es": "en la práctica", "ar": "عمليًا", "hint": "إن لا براكتيكا", "exampleEs": "En la práctica, es más difícil.", "exampleAr": "عمليًا، هو أصعب.", "note": "بتقارن الكلام النظري بالواقع" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: في النهاية، الخطة شغالة", "answer": "En definitiva, el plan funciona.", "accepted": ["en definitiva el plan funciona", "En definitiva, el plan funciona bien.", "en definitiva el plan funciona bien"], "explanationAr": "en definitiva بتلخص الكلام، و funciona من funcionar في المضارع." }
+    }
+  ]
+}

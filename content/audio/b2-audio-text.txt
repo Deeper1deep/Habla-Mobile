@@ -1,0 +1,273 @@
+me alegra que
+Me alegra que estés aquí.
+me molesta que
+Me molesta que lleguen tarde.
+me da igual
+Me da igual que llueva.
+qué lástima que
+Qué lástima que no puedas venir.
+ojalá que
+Ojalá que todo salga bien.
+Gracias. Qué lástima que Ana no pueda venir.
+Me da igual que seamos pocos.
+Ojalá que la próxima vez vengan todos.
+dudo que
+Dudo que llegue a tiempo.
+no creo que
+No creo que sea verdad.
+es poco probable
+Es poco probable que ganemos.
+puede ser que
+Puede ser que esté ocupado.
+seguro que
+Seguro que ya salió.
+¿Crees que viene a la fiesta?
+Dudo que venga. Puede ser que esté ocupado.
+Es poco probable, sí. ¿Y Ana?
+Seguro que ella viene; no creo que falte.
+si tuviera
+Si tuviera tiempo, viajaría más.
+si pudiera
+Si pudiera, te ayudaría.
+como si
+Habla como si fuera experto.
+ojalá pudiera
+Ojalá pudiera ir contigo.
+aun cuando
+Aun cuando quisiera, no podría.
+Si tuviera más dinero, viajaría contigo.
+Ojalá pudieras. Hablas como si el dinero fuera el único problema.
+Aun cuando tuviera el dinero, el trabajo no me deja.
+Bueno, algún día.
+hubiera
+Si hubiera estudiado, habría aprobado.
+habría
+Habría llegado antes.
+de haber sabido
+De haber sabido, no vengo.
+arrepentirse
+Me arrepiento de no haber ido.
+en ese caso
+En ese caso, habría esperado.
+¿Por qué no fuiste al viaje?
+Si hubiera sabido antes, habría ido.
+De haber sabido, te habría avisado.
+Lo sé. Me arrepiento de no haber preguntado.
+para que
+Te lo digo para que lo sepas.
+a menos que
+Voy a ir, a menos que llueva.
+antes de que
+Llámame antes de que salgas.
+en cuanto
+En cuanto llegues, avísame.
+con tal de que
+Puedes salir con tal de que vuelvas temprano.
+Voy a salir en cuanto termine la tarea.
+Llámame antes de que salgas, para que no te espere.
+Bueno, a menos que se me olvide.
+Puedes salir con tal de que me avises.
+en primer lugar
+En primer lugar, el costo es alto.
+por un lado
+Por un lado, es barato.
+además
+Además, tenemos poco tiempo.
+en resumen
+En resumen, no es buena idea.
+sin duda
+Sin duda, es la mejor opción.
+¿Qué opinas del plan?
+Por un lado, es barato; por otro lado, es lento.
+En primer lugar, el tiempo es el problema.
+En resumen: no es buena idea, sin duda.
+si bien
+Si bien es caro, lo compraría.
+aun así
+Es difícil; aun así, lo intentaré.
+de todos modos
+No importa; de todos modos voy.
+hasta cierto punto
+Estoy de acuerdo hasta cierto punto.
+en cierto modo
+En cierto modo, tienes razón.
+Si bien el plan es caro, puede funcionar.
+Hasta cierto punto estoy de acuerdo.
+De todos modos, necesitamos decidir hoy.
+Aun así, quiero ver otra opción.
+me preguntó si
+Me preguntó si iba a ir.
+comentó que
+Comentó que el plan era bueno.
+según
+Según el periódico, va a llover.
+al parecer
+Al parecer, ya salieron.
+supuestamente
+Supuestamente, la junta terminó.
+¿Qué dijo el gerente?
+Comentó que el proyecto era urgente.
+¿Y te preguntó si podías quedarte?
+Sí, me preguntó si iba a quedarme. Al parecer, todo es para hoy.
+aclarar
+Quiero aclarar un punto.
+señalar
+Señaló que faltaban datos.
+insistir en que
+Insistió en que era necesario.
+negar que
+Negó que hubiera un problema.
+el acuerdo
+Llegamos a un acuerdo.
+El jefe negó que hubiera un problema.
+Insistió en que todo estaba bajo control.
+Sí, pero aclaró que faltaban datos.
+Bueno, al final llegamos a un acuerdo.
+debe de
+Debe de estar durmiendo.
+es probable que
+Es probable que lleguen tarde.
+cabe la posibilidad
+Cabe la posibilidad de que llueva.
+Al parecer, no había nadie.
+Supuestamente, el envío llegó ayer.
+¿Dónde está Pedro?
+Debe de estar en camino.
+Es probable que llegue tarde por el tráfico.
+Supuestamente salió temprano, pero cabe la posibilidad de que esté en otra reunión.
+la propuesta
+Tengo una propuesta para el proyecto.
+el plazo
+Necesitamos más plazo.
+negociar
+Vamos a negociar el precio.
+llegar a un acuerdo
+Llegamos a un acuerdo justo.
+la condición
+Acepto con una condición.
+¿Le parece si bajamos el plazo a dos semanas?
+Es posible, con una condición: necesitamos los datos hoy.
+De acuerdo. Le envío la propuesta hoy mismo.
+Perfecto, así llegamos a un acuerdo.
+matizar
+Quisiera matizar ese punto.
+objetar
+Permítame objetar esa idea.
+el desacuerdo
+Hay un desacuerdo en el equipo.
+la solución
+Propongo otra solución.
+Déjeme aclarar mi posición.
+Claro, adelante.
+No estoy del todo de acuerdo con el costo. Permítame objetar: hay otra solución.
+Tiene razón. Aclaremos esto antes de decidir.
+la desigualdad
+La desigualdad sigue creciendo.
+la pobreza
+La pobreza afecta a muchas familias.
+el desempleo
+El desempleo subió este año.
+la vivienda
+La vivienda es muy cara.
+la brecha
+Hay una brecha entre ricos y pobres.
+La vivienda está carísima en la ciudad.
+Sí, y eso genera una brecha más grande.
+El desempleo también subió.
+La desigualdad y la pobreza van juntas, al final.
+el cambio climático
+El cambio climático es un problema global.
+la sequía
+La sequía duró meses.
+reciclar
+Reciclamos el plástico en casa.
+la energía
+La energía solar es más barata.
+la contaminación
+La contaminación del aire empeoró.
+La sequía está peor cada año.
+Es necesario que reduzcamos el consumo de agua.
+Y conviene que usemos más energía solar.
+Sí, y reciclar ayuda, aunque no es suficiente.
+la privacidad
+La privacidad es importante.
+los datos
+Compartimos muchos datos sin pensar.
+la pantalla
+Paso horas frente a la pantalla.
+la aplicación
+Uso una aplicación para estudiar.
+la dependencia
+Hay mucha dependencia del celular.
+Paso cinco horas al día en la pantalla.
+Yo también. La dependencia del celular es real.
+Y compartimos datos sin leer nada.
+Eso afecta la privacidad, aunque las aplicaciones ayudan mucho.
+la trama
+La trama es complicada.
+el personaje principal
+El personaje principal es un médico.
+el desenlace
+El desenlace fue inesperado.
+basado en
+La película está basada en un libro.
+el director
+El director ganó un premio.
+¿Viste la película?
+Sí, está basada en una novela famosa.
+¿Y qué tal el desenlace?
+El personaje principal me gustó, pero el desenlace fue raro.
+la confianza
+Hay confianza entre nosotros.
+los celos
+Los celos dañan la relación.
+el apoyo
+Gracias por tu apoyo.
+la ruptura
+La ruptura fue difícil.
+la convivencia
+La convivencia necesita paciencia.
+¿Cómo va la convivencia?
+Bien, aunque a veces hay celos.
+Lo importante es la confianza.
+Sí, y el apoyo en los momentos difíciles.
+caer bien
+Tu hermano me cae muy bien.
+hacer caso
+No le hagas caso.
+la indirecta
+Me mandó una indirecta.
+el chisme
+No me gustan los chismes.
+la broma
+Fue una broma, no te enojes.
+¿Te cae bien mi primo?
+Sí, me cae muy bien, aunque habla mucho.
+Le mandé una indirecta y no hizo caso.
+Jaja, fue una broma. No te enojes.
+estimado
+Estimado señor García:
+solicitar
+Le escribo para solicitar información.
+adjunto
+Adjunto el documento.
+agradecer de antemano
+Le agradezco de antemano su respuesta.
+atentamente
+Atentamente, Ahmed.
+Estimado señor García: Le escribo para solicitar información sobre el puesto.
+Adjunto mi currículum y le agradezco de antemano su respuesta.
+Gracias, lo revisamos esta semana.
+a fin de cuentas
+A fin de cuentas, es tu decisión.
+en definitiva
+En definitiva, el plan funciona.
+a mi parecer
+A mi parecer, falta tiempo.
+cabe destacar
+Cabe destacar que el costo bajó.
+en la práctica
+En la práctica, es más difícil.
+En definitiva, ¿qué recomiendas?
+A mi parecer, el plan es bueno, pero en la práctica necesita más tiempo.
+A fin de cuentas, vale la pena intentarlo.
