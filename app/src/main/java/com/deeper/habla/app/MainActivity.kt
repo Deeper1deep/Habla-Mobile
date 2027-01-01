@@ -3,6 +3,7 @@ package com.deeper.habla.app
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -14,7 +15,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.deeper.habla.core.datastore.ThemeMode
 import com.deeper.habla.core.designsystem.HablaTheme
 import com.deeper.habla.feature.lesson.SessionRoute
 import com.deeper.habla.feature.lesson.SessionViewModel
@@ -35,7 +38,14 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         val app = application as HablaApplication
         setContent {
-            HablaTheme {
+            val themeMode by app.settingsRepository.themeMode
+                .collectAsStateWithLifecycle(initialValue = ThemeMode.SYSTEM)
+            val dark = when (themeMode) {
+                ThemeMode.SYSTEM -> isSystemInDarkTheme()
+                ThemeMode.LIGHT -> false
+                ThemeMode.DARK -> true
+            }
+            HablaTheme(darkTheme = dark) {
                 CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
                     Surface(
                         modifier = Modifier.fillMaxSize(),
@@ -80,3 +90,4 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
+

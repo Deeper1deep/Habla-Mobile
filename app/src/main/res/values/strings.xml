@@ -49,4 +49,8 @@
     <string name="exercise_progress">%1$d من %2$d</string>
     <string name="answer_hint">اكتب الإجابة هنا</string>
     <string name="all_lessons_done">خلصت الدروس المتاحة دلوقتي، راجع كلماتك</string>
+    <string name="section_appearance">المظهر</string>
+    <string name="theme_system">زي الموبايل</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">غامق</string>
 </resources>
