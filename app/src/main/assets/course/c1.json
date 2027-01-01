@@ -1,0 +1,126 @@
+{
+  "level": "C1",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "c1-u1-l1",
+      "unit": 1,
+      "index": 1,
+      "titleAr": "المشاعر والأحكام",
+      "objectiveAr": "تعبّر عن إحساسك أو حكمك على موقف، وتستخدم subjuntivo صح بعد أفعال المشاعر",
+      "grammarNoteAr": "لما تحكم على حاجة أو تعبّر عن إحساسك (بيضايقني، بيغيظني، خسارة، حلو) وبعدها que وجملة تانية، الفعل التاني بييجي في subjuntivo: Me molesta que lleguen tarde، مش llegan. إنت مش بتوصّف حقيقة، إنت بتقول رأيك فيها، عشان كده الفعل بيخرج من indicativo.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "Oye, ¿supiste lo del cambio de horario?", "ar": "عرفت حاجة تغيير المواعيد؟"},
+        {"es": "Sí, y me molesta que nos avisen con un día de anticipación.", "ar": "أيوه، وبيضايقني إنهم يبلغونا قبلها بيوم واحد."},
+        {"es": "A mí me da rabia, la verdad. Es una lástima que no nos pregunten nada.", "ar": "بصراحة بيغيظني. خسارة إنهم ما بيسألوش حد فينا."},
+        {"es": "Y lo peor es que no me extraña que lo hagan otra vez.", "ar": "وأسوأ حاجة إن مش غريب إنهم يعملوها تاني."},
+        {"es": "Bueno, qué bueno que al menos nos dejaron elegir el turno.", "ar": "طيب، حلو إنهم على الأقل سابونا نختار الشيفت."},
+        {"es": "Sí, ojalá que eso sí se respete.", "ar": "أيوه، يا ريت ده يتنفذ بجد."}
+      ],
+      "vocab": [
+        {"id": "u1l1-1", "es": "molestar", "ar": "يضايق", "hint": "موليستار", "exampleEs": "Me molesta que pongan música tan alta.", "exampleAr": "بيضايقني إنهم يحطوا موسيقى عالية كده.", "note": "molestar هنا بمعنى يضايق مش يزعج حد. بعد que بنستخدم subjuntivo دايمًا: pongan مش ponen."},
+        {"id": "u1l1-2", "es": "dar rabia", "ar": "يغيظ", "hint": "دار رابيا", "exampleEs": "Me da rabia que no me hayan avisado.", "exampleAr": "بيغيظني إنهم ما بلغونيش.", "note": "تعبير قوي شوية وبيتقال بين أصحاب. لاحظ hayan avisado: subjuntivo في الماضي لأن الإبلاغ كان المفروض يحصل قبله."},
+        {"id": "u1l1-3", "es": "ser una lástima", "ar": "خسارة", "hint": "سير أونا لاستيما", "exampleEs": "Es una lástima que te vayas tan pronto.", "exampleAr": "خسارة إنك ماشي بدري كده.", "note": "لما بتعلّق على حاجة ضايعة، الفعل بعد que بيبقى subjuntivo: te vayas مش te vas."},
+        {"id": "u1l1-4", "es": "qué bueno que", "ar": "حلو إن", "hint": "كي بوينو كي", "exampleEs": "Qué bueno que pudiste venir.", "exampleAr": "حلو إنك عرفت تيجي.", "note": "هنا pudiste في indicativo لأنها حقيقة حصلت خلاص. لو بتتمنى حاجة لسه ما حصلتش: Qué bueno que puedas venir."},
+        {"id": "u1l1-5", "es": "no me extraña que", "ar": "مش غريب إن", "hint": "نو مي إكسترانيا كي", "exampleEs": "No me extraña que esté enojado.", "exampleAr": "مش غريب إنه متعصب.", "note": "enojado هي الكلمة المعتادة في أمريكا اللاتينية، وmolesto تنفع كمان. الفعل بعد que في subjuntivo: esté."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: بيضايقني إنهم يشتغلوا من غير خطة", "answer": "me molesta que trabajen sin plan", "accepted": ["me molesta que trabajen sin un plan"], "explanationAr": "بعد me molesta que الفعل بيبقى subjuntivo: trabajen مش trabajan. وكلمة plan تنفع لوحدها أو مع un."}
+    },
+    {
+      "id": "c1-u1-l2",
+      "unit": 1,
+      "index": 2,
+      "titleAr": "الافتراض والأدب",
+      "objectiveAr": "تتكلم عن حاجة مش حقيقية أو مستبعدة، وتطلب طلب مؤدب بـ subjuntivo",
+      "grammarNoteAr": "Imperfecto de subjuntivo بيتستخدم في حالتين كبار. الأولى: افتراض مش واقع، زي Si tuviera dinero, viajaría (لو كان معايا فلوس كنت سافرت)، وممنوع تقول si tendría. التانية: تأدب في الطلب، زي Quisiera preguntarte algo أو ¿Podrías ayudarme? الصيغتين tuviera/tuviese وquisiera/quisiese الاتنين صح، بس tuviera أشيع في أمريكا اللاتينية.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Y si nos fuéramos a la costa este fin de semana?", "ar": "إيه رأيك لو رحنا الساحل الويك إند ده؟"},
+        {"es": "Ojalá pudiera. Este mes no me alcanza.", "ar": "يا ريت أقدر. الشهر ده مش مكفّيني."},
+        {"es": "Si tuvieras un poco más, ¿irías?", "ar": "لو كان معاك شوية زيادة، كنت هتروح؟"},
+        {"es": "Claro, iría aunque fuera solo un día. Pero no quiero pedir prestado.", "ar": "طبعًا، كنت هروح حتى لو يوم واحد. بس مش عايز أستلف."},
+        {"es": "Bueno, ¿y si hiciéramos algo cerca, como si estuviéramos de viaje?", "ar": "طيب إيه رأيك نعمل حاجة قريبة، كأننا مسافرين؟"},
+        {"es": "Me gusta la idea. Quisiera tener tu optimismo.", "ar": "الفكرة عجبتني. كنت عايز أخد منك التفاؤل ده."}
+      ],
+      "vocab": [
+        {"id": "u1l2-1", "es": "si tuviera", "ar": "لو كان عندي", "hint": "سي توفييرا", "exampleEs": "Si tuviera tiempo, estudiaría más.", "exampleAr": "لو كان عندي وقت كنت ذاكرت أكتر.", "note": "بعد si في الافتراض المستحيل بنستخدم imperfecto de subjuntivo، والجواب بـ conditional: estudiaría مش estudiaré."},
+        {"id": "u1l2-2", "es": "quisiera", "ar": "كنت عايز", "hint": "كيسييرا", "exampleEs": "Quisiera preguntarte una cosa.", "exampleAr": "كنت عايز أسألك حاجة.", "note": "quisiera ألطف بكتير من quiero في الطلبات، وبتنفع مع حد غريب أو مع المدير."},
+        {"id": "u1l2-3", "es": "ojalá pudiera", "ar": "يا ريت أقدر", "hint": "أوخالا بودييرا", "exampleEs": "Ojalá pudiera quedarme un poco más.", "exampleAr": "يا ريت أقدر أقعد شوية كمان.", "note": "ojalá بياخد subjuntivo. لو الأمل قريب وممكن: Ojalá pueda. لو بعيد أو مستبعد: Ojalá pudiera."},
+        {"id": "u1l2-4", "es": "como si fuera", "ar": "كأنه", "hint": "كومو سي فويرا", "exampleEs": "Habla como si fuera el jefe.", "exampleAr": "بيتكلم كأنه المدير.", "note": "como si بياخد imperfecto de subjuntivo دايمًا: fuera، مش es ولا era."},
+        {"id": "u1l2-5", "es": "aunque fuera", "ar": "حتى لو كان", "hint": "أونكي فويرا", "exampleEs": "Iría aunque fuera lejos.", "exampleAr": "كنت هروح حتى لو كان بعيد.", "note": "aunque مع indicativo = حقيقة مسلّم بيها. aunque مع subjuntivo = افتراض أو حاجة مش مؤكدة."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: لو كان عندي وقت كنت سافرت", "answer": "si tuviera tiempo viajaría", "accepted": ["si tuviera tiempo yo viajaría", "si tuviera tiempo viajaría más"], "explanationAr": "بعد si بنقول tuviera مش tenía ولا tendría، والجواب بياخد conditional: viajaría."}
+    },
+    {
+      "id": "c1-u1-l3",
+      "unit": 1,
+      "index": 3,
+      "titleAr": "الوقت والشرط والتنازل",
+      "objectiveAr": "تستخدم subjuntivo بعد أدوات الوقت والشرط اللي بتتكلم عن حاجة لسه ما حصلتش",
+      "grammarNoteAr": "أدوات زي a menos que (إلا إذا)، antes de que (قبل ما)، en cuanto (أول ما)، por más que (مهما) بتاخد subjuntivo لما الحدث لسه ما حصلش أو مش مضمون: En cuanto llegues, avísame. لو الحدث عادة أو حصل في الماضي، بترجع لـ indicativo: Siempre hablamos hasta que llega el bus. القاعدة مش في الأداة نفسها، القاعدة في هل الحدث حقيقة واقعة ولا لسه.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Puedo salir cuando termine la tarea?", "ar": "أقدر أنزل أول ما أخلّص الواجب؟"},
+        {"es": "Sí, pero antes de que salgas, ordena tu cuarto.", "ar": "أيوه، بس قبل ما تنزل رتّب أوضتك."},
+        {"es": "Listo. Voy a casa de Andrés, a menos que él tenga otro plan.", "ar": "تمام. أنا رايح عند أندريس، إلا إذا كان عنده خطة تانية."},
+        {"es": "Está bien. En cuanto llegues, me escribes.", "ar": "ماشي. أول ما توصل، ابعتلي."},
+        {"es": "Sí, mamá. No me voy a demorar.", "ar": "حاضر يا ماما. مش هتأخر."},
+        {"es": "Por más que digas eso, siempre vuelves tarde.", "ar": "مهما تقول كده، إنت دايمًا بترجع متأخر."}
+      ],
+      "vocab": [
+        {"id": "u1l3-1", "es": "a menos que", "ar": "إلا إذا", "hint": "أ مينوس كي", "exampleEs": "Voy a ir a menos que llueva.", "exampleAr": "هروح إلا إذا شتّت.", "note": "a menos que بياخد subjuntivo على طول: llueva مش llueve، حتى لو بتتكلم عن المستقبل."},
+        {"id": "u1l3-2", "es": "antes de que", "ar": "قبل ما", "hint": "أنتيس دي كي", "exampleEs": "Termínalo antes de que se enoje.", "exampleAr": "خلّصه قبل ما يتعصب.", "note": "قبل ما + subjuntivo لما الفاعل مختلف. لو نفس الفاعل: antes de salir، من غير que."},
+        {"id": "u1l3-3", "es": "por más que", "ar": "مهما", "hint": "بور ماس كي", "exampleEs": "Por más que lo intento, no me sale.", "exampleAr": "مهما حاولت، مش بتظبط معايا.", "note": "por más que + subjuntivo بيدي إحساس بالمحاولة المتكررة اللي مش بتوصل لحاجة."},
+        {"id": "u1l3-4", "es": "en cuanto", "ar": "أول ما", "hint": "إن كوانتو", "exampleEs": "En cuanto llegues, avísame.", "exampleAr": "أول ما توصل، بلغني.", "note": "en cuanto عن المستقبل + subjuntivo: llegues. عن الماضي indicativo: En cuanto llegó, salimos."},
+        {"id": "u1l3-5", "es": "hasta que no", "ar": "لحد ما", "hint": "أستا كي نو", "exampleEs": "No me voy hasta que no me lo digas.", "exampleAr": "مش ماشي لحد ما تقولي.", "note": "الـ no الزيادة دي شائعة في أمريكا اللاتينية وبتأكد النفي، مش بتنفيه."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: هروح إلا إذا شتّت", "answer": "voy a ir a menos que llueva", "accepted": ["iré a menos que llueva", "voy a ir a menos que llueva mucho"], "explanationAr": "a menos que بياخد subjuntivo: llueva. وvoy a ir أو iré الاتنين ينفعوا للمستقبل."}
+    },
+    {
+      "id": "c1-u1-l4",
+      "unit": 1,
+      "index": 4,
+      "titleAr": "ترتيب الأزمنة",
+      "objectiveAr": "تظبط الزمن بين الجملة الرئيسية والجملة اللي بعد que",
+      "grammarNoteAr": "القاعدة بسيطة: الفعل الرئيسي في المضارع أو المستقبل ← subjuntivo حاضر (No creo que venga). الفعل الرئيسي في الماضي ← subjuntivo ماضي (Esperaba que vinieras). ولو الحاجة اللي بعد que خلصت قبل الكلام، بناخد perfecto: No creo que haya llegado، أو Dudaba que hubiera llegado. الغلط الشائع إنك تسيب الزمنين مش متناسقين: Esperaba que vengas غلط.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "¿Por qué no viniste ayer? Te esperaba.", "ar": "ما جيتش أمس ليه؟ كنت مستنياك."},
+        {"es": "No era que no quisiera ir, es que se me complicó el día.", "ar": "مش إني ما كنتش عايز أجي، المشكلة إن يومي اتلغبط."},
+        {"es": "Bueno, me hubiera gustado que me avisaras.", "ar": "طيب، كان نفسي كنت بلغتني."},
+        {"es": "Tienes razón. No creo que haya sido la mejor forma de manejarlo.", "ar": "معاكي حق. مش مصدق إن ده كان أحسن طريقة أتعامل بيها."},
+        {"es": "Dudo que hayas tenido otra opción, la verdad.", "ar": "أشك إنه كان عندك اختيار تاني بصراحة."},
+        {"es": "Igual, la próxima te escribo temprano.", "ar": "برضو، المرة الجاية هكتبلك بدري."}
+      ],
+      "vocab": [
+        {"id": "u1l4-1", "es": "no creo que haya sido", "ar": "مش مصدق إنه كان", "hint": "نو كريو كي أيا سيدو", "exampleEs": "No creo que haya sido culpa de ella.", "exampleAr": "مش مصدق إنه كان غلطها.", "note": "haya sido = subjuntivo perfecto، لحاجة خلصت قبل الكلام. ولو الفعل الرئيسي كان في الماضي: No creía que hubiera sido."},
+        {"id": "u1l4-2", "es": "esperaba que vinieras", "ar": "كنت مستني إنك تيجي", "hint": "إسبيرابا كي فينييراس", "exampleEs": "Esperaba que vinieras a la reunión.", "exampleAr": "كنت مستني إنك تيجي الاجتماع.", "note": "الفعل الرئيسي ماضي، فالتاني imperfecto de subjuntivo: vinieras مش vengas."},
+        {"id": "u1l4-3", "es": "me hubiera gustado que", "ar": "كان نفسي", "hint": "مي أوبييرا غوستادو كي", "exampleEs": "Me hubiera gustado que me avisaras.", "exampleAr": "كان نفسي كنت بلغتني.", "note": "صيغة بتعبّر عن أسف على حاجة ما حصلتش. بعدها imperfecto de subjuntivo: avisaras."},
+        {"id": "u1l4-4", "es": "dudo que haya terminado", "ar": "أشك إنه خلّص", "hint": "دودو كي أيا تيرمينادو", "exampleEs": "Dudo que haya terminado a esta hora.", "exampleAr": "أشك إنه يكون خلّص في الوقت ده.", "note": "dudar + que + subjuntivo، وهنا perfecto لأن الخلاص حصل قبل دلوقتي."},
+        {"id": "u1l4-5", "es": "no era que no quisiera", "ar": "مش إني ما كنتش عايز", "hint": "نو إيرا كي نو كيسييرا", "exampleEs": "No era que no quisiera ir, es que no podía.", "exampleAr": "مش إني ما كنتش عايز أروح، المشكلة إني ما كنتش أقدر.", "note": "تركيبة بتصلّح سوء فهم. الزمنين ماضيين عشان كده quisiera مش quiera."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: كنت مستني إنك تيجي", "answer": "esperaba que vinieras", "accepted": ["yo esperaba que vinieras", "esperaba que tú vinieras"], "explanationAr": "esperaba في الماضي، فالفعل التاني imperfecto de subjuntivo: vinieras مش vengas."}
+    },
+    {
+      "id": "c1-u1-l5",
+      "unit": 1,
+      "index": 5,
+      "titleAr": "Subjuntivo ولا indicativo؟",
+      "objectiveAr": "تفرّق بين الحقيقة والرأي، وتستخدم النفي والتصحيح صح",
+      "grammarNoteAr": "أفعال الرأي زي creer وpensar وparecer بتاخد indicativo في الإيجاب: Creo que viene. وفي النفي بتتحول لـ subjuntivo: No creo que venga. نفس الحكاية مع el hecho de que: لو بتعلّق على الحقيقة بياخد subjuntivo، ولو بتقدّمها كحقيقة معروفة بياخد indicativo. وa pesar de que غالبًا indicativo لأن اللي بعدها حقيقة مسلّم بيها.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "Cada vez que una empresa anuncia que vuelve a la oficina, aparece el mismo debate. No es que el teletrabajo sea malo para todos, ni que la oficina sea siempre mejor: es que se discute como si hubiera una sola respuesta. A pesar de que hay estudios de sobra, la mayoría mide lo que es fácil de medir, no lo que importa. El hecho de que alguien rinda más en casa no significa que todo el equipo rinda igual. Por lo visto, la discusión va a seguir, y quizá eso no sea un problema: discutir es más sano que fingir que ya sabemos la respuesta.", "ar": "كل مرة شركة تعلن إنها راجعة للمكتب، نفس الجدل بيظهر. مش إن الشغل من البيت وحش على الكل، ولا إن المكتب أحسن دايمًا: المشكلة إن الناس بتتناقش كأن فيه إجابة واحدة. ورغم إن فيه دراسات كتير، أغلبها بيقيس اللي سهل قياسه، مش اللي بيفرق فعلًا. كون إن حد بيشتغل أحسن في البيت مش معناه إن الفريق كله بيشتغل زي بعضه. على ما يبدو، النقاش هيكمل، ويمكن ده مش مشكلة: إننا نتناقش أصح من إننا نتظاهر إننا عارفين الإجابة."}
+      ],
+      "vocab": [
+        {"id": "u1l5-1", "es": "no es que no quiera", "ar": "مش إني مش عايز", "hint": "نو إس كي نو كييرا", "exampleEs": "No es que no quiera ayudar, es que no tengo tiempo.", "exampleAr": "مش إني مش عايز أساعد، المشكلة إني مش فاضي.", "note": "الصيغة دي بتلطّف الرفض: بتنفي السبب الغلط الأول، وبعدين تقول السبب الحقيقي بـ es que + indicativo."},
+        {"id": "u1l5-2", "es": "el hecho de que", "ar": "كون إن", "hint": "إل إتشو دي كي", "exampleEs": "El hecho de que no contestara me preocupó.", "exampleAr": "كونه ما ردّش قلّقني.", "note": "لما بتعلّق على الحقيقة، اللي بعدها subjuntivo: contestara. لما تقولها كحقيقة معروفة: el hecho de que no contestó."},
+        {"id": "u1l5-3", "es": "a pesar de que", "ar": "رغم إن", "hint": "أ بيسار دي كي", "exampleEs": "A pesar de que estudió, no pasó el examen.", "exampleAr": "رغم إنه ذاكر، ما نجحش في الامتحان.", "note": "غالبًا indicativo لأن اللي بعدها حقيقة مؤكدة. بتتحول لـ subjuntivo لو الحقيقة نفسها مش متأكد منها."},
+        {"id": "u1l5-4", "es": "por lo visto", "ar": "على ما يبدو", "hint": "بور لو فيستو", "exampleEs": "Por lo visto, la reunión se canceló.", "exampleAr": "على ما يبدو، الاجتماع اتلغى.", "note": "بتقولها لما كلامك مبني على اللي سمعته أو شفته، مش على تأكيد رسمي."},
+        {"id": "u1l5-5", "es": "no porque", "ar": "مش عشان", "hint": "نو بوركي", "exampleEs": "No lo hice porque me lo pidieras, sino porque quería.", "exampleAr": "ما عملتوش عشان إنت طلبته، عملته عشان أنا كنت عايز.", "note": "التركيبة بتنفي السبب وتصحّحه بـ sino porque. بعد porque المنفية الفعل ساعات بيبقى subjuntivo."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: مش إني مش عايز، بس مش فاضي", "answer": "no es que no quiera es que no tengo tiempo", "accepted": ["no es que no quiera sino que no tengo tiempo", "no es que no quiera es que no tengo tiempo libre"], "explanationAr": "بعد no es que بنستخدم subjuntivo: quiera، وبعد es que بنرجع للـ indicativo لأنها حقيقة: no tengo tiempo."}
+    }
+  ]
+}
