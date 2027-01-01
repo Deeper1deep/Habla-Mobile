@@ -37,8 +37,12 @@ class LearningRepository(
     private val progressDao = db.progressDao()
 
     suspend fun seedIfNeeded(nowEpochMs: Long): AppResult<Unit> = runCatchingApp {
-        if (contentDao.lessonCount() == 0) {
-            contentDao.insertLessons(content.lessons())
+        // Re-runs when the bundled course grows, so an upgrade over an existing
+        // install picks up new lessons. Every insert ignores rows that are already
+        // there, which keeps the learner's progress and review schedule intact.
+        val bundledLessons = content.lessons()
+        if (contentDao.lessonCount() < bundledLessons.size) {
+            contentDao.insertLessons(bundledLessons)
             contentDao.insertItems(content.items())
             contentDao.insertAudioAssets(content.audioAssets())
             contentDao.insertExercises(content.exercises())
@@ -233,3 +237,4 @@ class LearningRepository(
         const val RECENT_ANSWERS = 20
     }
 }
+
