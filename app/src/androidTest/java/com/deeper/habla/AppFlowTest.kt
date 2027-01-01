@@ -13,7 +13,6 @@ import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
-import androidx.test.espresso.Espresso
 import androidx.test.platform.app.InstrumentationRegistry
 import com.deeper.habla.app.MainActivity
 import java.io.FileInputStream
@@ -80,7 +79,6 @@ class AppFlowTest {
                     if (exists(hasSetTextAction())) {
                         once("typing")
                         rule.onAllNodes(hasSetTextAction()).onFirst().performTextInput("zzz")
-                        Espresso.closeSoftKeyboard()
                     } else {
                         once("choice")
                         tap(radio)
