@@ -1,0 +1,277 @@
+hola
+¡Hola! ¿Qué tal?
+buenos días
+Buenos días, señora.
+adiós
+Adiós, hasta mañana.
+gracias
+Muchas gracias.
+por favor
+Agua, por favor.
+Muy bien, gracias. ¿Y tú?
+Bien también. ¡Hasta mañana!
+me llamo
+Me llamo Ahmed.
+el nombre
+¿Cuál es tu nombre?
+¿cómo?
+¿Cómo te llamas?
+mucho gusto
+Mucho gusto, Ana.
+soy
+Soy de Egipto.
+¡Hola! Me llamo Ana. ¿Cómo te llamas?
+Me llamo Ahmed. Mucho gusto.
+Igualmente.
+uno
+Tengo un hermano.
+dos
+Dos cafés, por favor.
+cinco
+Cinco minutos más.
+diez
+Diez personas.
+años
+Tengo veinte años.
+¿cuántos?
+¿Cuántos años tienes?
+Tengo veinticinco años. ¿Y tú?
+Tengo treinta.
+el lunes
+El lunes trabajo.
+el martes
+Hoy es martes.
+el viernes
+Nos vemos el viernes.
+hoy
+Hoy no trabajo.
+la semana
+La semana que viene.
+¿Qué día es hoy?
+¿Nos vemos el viernes?
+el café
+Un café, por favor.
+el agua
+Un agua sin gas.
+la cuenta
+La cuenta, por favor.
+quisiera
+Quisiera un té.
+más
+¿Algo más?
+Buenas tardes. ¿Qué desea?
+Quisiera un café con leche, por favor.
+No, gracias. La cuenta, por favor.
+la madre
+Mi madre se llama Mona.
+el padre
+Mi padre trabaja aquí.
+el hermano
+Tengo un hermano mayor.
+la hermana
+Mi hermana estudia.
+los hijos
+Tienen dos hijos.
+tener
+¿Tienes tiempo?
+¿Tienes hermanos?
+Sí, tengo un hermano y una hermana.
+¿Y tus padres?
+la casa
+Mi casa es pequeña.
+el piso
+Vivo en un piso.
+la habitación
+Mi habitación es grande.
+la cocina
+La cocina está limpia.
+el baño
+¿Dónde está el baño?
+hay
+Hay dos camas.
+¿Dónde vives?
+Vivo en un piso pequeño.
+¿Hay ascensor?
+¿cuánto cuesta?
+¿Cuánto cuesta la camisa?
+el dinero
+No tengo dinero.
+barato
+Es muy barato.
+caro
+Es demasiado caro.
+comprar
+Quiero comprar agua.
+la tienda
+La tienda abre a las nueve.
+¿Cuánto cuesta esto?
+Cuesta cinco euros.
+Vale, me lo llevo.
+¿qué hora es?
+¿Qué hora es, por favor?
+la hora
+Es la hora de comer.
+y media
+Son las dos y media.
+tarde
+Llego tarde.
+temprano
+Me levanto temprano.
+y cuarto
+Son las cinco y cuarto.
+Son las ocho y media.
+¡Llego tarde!
+me levanto
+Me levanto a las siete.
+el desayuno
+El desayuno es a las ocho.
+el trabajo
+Voy al trabajo en metro.
+trabajar
+Trabajo por la mañana.
+dormir
+Duermo ocho horas.
+la noche
+Por la noche leo.
+¿A qué hora te levantas?
+Yo también, pero desayuno tarde.
+el menú
+¿Me trae el menú, por favor?
+pedir
+¿Qué desea pedir?
+el pollo
+Quiero pollo con arroz.
+la sopa
+Quisiera una sopa de pollo.
+agua sin gas
+Una botella de agua sin gas.
+Buenas tardes, ¿qué desea pedir?
+Quisiera una sopa y pollo con arroz, por favor.
+¿Y para tomar?
+Agua sin gas, gracias.
+la camisa
+Esta camisa es blanca.
+el color
+¿De qué color es?
+azul
+Me gusta el azul.
+negro
+Quiero pantalones negros.
+la ropa
+La ropa de verano es ligera.
+¿Tiene esta camisa en azul?
+Sí, y también en blanco y negro.
+Me gusta el azul. ¿Cuánto cuesta?
+Cuesta veinte dólares.
+la calle
+Vivo en esta calle.
+la esquina
+La farmacia está en la esquina.
+el banco
+El banco abre a las nueve.
+cerca
+El hotel está cerca.
+el supermercado
+El supermercado está abierto.
+Disculpe, ¿hay una farmacia cerca?
+Sí, hay una en la esquina.
+¿Y un supermercado?
+El supermercado está en la calle siguiente.
+a la derecha
+Gire a la derecha.
+a la izquierda
+El banco está a la izquierda.
+todo recto
+Siga todo recto.
+girar
+Tiene que girar en la esquina.
+a pie
+Vamos al parque a pie.
+¿Cómo llego al museo?
+Siga todo recto y gire a la derecha.
+¿Está lejos?
+No, está a cinco minutos a pie.
+el autobús
+Voy en autobús.
+el metro
+El metro es más rápido.
+el coche
+Mi padre va en coche.
+el billete
+¿Dónde compro el billete?
+¿cuánto tarda?
+¿Cuánto tarda el viaje?
+¿Cómo vas al trabajo?
+Voy en metro. ¿Y tú?
+Yo voy en autobús, pero hoy hay mucho tráfico.
+El metro tarda veinte minutos.
+hace frío
+Hoy hace frío.
+hace calor
+En verano hace calor.
+el sol
+Hoy hace sol.
+llueve
+Llueve mucho en abril.
+el verano
+El verano es muy caluroso.
+¿Qué tiempo hace hoy?
+Hace mucho calor. ¿Vamos a la playa?
+Mejor mañana. Dicen que llueve por la tarde.
+Vale, mañana hace menos calor.
+el tiempo libre
+¿Qué haces en tu tiempo libre?
+me gusta
+Me gusta la música.
+leer
+Me gusta leer novelas.
+jugar al fútbol
+Juego al fútbol los viernes.
+cantar
+No me gusta cantar.
+¿Qué te gusta hacer en tu tiempo libre?
+Me gusta leer y jugar al fútbol. ¿Y a ti?
+A mí me gusta la música, pero no me gusta cantar.
+Yo tampoco canto bien.
+la oficina
+Mi oficina está en el centro.
+el jefe
+Mi jefe es muy amable.
+la escuela
+Los niños van a la escuela.
+el horario
+Mi horario empieza a las ocho.
+el estudiante
+Soy estudiante de español.
+¿Dónde trabajas ahora?
+Trabajo en una escuela. Soy profesor de inglés.
+¿Y cuánto tiempo llevas allí?
+Llevo dos años.
+me duele
+Me duele el estómago.
+la cabeza
+Me duele la cabeza.
+la fiebre
+Tengo fiebre.
+el médico
+Necesito ir al médico.
+descansar
+Tiene que descansar.
+Buenos días, me duele la cabeza.
+¿Desde cuándo?
+Desde ayer. También tengo fiebre.
+Tiene que descansar y tomar esta medicina.
+voy a
+Voy a estudiar.
+mañana
+Mañana voy a salir.
+estudiar
+Voy a estudiar español.
+luego
+Estudio y luego descanso.
+salir
+Vamos a salir esta noche.
+¿Qué vas a hacer mañana?
+Voy a estudiar por la mañana y luego voy a ver a mi familia.
+Nosotros vamos a salir por la noche. ¿Vienes?
+Sí, claro. Te llamo por la tarde.
