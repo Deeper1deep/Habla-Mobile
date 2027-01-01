@@ -98,4 +98,14 @@
     <string name="about_accent">النطق في الكورس بإسباني أمريكا اللاتينية، بصوت واحد هادي وواضح</string>
     <string name="about_offline">كل حاجة شغالة من غير نت، وتقدمك على جهازك بس</string>
     <string name="version">الإصدار %1$s</string>
+    <!-- Monday first, matching java.time.DayOfWeek. -->
+    <string-array name="weekdays_short">
+        <item>اتنين</item>
+        <item>تلات</item>
+        <item>أربع</item>
+        <item>خميس</item>
+        <item>جمعة</item>
+        <item>سبت</item>
+        <item>حد</item>
+    </string-array>
 </resources>

@@ -4,6 +4,7 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -29,10 +30,10 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
@@ -186,21 +187,20 @@ private fun Ready(
 private fun Hero(title: String?, objective: String?, minutes: Int?) {
     val ivory = Color(0xFFF7F1E6)
     val scrim = Color(0xFF0B3028)
-    Box(
-        Modifier.fillMaxWidth().clip(RoundedCornerShape(HablaSpacing.cardRadius)),
+    Column(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(HablaSpacing.cardRadius)).background(scrim),
     ) {
         Image(
             painterResource(R.drawable.ill_town),
             contentDescription = null,
             contentScale = ContentScale.Crop,
-            modifier = Modifier.matchParentSize(),
+            // Crop the sky, not the houses.
+            alignment = Alignment.BottomCenter,
+            modifier = Modifier.fillMaxWidth().aspectRatio(3.2f),
         )
         CompositionLocalProvider(LocalContentColor provides ivory) {
             Column(
-                // The top padding leaves the town visible above the text.
-                Modifier.fillMaxWidth()
-                    .background(Brush.verticalGradient(0f to Color.Transparent, 0.5f to scrim.copy(alpha = 0.88f), 1f to scrim))
-                    .padding(start = HablaSpacing.lg, end = HablaSpacing.lg, top = 72.dp, bottom = HablaSpacing.lg),
+                Modifier.fillMaxWidth().padding(HablaSpacing.lg),
                 verticalArrangement = Arrangement.spacedBy(HablaSpacing.xs),
             ) {
                 if (title != null) {
@@ -263,9 +263,10 @@ private fun WeekCard(week: List<DayActivity>) {
                         )
                     }
                     Text(
-                        // Short initial keeps seven columns legible at large font scales.
-                        name.removePrefix("ال").take(1),
+                        // Egyptian short names: initials alone would repeat.
+                        stringArrayResource(R.array.weekdays_short)[day.date.dayOfWeek.value - 1],
                         style = MaterialTheme.typography.labelSmall,
+                        maxLines = 1,
                     )
                 }
             }
