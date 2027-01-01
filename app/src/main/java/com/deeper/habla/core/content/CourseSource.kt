@@ -18,7 +18,24 @@ interface CourseSource {
     fun items(): List<ContentItemEntity>
     fun audioAssets(): List<AudioAssetEntity>
     fun exercises(): List<ExerciseEntity>
+
+    /** Spoken turns of a lesson's dialogue. A single turn is a reading text, not a chat. */
+    fun dialogue(lessonId: String): List<DialogueTurn> = emptyList()
+
+    /** Optional comprehension check attached to a lesson's dialogue or text. */
+    fun comprehension(lessonId: String): Comprehension? = null
 }
+
+/** One spoken turn. speaker is null for narrative text and for single-text lessons. */
+data class DialogueTurn(val speaker: String?, val spanish: String, val arabic: String)
+
+/** A multiple-choice question about the dialogue or text the learner just read. */
+data class Comprehension(
+    val questionAr: String,
+    val options: List<String>,
+    val answerAr: String,
+    val explanationAr: String,
+)
 
 /**
  * Course content loaded from the bundled JSON in assets/course, one file per
@@ -36,7 +53,7 @@ class AssetCourse(private val context: Context) : CourseSource {
         val note: String,
     )
 
-    private data class DialogueLine(val es: String, val ar: String)
+    private data class DialogueLine(val speaker: String?, val es: String, val ar: String)
 
     private data class LessonSeed(
         val lesson: LessonEntity,
@@ -46,6 +63,7 @@ class AssetCourse(private val context: Context) : CourseSource {
         val productionAnswer: String,
         val productionAccepted: List<String>,
         val productionExplanationAr: String,
+        val comprehension: Comprehension?,
     )
 
     private val seeds: List<LessonSeed> by lazy { parseAll() }
@@ -54,7 +72,14 @@ class AssetCourse(private val context: Context) : CourseSource {
         seeds.map { it.lesson.contentVersion }.maxOrNull() ?: 1
     }
 
+    private val byId: Map<String, LessonSeed> by lazy { seeds.associateBy { it.lesson.id } }
+
     override fun lessons(): List<LessonEntity> = seeds.map { it.lesson }
+
+    override fun dialogue(lessonId: String): List<DialogueTurn> =
+        byId[lessonId]?.dialogue.orEmpty().map { DialogueTurn(it.speaker, it.es, it.ar) }
+
+    override fun comprehension(lessonId: String): Comprehension? = byId[lessonId]?.comprehension
 
     override fun items(): List<ContentItemEntity> = seeds.flatMap { seed ->
         seed.vocab.map { v ->
@@ -199,7 +224,20 @@ class AssetCourse(private val context: Context) : CourseSource {
         val dialogueJson = obj.optJSONArray("dialogue") ?: JSONArray()
         val dialogue = (0 until dialogueJson.length()).map { i ->
             val d = dialogueJson.getJSONObject(i)
-            DialogueLine(es = d.optString("es"), ar = d.optString("ar"))
+            DialogueLine(
+                speaker = d.optString("speaker").takeIf { it.isNotBlank() },
+                es = d.optString("es"),
+                ar = d.optString("ar"),
+            )
+        }
+        val comprehension = obj.optJSONObject("comprehension")?.let { c ->
+            val optsJson = c.optJSONArray("options") ?: JSONArray()
+            Comprehension(
+                questionAr = c.optString("questionAr"),
+                options = (0 until optsJson.length()).map { optsJson.getString(it) },
+                answerAr = c.optString("answerAr"),
+                explanationAr = c.optString("explanationAr"),
+            )
         }
         val production = obj.optJSONObject("production") ?: JSONObject()
         val acceptedJson = production.optJSONArray("accepted") ?: JSONArray()
@@ -212,6 +250,7 @@ class AssetCourse(private val context: Context) : CourseSource {
             productionAnswer = production.optString("answer"),
             productionAccepted = accepted,
             productionExplanationAr = production.optString("explanationAr"),
+            comprehension = comprehension,
         )
     }
 
