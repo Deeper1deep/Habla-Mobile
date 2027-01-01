@@ -40,8 +40,10 @@ private data class LessonSeed(
  * chosen voice (calm male, Latin American Spanish) are a later milestone
  * and must pass human review before being treated as correct.
  */
-object CourseContent {
+object CourseContent : CourseSource {
     const val CONTENT_VERSION = 1
+
+    override val contentVersion: Int get() = CONTENT_VERSION
     const val PLACEHOLDER_FILE = "placeholder-tone"
     const val ACCENT = "es-419"
     const val VOICE_ID = "achird-calm-male-pending"
@@ -90,9 +92,9 @@ object CourseContent {
 
     private val seeds = listOf(lesson1, lesson2)
 
-    fun lessons(): List<LessonEntity> = seeds.map { it.lesson }
+    override fun lessons(): List<LessonEntity> = seeds.map { it.lesson }
 
-    fun items(): List<ContentItemEntity> = seeds.flatMap { seed ->
+    override fun items(): List<ContentItemEntity> = seeds.flatMap { seed ->
         seed.vocab.map { v ->
             ContentItemEntity(
                 id = v.id, lessonId = seed.lesson.id, itemType = "VOCABULARY",
@@ -104,7 +106,7 @@ object CourseContent {
         }
     }
 
-    fun audioAssets(): List<AudioAssetEntity> = seeds.flatMap { seed ->
+    override fun audioAssets(): List<AudioAssetEntity> = seeds.flatMap { seed ->
         seed.vocab.map { v ->
             AudioAssetEntity(
                 id = "audio-${v.id}", filename = PLACEHOLDER_FILE,
@@ -116,7 +118,7 @@ object CourseContent {
         }
     }
 
-    fun exercises(): List<ExerciseEntity> = seeds.flatMap { seed ->
+    override fun exercises(): List<ExerciseEntity> = seeds.flatMap { seed ->
         val list = mutableListOf<ExerciseEntity>()
         var order = 0
         seed.vocab.forEach { v ->
