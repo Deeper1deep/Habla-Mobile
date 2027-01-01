@@ -1,3 +1,4 @@
+# debug APK handoff to dist branch (branch-only plumbing, no release)
 name: dist
 
 on:
