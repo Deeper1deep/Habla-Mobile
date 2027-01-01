@@ -4,6 +4,11 @@ on:
   push:
     tags: ["v*"]
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Existing tag to attach the APK to (defaults to the ref tag)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -20,6 +25,13 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.9"
+      - name: Resolve target tag
+        id: target
+        run: |
+          set -e
+          TAG="${{ inputs.release_tag }}"
+          if [ -z "$TAG" ]; then TAG="${{ github.ref_name }}"; fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
       - name: Write keystore
         run: |
           set -e
@@ -41,7 +53,7 @@ jobs:
       - name: Attach APK to the release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ github.ref_name }}
+          tag_name: ${{ steps.target.outputs.tag }}
           files: app/build/outputs/apk/release/app-release.apk
           fail_on_unmatched_files: true
         env:
