@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="Theme.Habla" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">#08201B</item>
+        <item name="android:windowBackground">@drawable/splash_window</item>
         <item name="android:statusBarColor">#08201B</item>
         <item name="android:navigationBarColor">#08201B</item>
         <item name="android:windowLightStatusBar">false</item>
