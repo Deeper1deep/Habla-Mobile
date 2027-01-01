@@ -357,6 +357,115 @@
         {"id": "u3l5-5", "es": "está de más decir", "ar": "مش محتاج أقول", "hint": "إستا دي ماس ديسير", "exampleEs": "Está de más decir que cuentas conmigo.", "exampleAr": "مش محتاج أقول إنك تقدر تعتمد عليّا.", "note": "بتأكد حاجة واضحة أصلًا، وبتستخدم في الكلام الرسمي والودي."}
       ],
       "production": {"promptAr": "اكتب بالإسباني: على حد علمي، الميعاد بينتهي الجمعة", "answer": "tengo entendido que el plazo vence el viernes", "accepted": ["tengo entendido que el plazo vence el viernes", "tengo entendido que el plazo termina el viernes"], "explanationAr": "tengo entendido que بتقدّم المعلومة كمعلومة سمعتها، وبعدها indicativo: vence."}
+    },
+    {
+      "id": "c1-u4-l1",
+      "unit": 4,
+      "index": 1,
+      "titleAr": "تشريح نص جدلي",
+      "objectiveAr": "تقرا نص رأي طويل وتلاقي فيه الفكرة والحجة والرد والخلاصة",
+      "grammarNoteAr": "النص الجدلي بيمشي على ترتيب معروف: بيطرح الفكرة (plantear)، بيبني حجة (sostener que)، بياخد الفروق في اعتباره (matizar)، بيرد على الرأي التاني (rebatir)، وبينتهي بخلاصة (concluir). الأفعال دي بتوريك طريقك وسط النص الطويل، وأغلبها بعدها indicativo لأنها بتنقل رأي صاحب النص بثقة: sostiene que la medida funciona.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "Durante años se repitió que estudiar más horas garantiza mejores resultados. El autor de este texto plantea una duda razonable: la cantidad de horas mide esfuerzo, no aprendizaje. Sostiene que un alumno que estudia cuatro horas con método aprende más que uno que pasa ocho frente al libro sin entender lo que lee. El texto matiza, sin embargo, que el método no lo es todo: sin disciplina, ningún método funciona. También rebate a quienes defienden estudiar sin pausas, y recuerda que el descanso es parte del proceso. Concluye que la discusión no debería ser cuántas horas se estudian, sino cómo se usan.", "ar": "سنين طويلة اتقال إن المذاكرة ساعات أكتر بتضمن نتايج أحسن. كاتب النص ده بيطرح شك منطقي: عدد الساعات بيقيس المجهود، مش التعلم. بيأكد إن طالب بيذاكر أربع ساعات بطريقة صح بيتعلم أكتر من واحد بيقعد تمان ساعات قدام الكتاب من غير ما يفهم اللي بيقراه. النص بيوضّح ومع ذلك إن الطريقة مش كل حاجة: من غير انتظام، مفيش طريقة بتنجح. وكمان بيرد على اللي بيقولوا ذاكروا من غير راحة، ويفكرك إن الراحة جزء من العملية. بيستنتج إن النقاش المفروض ما يبقاش عن عدد الساعات، لكن عن إزاي بتستخدمها."}
+      ],
+      "vocab": [
+        {"id": "u4l1-1", "es": "plantear", "ar": "يطرح", "hint": "بلانتير", "exampleEs": "El autor plantea un problema que todos conocemos.", "exampleAr": "الكاتب بيطرح مشكلة كلنا عارفينها.", "note": "بتستخدم مع problema وpregunta وduda. plantearse معناها الفكرة تخطرلك إنت."},
+        {"id": "u4l1-2", "es": "sostener que", "ar": "يأكد إن", "hint": "سوستينير كي", "exampleEs": "Sostiene que la medida funciona.", "exampleAr": "بيأكد إن الإجراء بينجح.", "note": "بعدها indicativo لأنها بتنقل رأي الكاتب بثقة، مش شك."},
+        {"id": "u4l1-3", "es": "matizar", "ar": "يوضّح الفروق", "hint": "ماتيسار", "exampleEs": "El informe matiza los resultados.", "exampleAr": "التقرير بيوضّح الفروق في النتايج.", "note": "معناها تضيف تفاصيل تخفف الحكم المطلق، مش تغيّر رأيك."},
+        {"id": "u4l1-4", "es": "rebatir", "ar": "يرد على الحجة", "hint": "ريبوتير", "exampleEs": "Rebate el argumento con datos.", "exampleAr": "بيرد على الحجة بأرقام.", "note": "بتستخدم في الجدل والكتابة الرسمية، وبتاخد مفعول: rebatir un argumento."},
+        {"id": "u4l1-5", "es": "concluir", "ar": "يستنتج", "hint": "كونكلوير", "exampleEs": "Concluye que hace falta más tiempo.", "exampleAr": "بيستنتج إن محتاجين وقت أكتر.", "note": "بعدها que + indicativo أو مصدر: concluye que، concluye diciendo."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: بيأكد إن الإجراء بينجح", "answer": "sostiene que la medida funciona", "accepted": ["sostiene que la medida funciona", "sostiene que el plan funciona"], "explanationAr": "sostener que بعدها indicativo لأنها بتنقل رأي بثقة: funciona مش funcione."}
+    },
+    {
+      "id": "c1-u4-l2",
+      "unit": 4,
+      "index": 2,
+      "titleAr": "روابط الحجة المتقدمة",
+      "objectiveAr": "تربط أفكارك في نص طويل بروابط دقيقة، مش بجمل ورا بعضها",
+      "grammarNoteAr": "الروابط المتقدمة بتفرق في المعنى مش في الشكل بس. no obstante (رغم ذلك) بتعارض، si bien (مع إن) بتعترف بحقيقة قبل ما تعارضها، en tanto que (بينما) بتقارن، a fin de cuentas (في الآخر) بتلخّص، a saber (وهي) بتعدّد. الفرق بين si bien وno obstante إن الأولى بتبدأ بالاعتراف والتانية بتبدأ بالمعارضة، وده اللي بيخلي كتابتك دقيقة.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "El teletrabajo dejó de ser una excepción. Si bien muchas empresas mantienen la oficina como centro de la cultura interna, los datos muestran que la productividad no depende del lugar. No obstante, medir esa productividad sigue siendo un problema: la mayoría de los indicadores cuentan horas, en tanto que el trabajo real se mide por entregas. A fin de cuentas, la discusión tiene tres frentes, a saber: confianza, herramientas y reglas claras. Sin esos tres, cualquier modelo fracasa, y la oficina no salva a nadie por sí sola.", "ar": "الشغل من البيت مابقاش استثناء. مع إن شركات كتير لسه شايفة المكتب مركز الثقافة الداخلية، الأرقام بتقول إن الإنتاجية مش مرتبطة بالمكان. رغم ذلك، قياس الإنتاجية لسه مشكلة: أغلب المؤشرات بتعد الساعات، بينما الشغل الحقيقي بيتقاس بالتسليمات. في الآخر، النقاش فيه تلات جبهات، وهي: الثقة والأدوات والقواعد الواضحة. من غير التلاتة دول، أي نموذج بيفشل، والمكتب لوحده مش بينقذ حد."}
+      ],
+      "vocab": [
+        {"id": "u4l2-1", "es": "no obstante", "ar": "رغم ذلك", "hint": "نو أوبستانتي", "exampleEs": "No obstante, la cifra sigue siendo baja.", "exampleAr": "رغم ذلك، الرقم لسه قليل.", "note": "زي sin embargo بس أكتر رسمية، وبتيجي في الكتابة والتقارير."},
+        {"id": "u4l2-2", "es": "si bien", "ar": "مع إن", "hint": "سي بيين", "exampleEs": "Si bien hay avances, falta mucho.", "exampleAr": "مع إن فيه تقدم، لسه ناقص كتير.", "note": "بعدها indicativo غالبًا، وبتعترف بحقيقة قبل ما تقول اللي ضدها."},
+        {"id": "u4l2-3", "es": "a fin de cuentas", "ar": "في الآخر", "hint": "أ فين دي كوينتاس", "exampleEs": "A fin de cuentas, lo que importa es el resultado.", "exampleAr": "في الآخر، اللي يهم هو النتيجة.", "note": "بتلخّص الحكم النهائي بعد تفاصيل كتير."},
+        {"id": "u4l2-4", "es": "en tanto que", "ar": "بينما", "hint": "إن تانتو كي", "exampleEs": "El primero mide calidad, en tanto que el segundo mide cantidad.", "exampleAr": "الأول بيقيس الجودة، بينما التاني بيقيس الكمية.", "note": "زي mientras بس أكتر رسمية، وبتستخدم للمقارنة بين حاجتين."},
+        {"id": "u4l2-5", "es": "a saber", "ar": "وهي كالتالي", "hint": "أ سابير", "exampleEs": "Hay tres factores: a saber, tiempo, dinero y apoyo.", "exampleAr": "فيه تلات عوامل، وهي: الوقت والفلوس والدعم.", "note": "رسمية جدًا، وبتقدّم تفصيل لقائمة ذكرتها قبلها."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: مع إن فيه تقدم، لسه ناقص كتير", "answer": "si bien hay avances falta mucho", "accepted": ["si bien hay avances, falta mucho", "si bien hay avances falta mucho todavia"], "explanationAr": "si bien معناها مع إن، وبعدها indicativo: hay avances، وبعد الفاصلة بتقول اللي ناقص."}
+    },
+    {
+      "id": "c1-u4-l3",
+      "unit": 4,
+      "index": 3,
+      "titleAr": "نقل الكلام والتحفظ",
+      "objectiveAr": "تنقل خبر أو كلام حد تاني من غير ما تنسبله حاجة مش مؤكدة",
+      "grammarNoteAr": "لما تنقل كلام حد، الإسباني بيستخدم أدوات بتبيّن مصدر المعلومة ومدى تأكدها: según (حسب)، al parecer (على ما يبدو)، de acuerdo con (وفقًا لـ)، supuestamente (من المفروض)، presuntamente (بشكل مفترض). الكلمتين الأخيرتين مهمين في الأخبار: معناها إن الحاجة لسه مش مثبتة، وده بيحميك من الاتهام. الفرق بين al parecer وsupuestamente إن الأولى بتعبّر عن انطباعك، والتانية عن كلام منقول.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "De acuerdo con dos personas cercanas a la investigación, el contrato se firmó sin revisión legal. Al parecer, la firma se hizo en una reunión que no quedó registrada. Según el comunicado de la empresa, el proceso cumplió todos los requisitos. El presuntamente responsable del área negó las irregularidades y, supuestamente, pidió una reunión con la dirección esta semana. Ninguna de las partes quiso confirmar la información.", "ar": "وفقًا لشخصين قريبين من التحقيق، العقد اتوقّع من غير مراجعة قانونية. على ما يبدو، التوقيع حصل في اجتماع ما اتسجلش. حسب بيان الشركة، العملية استوفت كل الشروط. المسؤول المفترض عن القطاع نفى المخالفات، ومن المفروض إنه طلب اجتماع مع الإدارة الأسبوع ده. ولا طرف من الأطراف رضي يأكد المعلومة."}
+      ],
+      "vocab": [
+        {"id": "u4l3-1", "es": "según", "ar": "حسب", "hint": "سيغون", "exampleEs": "Según el informe, las ventas bajaron.", "exampleAr": "حسب التقرير، المبيعات قلت.", "note": "بتنسب المعلومة لمصدرها، وبعدها اسم أو جملة: según el informe / según dicen."},
+        {"id": "u4l3-2", "es": "al parecer", "ar": "على ما يبدو", "hint": "أل باريسير", "exampleEs": "Al parecer, la reunión se canceló.", "exampleAr": "على ما يبدو، الاجتماع اتلغى.", "note": "بتخفف التأكيد، ومفيدة لما المعلومة مش رسمية."},
+        {"id": "u4l3-3", "es": "presuntamente", "ar": "بشكل مفترض", "hint": "بريسونتابليمنتي", "exampleEs": "El presuntamente responsable negó todo.", "exampleAr": "المسؤول المفترض نفى كل حاجة.", "note": "كلمة إخبارية مهمة: المسؤولية لسه مش مثبتة، وبتستخدمها عشان ما تتهمش حد."},
+        {"id": "u4l3-4", "es": "supuestamente", "ar": "من المفروض", "hint": "سوبويستامنتي", "exampleEs": "Supuestamente llegaba a las nueve.", "exampleAr": "من المفروض كان هيوصل الساعة تسعة.", "note": "بتستخدم لما الكلام منقول ومش متأكد منه، وبتدّي نبرة شك خفيفة."},
+        {"id": "u4l3-5", "es": "de acuerdo con", "ar": "وفقًا لـ", "hint": "دي أكويردو كون", "exampleEs": "De acuerdo con la empresa, no hubo despidos.", "exampleAr": "وفقًا للشركة، مفيش تسريحات.", "note": "زي según بس أكتر رسمية، وبتنفع في التقرير والإيميل."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: حسب التقرير، المبيعات قلت", "answer": "segun el informe las ventas bajaron", "accepted": ["según el informe, las ventas bajaron", "segun el informe las ventas bajaron"], "explanationAr": "según + المصدر، وبعدها الجملة عادي في الماضي: bajaron."}
+    },
+    {
+      "id": "c1-u4-l4",
+      "unit": 4,
+      "index": 4,
+      "titleAr": "السمع بالسرعة الطبيعية",
+      "objectiveAr": "تفهم الكلام السريع مع تعبيرات الحشو والاختصارات اللي الناس بتقولها",
+      "grammarNoteAr": "لما الإسباني بيتكلم بسرعة، الكلام بيتوصل ببعضه وبيدخل فيه كلمات حشو: este... (يعني)، bueno (طيب)، ¿me entiendes? (فاهمني؟)، ¿cachai? وpo في تشيلي. الكلمات دي مش غلط، دي علامة كلام طبيعي، ومش بتتكتب في النص الرسمي. لو سمعت كلمة مش مفهومة، غالبًا هي من النوع ده، وتركيزك المفروض يبقى على الفعل والاسم مش على الحشو.",
+      "minutes": 12,
+      "dialogue": [
+        {"es": "Bueno, ¿y qué pasó con el trabajo?", "ar": "طيب، وإيه اللي حصل في الشغل؟"},
+        {"es": "Este..., me llamaron, pero no sé, po. Igual no me convenció.", "ar": "يعني... كلموني، بس مش عارف بقة. على أي حال مش مقتنع."},
+        {"es": "¿Por qué? Si era más plata, ¿cachai?", "ar": "ليه؟ كان فيه فلوس أكتر، فاهم؟"},
+        {"es": "Sí, pero era lejos. O sea, dos horas de viaje, ¿me entiendes?", "ar": "أيوه، بس كان بعيد. يعني ساعتين سكة، فاهمني؟"},
+        {"es": "Buena, ahí tienes razón.", "ar": "تمام، هنا معاك حق."},
+        {"es": "Total, sigo buscando.", "ar": "في الآخر، لسه بدور."}
+      ],
+      "vocab": [
+        {"id": "u4l4-1", "es": "¿cachai?", "ar": "فاهم؟", "hint": "كاشاي", "exampleEs": "Es más barato, ¿cachai?", "exampleAr": "ده أرخص، فاهم؟", "note": "تشيلية، من الفعل cachar. بتتقال آخر الجملة عشان تتأكد إن اللي قدامك فهم."},
+        {"id": "u4l4-2", "es": "po", "ar": "بقة", "hint": "بو", "exampleEs": "Ya po, apúrate.", "exampleAr": "بقة، استعجل.", "note": "تشيلية، اختصار pues. بتضيف إلحاح أو تأكيد، وبتيجي آخر الجملة."},
+        {"id": "u4l4-3", "es": "este...", "ar": "يعني...", "hint": "إستي", "exampleEs": "Este..., no sé cómo decirlo.", "exampleAr": "يعني... مش عارف أقولها إزاي.", "note": "تعبئة كلام شائعة جدًا لما حد بيفكر. متستخدمهاش في الكتابة."},
+        {"id": "u4l4-4", "es": "¿me entiendes?", "ar": "فاهمني؟", "hint": "مي إنتينديس", "exampleEs": "No es personal, ¿me entiendes?", "exampleAr": "الموضوع مش شخصي، فاهمني؟", "note": "بتتقال عشان تتأكد إن كلامك وصل، ونبرتها بتفرق بين الود والدفاع."},
+        {"id": "u4l4-5", "es": "bueno", "ar": "طيب", "hint": "بوينو", "exampleEs": "Bueno, ya veremos.", "exampleAr": "طيب، هنشوف.", "note": "في الكلام معناها طيب أو خلاص، وبتستخدم عشان تبدأ كلامك أو تغيّر الموضوع."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: طيب، هنشوف", "answer": "bueno ya veremos", "accepted": ["bueno, ya veremos", "bueno ya veremos"], "explanationAr": "bueno في الكلام معناها طيب، وya veremos معناها هنشوف."}
+    },
+    {
+      "id": "c1-u4-l5",
+      "unit": 4,
+      "index": 5,
+      "titleAr": "المناقشة والاعتراض",
+      "objectiveAr": "تدافع عن رأيك في اجتماع، وتعترف بنقطة الخصم من غير ما تسيب موقفك",
+      "grammarNoteAr": "الجدل الرابح في الإسباني بيبدأ باعتراف: reconozco que (بعتبر إن) أو si bien es cierto (مع إنه صحيح)، وبعدها الاعتراض بـ no comparto (مش متفق) أو de ninguna manera (مستحيل). الترتيب ده بيخليك مقنع لأنك بتبيّن إنك سمعت الطرف التاني. وen todo caso (على أي حال) بتستخدمها عشان تلفت النقاش لنقطة تانية لما الموضوع يطول.",
+      "minutes": 15,
+      "dialogue": [
+        {"es": "Reconozco que el plan tiene riesgos, pero los riesgos de no hacer nada son mayores.", "ar": "بعتبر إن الخطة فيها مخاطر، بس مخاطر إننا ما نعملش حاجة أكبر."},
+        {"es": "Si bien es cierto que avanzamos, el ritmo es lento y el equipo está cansado.", "ar": "مع إنه صحيح إننا تقدمنا، السرعة بطيئة والفريق تعبان."},
+        {"es": "No comparto esa lectura. El equipo está cansado de trabajar sin prioridades claras.", "ar": "أنا مش متفق مع القراءة دي. الفريق تعبان من الشغل من غير أولويات واضحة."},
+        {"es": "En todo caso, necesitamos más datos antes de decidir.", "ar": "على أي حال، محتاجين بيانات أكتر قبل ما نقرر."},
+        {"es": "De ninguna manera vamos a decidir hoy. Propongo una semana de prueba.", "ar": "مستحيل نقرر النهاردة. أنا أقترح أسبوع تجربة."}
+      ],
+      "vocab": [
+        {"id": "u4l5-1", "es": "reconozco que", "ar": "بعتبر إن", "hint": "ريكونوسكو كي", "exampleEs": "Reconozco que el plan tiene riesgos.", "exampleAr": "بعتبر إن الخطة فيها مخاطر.", "note": "اعتراف بيدّي كلامك مصداقية قبل ما تعارض، وبعده indicativo."},
+        {"id": "u4l5-2", "es": "si bien es cierto", "ar": "مع إنه صحيح", "hint": "سي بيين إس سيرتو", "exampleEs": "Si bien es cierto que avanzamos, el ritmo es lento.", "exampleAr": "مع إنه صحيح إننا تقدمنا، السرعة بطيئة.", "note": "بتفتح اعتراف، وبعده غالبًا pero أو sin embargo."},
+        {"id": "u4l5-3", "es": "no comparto", "ar": "مش متفق", "hint": "نو كومبارتو", "exampleEs": "No comparto esa conclusión.", "exampleAr": "أنا مش متفق مع الاستنتاج ده.", "note": "طريقة مهنية للاعتراض، ألطف بكتير من estás equivocado."},
+        {"id": "u4l5-4", "es": "de ninguna manera", "ar": "مستحيل", "hint": "دي نينغونا مانيرا", "exampleEs": "De ninguna manera aceptaría esas condiciones.", "exampleAr": "مستحيل أقبل الشروط دي.", "note": "رفض قوي. في الجدل المهني استخدمها لما تكون جد، لأنها بتقفل الباب."},
+        {"id": "u4l5-5", "es": "en todo caso", "ar": "على أي حال", "hint": "إن تودو كاسو", "exampleEs": "En todo caso, necesitamos más datos.", "exampleAr": "على أي حال، محتاجين بيانات أكتر.", "note": "بتلفت النقاش لنقطة تانية أو بتقلل أهمية الاعتراض اللي قبله."}
+      ],
+      "production": {"promptAr": "اكتب بالإسباني: أنا مش متفق مع الاستنتاج ده", "answer": "no comparto esa conclusion", "accepted": ["no comparto esa conclusión", "no comparto esa conclusion"], "explanationAr": "no comparto معناها مش متفق، وبعدها المفعول على طول: esa conclusión."}
     }
   ]
 }
