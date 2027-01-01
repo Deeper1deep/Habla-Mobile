@@ -2,11 +2,14 @@ package com.deeper.habla.core.content
 
 import com.deeper.habla.core.common.AppError
 import com.deeper.habla.core.common.AppResult
+import com.deeper.habla.core.common.DayActivity
+import com.deeper.habla.core.common.weekActivity
 import com.deeper.habla.core.common.LearningState
 import com.deeper.habla.core.common.ReviewRating
 import com.deeper.habla.core.common.SrsScheduler
 import com.deeper.habla.core.common.SrsState
 import com.deeper.habla.core.database.AnswerLogEntity
+import com.deeper.habla.core.database.ContentItemEntity
 import com.deeper.habla.core.database.ContentVersionEntity
 import com.deeper.habla.core.database.ExerciseEntity
 import com.deeper.habla.core.database.HablaDatabase
@@ -21,6 +24,9 @@ data class TodaySummary(
     val lesson: LessonEntity?,
     val dueCount: Int,
     val unfinishedSession: Boolean,
+    val completedLessons: Int,
+    val totalLessons: Int,
+    val week: List<DayActivity>,
 )
 
 class LearningRepository(private val db: HablaDatabase) {
@@ -65,17 +71,25 @@ class LearningRepository(private val db: HablaDatabase) {
         TodaySummary(
             lesson = nextLesson,
             dueCount = progressDao.dueReviews(nowEpochMs, MAX_DUE_COUNT).size,
-            unfinishedSession = progressDao.unfinishedSession() != null,
+            unfinishedSession = progressDao.latestSession()?.completed == false,
+            completedLessons = progress.count { it?.status == "COMPLETED" },
+            totalLessons = lessons.size,
+            week = weekActivity(
+                progressDao.finishedSessions().mapNotNull { it.finishedAtEpochMs },
+                nowEpochMs,
+            ),
         )
     }
 
-    suspend fun sessionExercises(lessonId: String, nowEpochMs: Long): AppResult<List<ExerciseEntity>> =
+    /** A null [lessonId] builds a review-only session from the due queue. */
+    suspend fun sessionExercises(lessonId: String?, nowEpochMs: Long): AppResult<List<ExerciseEntity>> =
         runCatchingApp {
             val due = progressDao.dueReviews(nowEpochMs, MAX_REVIEW_ITEMS)
             val reviewExercises = due.mapNotNull { state ->
                 val item = contentDao.item(state.itemId) ?: return@mapNotNull null
                 val distractors = CourseContent.items()
-                    .filter { it.id != item.id }.map { it.arabicMeaning }.take(3)
+                    .filter { it.id != item.id && it.lessonId == item.lessonId }
+                    .map { it.arabicMeaning }.take(3)
                 ExerciseEntity(
                     id = "review-${item.id}-$nowEpochMs",
                     lessonId = item.lessonId, itemId = item.id,
@@ -87,7 +101,7 @@ class LearningRepository(private val db: HablaDatabase) {
                     audioAssetId = "audio-${item.id}",
                 )
             }
-            val lessonExercises = contentDao.exercisesForLesson(lessonId)
+            val lessonExercises = lessonId?.let { contentDao.exercisesForLesson(it) }.orEmpty()
             interleave(reviewExercises, lessonExercises)
         }
 
@@ -137,7 +151,7 @@ class LearningRepository(private val db: HablaDatabase) {
 
     suspend fun completeSession(
         sessionId: Long,
-        lessonId: String,
+        lessonId: String?,
         startedAtEpochMs: Long,
         nowEpochMs: Long,
         reviewsAttempted: Int,
@@ -155,7 +169,7 @@ class LearningRepository(private val db: HablaDatabase) {
                 completed = true,
             ),
         )
-        progressDao.upsertLessonProgress(
+        if (lessonId != null) progressDao.upsertLessonProgress(
             LessonProgressEntity(
                 lessonId = lessonId, status = "COMPLETED",
                 startedAtEpochMs = startedAtEpochMs, completedAtEpochMs = nowEpochMs,
@@ -163,6 +177,20 @@ class LearningRepository(private val db: HablaDatabase) {
             ),
         )
     }
+
+    suspend fun items(): AppResult<List<ContentItemEntity>> = runCatchingApp { contentDao.items() }
+
+    suspend fun nextDueAt(itemId: String): Long? = progressDao.reviewState(itemId)?.dueAtEpochMs
+
+    suspend fun dueCount(nowEpochMs: Long): Int =
+        progressDao.dueReviews(nowEpochMs, MAX_DUE_COUNT).size
+
+    fun observeItems() = contentDao.observeItems()
+    fun observeReviewStates() = progressDao.observeReviewStates()
+    fun observeLessonProgress() = progressDao.observeLessonProgress()
+    fun observeLessons() = contentDao.observeLessons()
+    fun observeFinishedSessions() = progressDao.observeFinishedSessions()
+    fun observeRecentReviewResults() = progressDao.observeRecentReviewResults(RECENT_ANSWERS)
 
     fun observeStateCounts() = progressDao.observeStateCounts()
     fun observeCompletedSessions(): Flow<Int> = progressDao.observeCompletedSessions()
@@ -199,5 +227,6 @@ class LearningRepository(private val db: HablaDatabase) {
     companion object {
         const val MAX_REVIEW_ITEMS = 12
         const val MAX_DUE_COUNT = 100
+        const val RECENT_ANSWERS = 20
     }
 }

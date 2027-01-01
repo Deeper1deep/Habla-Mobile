@@ -14,11 +14,14 @@ import android.media.ToneGenerator
 class AudioPlayer(@Suppress("UNUSED_PARAMETER") context: Context) {
     private var tone: ToneGenerator? = null
 
-    fun playPlaceholder() {
+    /** Returns false when the device cannot open a tone generator. */
+    fun playPlaceholder(): Boolean {
         stop()
-        tone = ToneGenerator(AudioManager.STREAM_MUSIC, 60).apply {
-            startTone(ToneGenerator.TONE_PROP_BEEP, 400)
-        }
+        return runCatching {
+            tone = ToneGenerator(AudioManager.STREAM_MUSIC, 60).apply {
+                startTone(ToneGenerator.TONE_PROP_BEEP, 400)
+            }
+        }.isSuccess
     }
 
     fun stop() {

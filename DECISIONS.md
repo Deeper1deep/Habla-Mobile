@@ -93,3 +93,19 @@ changed by the owner at any time.
   using the wrapper jar, and the placeholder audio is a generated tone
   instead of a bundled mp3. Real Achird recordings will ship as files in
   the audio milestone; how binaries enter the repo is decided then.
+
+## Brand and UI redesign (2027-01-01)
+
+- DECIDED (owner) — Forest/cream/terracotta identity, tagline "Learn Spanish.
+  Speak Confidently.", bottom navigation, per the owner's mockup.
+- Logo system and illustrations are original vectors (docs/brand, res/drawable).
+  Fonts: Noto Sans Arabic + Inter are now bundled (OFL, docs/licenses),
+  superseding the "not bundled" note above.
+- Navigation: Today, Vocabulary, Progress, Settings. No separate "Learn" tab:
+  it would duplicate Today.
+- ASSUMPTION — A review-only session (due words only) is available from Today;
+  it does not complete a lesson.
+- The home progress bar shows bundled lessons completed, never CEFR proficiency.
+- Streaks are not shown. Backup/export is not implemented, so not listed.
+- versionCode 2 / 0.2.0. No release, no signing key. CI debug APKs are signed
+  with a throwaway key per runner, so one cannot update another in place.

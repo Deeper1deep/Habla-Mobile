@@ -18,6 +18,12 @@ interface ContentDao {
     @Query("SELECT * FROM content_items WHERE lessonId = :lessonId")
     suspend fun itemsForLesson(lessonId: String): List<ContentItemEntity>
 
+    @Query("SELECT * FROM content_items ORDER BY lessonId ASC, rowid ASC")
+    suspend fun items(): List<ContentItemEntity>
+
+    @Query("SELECT * FROM content_items ORDER BY lessonId ASC, rowid ASC")
+    fun observeItems(): Flow<List<ContentItemEntity>>
+
     @Query("SELECT * FROM content_items WHERE id = :itemId")
     suspend fun item(itemId: String): ContentItemEntity?
 
@@ -86,11 +92,26 @@ interface ProgressDao {
     @Upsert
     suspend fun upsertSession(session: SessionLogEntity)
 
-    @Query("SELECT * FROM session_logs WHERE completed = 0 ORDER BY startedAtEpochMs DESC LIMIT 1")
-    suspend fun unfinishedSession(): SessionLogEntity?
+    @Query("SELECT * FROM session_logs ORDER BY id DESC LIMIT 1")
+    suspend fun latestSession(): SessionLogEntity?
 
     @Query("SELECT COUNT(*) FROM session_logs WHERE completed = 1")
     fun observeCompletedSessions(): Flow<Int>
+
+    @Query("SELECT * FROM session_logs WHERE completed = 1")
+    fun observeFinishedSessions(): Flow<List<SessionLogEntity>>
+
+    @Query("SELECT * FROM session_logs WHERE completed = 1")
+    suspend fun finishedSessions(): List<SessionLogEntity>
+
+    @Query("SELECT * FROM review_states")
+    fun observeReviewStates(): Flow<List<ReviewStateEntity>>
+
+    @Query(
+        "SELECT wasCorrect FROM answer_logs WHERE answerType = 'REVIEW' AND wasRetry = 0 " +
+            "ORDER BY id DESC LIMIT :limit",
+    )
+    fun observeRecentReviewResults(limit: Int): Flow<List<Boolean>>
 
     @Insert
     suspend fun insertAnswer(answer: AnswerLogEntity)

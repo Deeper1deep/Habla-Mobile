@@ -8,6 +8,7 @@ import com.deeper.habla.core.common.AppResult
 import com.deeper.habla.core.common.ReviewRating
 import com.deeper.habla.core.content.ExerciseTypes
 import com.deeper.habla.core.content.LearningRepository
+import com.deeper.habla.core.database.ContentItemEntity
 import com.deeper.habla.core.database.ExerciseEntity
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -21,6 +22,10 @@ data class SessionSummary(
     val newItems: Int,
     val correct: Int,
     val corrected: Int,
+    val wrong: Int,
+    val listening: Int,
+    val minutes: Long,
+    val remainingDue: Int,
 )
 
 sealed interface SessionContent {
@@ -32,7 +37,11 @@ sealed interface SessionContent {
         val typedAnswer: String,
         val feedback: Feedback,
         val retried: Boolean,
+        val items: Map<String, ContentItemEntity> = emptyMap(),
+        val nextDueAt: Long? = null,
     ) : SessionContent
+    /** A review was requested but nothing is due. */
+    data object Empty : SessionContent
     data class Done(val summary: SessionSummary) : SessionContent
     data object Failed : SessionContent
 }
@@ -41,7 +50,7 @@ data class SessionUiState(val content: SessionContent = SessionContent.Loading)
 
 class SessionViewModel(
     private val repository: LearningRepository,
-    private val lessonId: String,
+    private val lessonId: String?,
 ) : ViewModel() {
     private val _state = MutableStateFlow(SessionUiState())
     val state: StateFlow<SessionUiState> = _state.asStateFlow()
@@ -52,6 +61,7 @@ class SessionViewModel(
     private var reviewsCorrect = 0
     private var correctCount = 0
     private var correctedCount = 0
+    private var wrongCount = 0
     private var listeningCount = 0
     private val newItemIds = mutableSetOf<String>()
 
@@ -61,6 +71,17 @@ class SessionViewModel(
         viewModelScope.launch {
             val now = System.currentTimeMillis()
             startedAt = now
+            val exercises = repository.sessionExercises(lessonId, now)
+            val items = repository.items()
+            if (exercises !is AppResult.Success || items !is AppResult.Success) {
+                _state.value = SessionUiState(SessionContent.Failed)
+                return@launch
+            }
+            if (exercises.value.isEmpty()) {
+                _state.value = SessionUiState(SessionContent.Empty)
+                return@launch
+            }
+            // The log row is written only once there is something to practise.
             when (val started = repository.startSession(now)) {
                 is AppResult.Success -> sessionId = started.value
                 is AppResult.Failure -> {
@@ -68,12 +89,12 @@ class SessionViewModel(
                     return@launch
                 }
             }
-            _state.value = when (val result = repository.sessionExercises(lessonId, now)) {
-                is AppResult.Success -> SessionUiState(
-                    SessionContent.Active(result.value, 0, null, "", Feedback.NONE, false),
-                )
-                is AppResult.Failure -> SessionUiState(SessionContent.Failed)
-            }
+            _state.value = SessionUiState(
+                SessionContent.Active(
+                    exercises.value, 0, null, "", Feedback.NONE, false,
+                    items = items.value.associateBy { it.id },
+                ),
+            )
         }
     }
 
@@ -83,6 +104,7 @@ class SessionViewModel(
 
     fun check() {
         val active = activeOrNull() ?: return
+        if (active.feedback != Feedback.NONE) return
         val exercise = active.exercises[active.index]
         if (exercise.exerciseType == ExerciseTypes.INTRO) {
             record(exercise, wasCorrect = true, wasRetry = false, rating = null)
@@ -92,6 +114,7 @@ class SessionViewModel(
         }
         if (exercise.exerciseType == ExerciseTypes.SPEAKING) return
         val input = active.selectedOption ?: active.typedAnswer
+        if (input.isBlank()) return
         val accepted = exercise.acceptedAnswers.split("|").filter { it.isNotBlank() }
         val correct = AnswerChecker.isCorrect(input, exercise.expectedAnswer, accepted)
         if (exercise.exerciseType == ExerciseTypes.REVIEW && !active.retried) {
@@ -102,6 +125,8 @@ class SessionViewModel(
         if (correct) {
             correctCount++
             if (active.retried) correctedCount++
+        } else {
+            wrongCount++
         }
         val rating = when {
             active.retried -> null
@@ -111,10 +136,10 @@ class SessionViewModel(
                 exercise.exerciseType == ExerciseTypes.REVIEW -> ReviewRating.HARD
             else -> ReviewRating.GOOD
         }
-        record(exercise, correct, active.retried, rating)
         _state.value = SessionUiState(
             active.copy(feedback = if (correct) Feedback.CORRECT else Feedback.WRONG),
         )
+        record(exercise, correct, active.retried, rating)
     }
 
     fun selfAssess(couldSayIt: Boolean) {
@@ -128,7 +153,10 @@ class SessionViewModel(
     }
 
     fun retry() = updateActive {
-        it.copy(feedback = Feedback.NONE, retried = true, selectedOption = null, typedAnswer = "")
+        it.copy(
+            feedback = Feedback.NONE, retried = true, selectedOption = null, typedAnswer = "",
+            nextDueAt = null,
+        )
     }
 
     fun next() {
@@ -144,7 +172,7 @@ class SessionViewModel(
             _state.value = SessionUiState(
                 active.copy(
                     index = nextIndex, selectedOption = null, typedAnswer = "",
-                    feedback = Feedback.NONE, retried = false,
+                    feedback = Feedback.NONE, retried = false, nextDueAt = null,
                 ),
             )
         }
@@ -152,9 +180,10 @@ class SessionViewModel(
 
     private fun finish() {
         viewModelScope.launch {
+            val now = System.currentTimeMillis()
             repository.completeSession(
                 sessionId = sessionId, lessonId = lessonId,
-                startedAtEpochMs = startedAt, nowEpochMs = System.currentTimeMillis(),
+                startedAtEpochMs = startedAt, nowEpochMs = now,
                 reviewsAttempted = reviewsAttempted, reviewsCorrect = reviewsCorrect,
                 newItemsSeen = newItemIds.size, listeningCompleted = listeningCount,
             )
@@ -163,6 +192,9 @@ class SessionViewModel(
                     SessionSummary(
                         reviews = reviewsAttempted, newItems = newItemIds.size,
                         correct = correctCount, corrected = correctedCount,
+                        wrong = wrongCount, listening = listeningCount,
+                        minutes = (now - startedAt + 59_999) / 60_000,
+                        remainingDue = repository.dueCount(now),
                     ),
                 ),
             )
@@ -180,6 +212,16 @@ class SessionViewModel(
                 sessionId, exercise, wasCorrect, wasRetry, rating,
                 System.currentTimeMillis(),
             )
+            if (rating != null) {
+                val due = repository.nextDueAt(exercise.itemId)
+                updateActive {
+                    if (it.exercises[it.index].id == exercise.id && it.feedback != Feedback.NONE) {
+                        it.copy(nextDueAt = due)
+                    } else {
+                        it
+                    }
+                }
+            }
         }
     }
 
@@ -192,7 +234,7 @@ class SessionViewModel(
     }
 
     companion object {
-        fun factory(repository: LearningRepository, lessonId: String): ViewModelProvider.Factory =
+        fun factory(repository: LearningRepository, lessonId: String?): ViewModelProvider.Factory =
             object : ViewModelProvider.Factory {
                 @Suppress("UNCHECKED_CAST")
                 override fun <T : ViewModel> create(modelClass: Class<T>): T =
