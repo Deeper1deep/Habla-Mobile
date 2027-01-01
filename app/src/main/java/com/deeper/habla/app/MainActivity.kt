@@ -44,6 +44,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.deeper.habla.R
 import com.deeper.habla.core.datastore.ThemeMode
 import com.deeper.habla.core.designsystem.HablaTheme
+import com.deeper.habla.feature.course.CourseScreen
 import com.deeper.habla.feature.lesson.SessionRoute
 import com.deeper.habla.feature.lesson.SessionViewModel
 import com.deeper.habla.feature.progress.ProgressScreen
@@ -54,6 +55,7 @@ import com.deeper.habla.feature.vocabulary.VocabularyScreen
 
 private enum class Tab(val label: Int, val icon: Int) {
     TODAY(R.string.nav_today, R.drawable.ic_home),
+    COURSE(R.string.nav_course, R.drawable.ic_review),
     WORDS(R.string.nav_words, R.drawable.ic_words),
     PROGRESS(R.string.nav_progress, R.drawable.ic_chart),
     SETTINGS(R.string.nav_settings, R.drawable.ic_settings),
@@ -147,6 +149,7 @@ private fun HablaApp(app: HablaApplication) {
                                         onStartReview = { open(REVIEW_SESSION) },
                                     )
                                 }
+                                Tab.COURSE -> CourseScreen(app.learningRepository) { open(it) }
                                 Tab.WORDS -> VocabularyScreen(app.learningRepository) {
                                     app.audioPlayer.playPlaceholder()
                                 }
