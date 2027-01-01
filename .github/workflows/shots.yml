@@ -2,6 +2,8 @@ name: shots
 
 on:
   workflow_dispatch:
+  push:
+    branches: [shots-run]
 
 permissions:
   contents: write
