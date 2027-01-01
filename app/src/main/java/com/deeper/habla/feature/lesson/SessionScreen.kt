@@ -374,3 +374,4 @@ private fun FeedbackBlock(
     }
     PrimaryButton(stringResource(R.string.next), viewModel::next)
 }
+
