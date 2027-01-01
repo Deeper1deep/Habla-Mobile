@@ -28,7 +28,7 @@ class AudioPlayer(private val context: Context) {
         stop()
         val entry = entryById[contentId] ?: return playPlaceholder()
         val file = File(context.cacheDir, "audio/$contentId.ogg")
-        return runCatching {
+        val played = runCatching {
             if (!file.exists()) extract(entry.first, entry.second, file)
             player = MediaPlayer().apply {
                 setAudioAttributes(
@@ -42,6 +42,10 @@ class AudioPlayer(private val context: Context) {
                 start()
             }
         }.isSuccess
+        // A clip that will not decode still gets an audible answer, but the caller
+        // learns the recording did not play so the button can say so.
+        if (!played) playPlaceholder()
+        return played
     }
 
     /** True when a real recording exists for this item. */
@@ -118,3 +122,4 @@ class AudioPlayer(private val context: Context) {
         const val ARCHIVE_PREFIX = "audio-"
     }
 }
+
