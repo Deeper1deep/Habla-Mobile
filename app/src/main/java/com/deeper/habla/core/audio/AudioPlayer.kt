@@ -20,8 +20,8 @@ class AudioPlayer(private val context: Context) {
     private var player: MediaPlayer? = null
     private var tone: ToneGenerator? = null
 
-    /** Cache of archive entry name by content id, built once from the zip index. */
-    private val entryById: Map<String, String> by lazy { readIndex() }
+    /** Archive entry by content id, built once by scanning every bundled archive. */
+    private val entryById: Map<String, Pair<String, String>> by lazy { readIndex() }
 
     /** Plays the recording for a content item, e.g. "b1-u1-l1-ayer". */
     fun play(contentId: String): Boolean {
@@ -29,7 +29,7 @@ class AudioPlayer(private val context: Context) {
         val entry = entryById[contentId] ?: return playPlaceholder()
         val file = File(context.cacheDir, "audio/$contentId.ogg")
         return runCatching {
-            if (!file.exists()) extract(entry, file)
+            if (!file.exists()) extract(entry.first, entry.second, file)
             player = MediaPlayer().apply {
                 setAudioAttributes(
                     android.media.AudioAttributes.Builder()
@@ -69,9 +69,9 @@ class AudioPlayer(private val context: Context) {
         tone = null
     }
 
-    private fun extract(entryName: String, dest: File) {
+    private fun extract(archive: String, entryName: String, dest: File) {
         dest.parentFile?.mkdirs()
-        context.assets.open(ARCHIVE).use { raw ->
+        context.assets.open(archive).use { raw ->
             ZipInputStream(raw).use { zip ->
                 var entry = zip.nextEntry
                 while (entry != null) {
@@ -86,19 +86,24 @@ class AudioPlayer(private val context: Context) {
         error("clip not bundled: $entryName")
     }
 
-    private fun readIndex(): Map<String, String> {
-        val map = HashMap<String, String>()
-        runCatching {
-            context.assets.open(ARCHIVE).use { raw ->
-                ZipInputStream(raw).use { zip ->
-                    var entry = zip.nextEntry
-                    while (entry != null) {
-                        val name = entry.name
-                        if (name.endsWith(".ogg")) {
-                            val id = name.substringAfterLast('/').removeSuffix(".ogg")
-                            map[id] = name
+    /** Scans assets for every audio-<level>.zip and maps content id -> (archive, entry). */
+    private fun readIndex(): Map<String, Pair<String, String>> {
+        val map = HashMap<String, Pair<String, String>>()
+        val archives = runCatching { context.assets.list("")?.filter { isArchive(it) } }
+            .getOrNull().orEmpty()
+        archives.forEach { archive ->
+            runCatching {
+                context.assets.open(archive).use { raw ->
+                    ZipInputStream(raw).use { zip ->
+                        var entry = zip.nextEntry
+                        while (entry != null) {
+                            val name = entry.name
+                            if (name.endsWith(".ogg")) {
+                                val id = name.substringAfterLast('/').removeSuffix(".ogg")
+                                map[id] = archive to name
+                            }
+                            entry = zip.nextEntry
                         }
-                        entry = zip.nextEntry
                     }
                 }
             }
@@ -106,7 +111,10 @@ class AudioPlayer(private val context: Context) {
         return map
     }
 
+    private fun isArchive(name: String): Boolean =
+        name.startsWith(ARCHIVE_PREFIX) && name.endsWith(".zip")
+
     private companion object {
-        const val ARCHIVE = "audio.zip"
+        const val ARCHIVE_PREFIX = "audio-"
     }
 }
