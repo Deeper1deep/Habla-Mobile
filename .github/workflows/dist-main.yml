@@ -1,3 +1,4 @@
+# trigger: builds main and hands the debug APK to the dist branch
 name: dist-main
 
 on:
