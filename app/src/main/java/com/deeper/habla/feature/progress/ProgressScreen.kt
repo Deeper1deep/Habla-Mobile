@@ -161,7 +161,6 @@ private fun StatTile(modifier: Modifier = Modifier, value: String, label: String
                 label,
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                maxLines = 1,
             )
         }
     }
