@@ -71,10 +71,11 @@ fun SessionRoute(
     viewModel: SessionViewModel,
     reviewOnly: Boolean,
     onPlayAudio: () -> Boolean,
+    onPlayItem: (String) -> Boolean = { onPlayAudio() },
     onFinish: () -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
-    SessionScreen(state, reviewOnly, viewModel, onPlayAudio, onFinish)
+    SessionScreen(state, reviewOnly, viewModel, onPlayAudio, onPlayItem, onFinish)
 }
 
 @Composable
@@ -83,6 +84,7 @@ fun SessionScreen(
     reviewOnly: Boolean,
     viewModel: SessionViewModel,
     onPlayAudio: () -> Boolean,
+    onPlayItem: (String) -> Boolean = { onPlayAudio() },
     onFinish: () -> Unit,
 ) {
     val content = state.content
@@ -111,7 +113,7 @@ fun SessionScreen(
                 PrimaryButton(stringResource(R.string.back), onFinish)
             }
             is SessionContent.Done -> Summary(content.summary, reviewOnly, onFinish)
-            is SessionContent.Active -> ActiveExercise(content, viewModel, onPlayAudio)
+            is SessionContent.Active -> ActiveExercise(content, viewModel, onPlayItem)
         }
     }
 }
@@ -166,7 +168,7 @@ private fun Landscape() {
 private fun ActiveExercise(
     content: SessionContent.Active,
     viewModel: SessionViewModel,
-    onPlayAudio: () -> Boolean,
+    onPlayAudio: (String) -> Boolean,
 ) {
     val exercise = content.exercises[content.index]
     val item = content.items[exercise.itemId]
@@ -210,7 +212,7 @@ private fun ActiveExercise(
         exercise.exerciseType == ExerciseTypes.PRODUCTION
     if (exercise.audioAssetId != null && (!typed || answered)) {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-            key(exercise.id) { AudioButton(onPlayAudio) }
+            key(exercise.id) { AudioButton { onPlayAudio(exercise.itemId) } }
             Text(
                 stringResource(R.string.audio_placeholder_note),
                 style = MaterialTheme.typography.bodySmall,
