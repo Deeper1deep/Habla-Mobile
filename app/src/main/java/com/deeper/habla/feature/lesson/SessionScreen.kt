@@ -212,7 +212,7 @@ private fun ActiveExercise(
         exercise.exerciseType == ExerciseTypes.PRODUCTION
     if (exercise.audioAssetId != null && (!typed || answered)) {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-            key(exercise.id) { AudioButton(onPlay = { onPlayAudio(exercise.itemId); Unit }) }
+            key(exercise.id) { AudioButton(onPlay = { onPlayAudio(exercise.itemId) }) }
             Text(
                 stringResource(R.string.audio_placeholder_note),
                 style = MaterialTheme.typography.bodySmall,
