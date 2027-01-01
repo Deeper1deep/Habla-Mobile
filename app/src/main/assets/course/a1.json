@@ -1,0 +1,118 @@
+{
+  "level": "A1",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "a1-u1-l1",
+      "unit": 1,
+      "index": 1,
+      "titleAr": "التحيات",
+      "objectiveAr": "تفهم وتستخدم التحيات الأساسية",
+      "grammarNoteAr": "في الإسباني علامة الاستفهام والتعجب بتتكتب في أول الجملة وآخرها، زي ¿Qué tal? و ¡Hola!",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¡Hola! ¿Qué tal?", "ar": "أهلاً! عامل إيه؟" },
+        { "es": "Muy bien, gracias. ¿Y tú?", "ar": "كويس جدًا، شكرًا. وانت؟" },
+        { "es": "Bien también. ¡Hasta mañana!", "ar": "كويس برضه. أشوفك بكرة!" }
+      ],
+      "vocab": [
+        { "id": "l1-hola", "es": "hola", "ar": "أهلاً", "hint": "أولا", "exampleEs": "¡Hola! ¿Qué tal?", "exampleAr": "أهلاً! عامل إيه؟", "note": "تحية عامة تنفع في أي وقت" },
+        { "id": "l1-buenos-dias", "es": "buenos días", "ar": "صباح الخير", "hint": "بوينوس دياس", "exampleEs": "Buenos días, señora.", "exampleAr": "صباح الخير يا مدام.", "note": "بتتقال الصبح لحد الضهر تقريبًا" },
+        { "id": "l1-adios", "es": "adiós", "ar": "مع السلامة", "hint": "أديوس", "exampleEs": "Adiós, hasta mañana.", "exampleAr": "مع السلامة، أشوفك بكرة.", "note": "للوداع" },
+        { "id": "l1-gracias", "es": "gracias", "ar": "شكرًا", "hint": "غراسياس", "exampleEs": "Muchas gracias.", "exampleAr": "شكرًا جدًا.", "note": "كلمة الشكر الأساسية" },
+        { "id": "l1-por-favor", "es": "por favor", "ar": "من فضلك", "hint": "بور فابور", "exampleEs": "Agua, por favor.", "exampleAr": "مية، من فضلك.", "note": "بتخلي أي طلب ألطف" }
+      ],
+      "production": { "promptAr": "اكتب تحية الصبح بالإسباني", "answer": "buenos días", "accepted": ["buenos dias"], "explanationAr": "تحية الصبح هي buenos días، وكلمة días عليها علامة على حرف i" }
+    },
+    {
+      "id": "a1-u1-l2",
+      "unit": 1,
+      "index": 2,
+      "titleAr": "تعريف النفس",
+      "objectiveAr": "تقول اسمك وتسأل عن اسم اللي قدامك",
+      "grammarNoteAr": "تركيبة Me llamo + الاسم معناها اسمي كذا، والإسباني غالبًا بيحذف الضمير لأن الفعل نفسه بيبين الفاعل",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¡Hola! Me llamo Ana. ¿Cómo te llamas?", "ar": "أهلاً! اسمي آنا. اسمك إيه؟" },
+        { "es": "Me llamo Ahmed. Mucho gusto.", "ar": "اسمي أحمد. تشرفت بمعرفتك." },
+        { "es": "Igualmente.", "ar": "الشرف ليا." }
+      ],
+      "vocab": [
+        { "id": "l2-me-llamo", "es": "me llamo", "ar": "اسمي", "hint": "مي يامو", "exampleEs": "Me llamo Ahmed.", "exampleAr": "اسمي أحمد.", "note": "بتتقال قبل اسمك على طول" },
+        { "id": "l2-nombre", "es": "el nombre", "ar": "الاسم", "hint": "إل نومبري", "exampleEs": "¿Cuál es tu nombre?", "exampleAr": "إيه اسمك؟", "note": "كلمة مذكرة، عشان كده el nombre" },
+        { "id": "l2-como", "es": "¿cómo?", "ar": "إزاي؟", "hint": "كومو", "exampleEs": "¿Cómo te llamas?", "exampleAr": "اسمك إيه؟", "note": "أداة سؤال، وعليها علامة على حرف o" },
+        { "id": "l2-mucho-gusto", "es": "mucho gusto", "ar": "تشرفت بمعرفتك", "hint": "موتشو غوستو", "exampleEs": "Mucho gusto, Ana.", "exampleAr": "تشرفت بمعرفتك يا آنا.", "note": "بتتقال أول ما تتعرف على حد" },
+        { "id": "l2-soy", "es": "soy", "ar": "أنا", "hint": "سوي", "exampleEs": "Soy de Egipto.", "exampleAr": "أنا من مصر.", "note": "صيغة فعل ser مع الضمير yo" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: اسمي أحمد", "answer": "me llamo ahmed", "accepted": ["yo me llamo ahmed"], "explanationAr": "بنقول Me llamo وبعدها الاسم على طول، من غير ما نحتاج ضمير" }
+    },
+    {
+      "id": "a1-u1-l3",
+      "unit": 1,
+      "index": 3,
+      "titleAr": "الأرقام من واحد لعشرة",
+      "objectiveAr": "تعد للأرقام الأساسية وتقول سنك",
+      "grammarNoteAr": "فعل tener معناه عند أو يملك، وبنستخدمه للسن: Tengo veinte años معناها عندي عشرين سنة",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Cuántos años tienes?", "ar": "عندك كام سنة؟" },
+        { "es": "Tengo veinticinco años. ¿Y tú?", "ar": "عندي خمسة وعشرين سنة. وانت؟" },
+        { "es": "Tengo treinta.", "ar": "عندي تلاتين." }
+      ],
+      "vocab": [
+        { "id": "l3-uno", "es": "uno", "ar": "واحد", "hint": "أونو", "exampleEs": "Tengo un hermano.", "exampleAr": "عندي أخ واحد.", "note": "قبل الكلمة المذكرة بتتحول لـ un" },
+        { "id": "l3-dos", "es": "dos", "ar": "اتنين", "hint": "دوس", "exampleEs": "Dos cafés, por favor.", "exampleAr": "اتنين قهوة، من فضلك.", "note": "زيها زي أي رقم، مبتتغيرش" },
+        { "id": "l3-cinco", "es": "cinco", "ar": "خمسة", "hint": "سينكو", "exampleEs": "Cinco minutos más.", "exampleAr": "خمس دقايق كمان.", "note": "حرف c هنا بينطق س" },
+        { "id": "l3-diez", "es": "diez", "ar": "عشرة", "hint": "دييس", "exampleEs": "Diez personas.", "exampleAr": "عشرة أشخاص.", "note": "آخر رقم في العد الأساسي" },
+        { "id": "l3-anos", "es": "años", "ar": "سنين", "hint": "أنيوس", "exampleEs": "Tengo veinte años.", "exampleAr": "عندي عشرين سنة.", "note": "حرف ñ بينطق ني، ومهم جدًا هنا" },
+        { "id": "l3-cuantos", "es": "¿cuántos?", "ar": "كام؟", "hint": "كوانتوس", "exampleEs": "¿Cuántos años tienes?", "exampleAr": "عندك كام سنة؟", "note": "بتتفق مع المذكر، وللمؤنث ¿cuántas?" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: عندي عشرين سنة", "answer": "tengo veinte años", "accepted": ["tengo 20 anos"], "explanationAr": "بنستخدم tengo مع السن، وكلمة años لازم يكون فيها ñ" }
+    },
+    {
+      "id": "a1-u1-l4",
+      "unit": 1,
+      "index": 4,
+      "titleAr": "الأيام والأسبوع",
+      "objectiveAr": "تتكلم عن أيام الأسبوع وتحدد ميعاد",
+      "grammarNoteAr": "أيام الأسبوع في الإسباني بتتكتب بحرف صغير، وأداة el معناها يوم: el lunes يعني يوم الاتنين",
+      "minutes": 10,
+      "dialogue": [
+        { "es": "¿Qué día es hoy?", "ar": "النهارده يوم إيه؟" },
+        { "es": "Hoy es martes.", "ar": "النهارده التلات." },
+        { "es": "¿Nos vemos el viernes?", "ar": "نتقابل يوم الجمعة؟" }
+      ],
+      "vocab": [
+        { "id": "l4-lunes", "es": "el lunes", "ar": "يوم الاتنين", "hint": "إل لونيس", "exampleEs": "El lunes trabajo.", "exampleAr": "يوم الاتنين بشتغل.", "note": "أيام الأسبوع كلها مذكرة" },
+        { "id": "l4-martes", "es": "el martes", "ar": "يوم التلات", "hint": "إل مارتيس", "exampleEs": "Hoy es martes.", "exampleAr": "النهارده التلات.", "note": "زيها زي el lunes، مذكرة" },
+        { "id": "l4-viernes", "es": "el viernes", "ar": "يوم الجمعة", "hint": "إل بييرنيس", "exampleEs": "Nos vemos el viernes.", "exampleAr": "نتقابل يوم الجمعة.", "note": "حرف v هنا بينطق قريب من b" },
+        { "id": "l4-hoy", "es": "hoy", "ar": "النهارده", "hint": "أوي", "exampleEs": "Hoy no trabajo.", "exampleAr": "النهارده مش بشتغل.", "note": "حرف h مبتتنطقش خالص" },
+        { "id": "l4-semana", "es": "la semana", "ar": "الأسبوع", "hint": "لا سيمانا", "exampleEs": "La semana que viene.", "exampleAr": "الأسبوع اللي جاي.", "note": "كلمة مؤنثة، عشان كده la" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: النهارده التلات", "answer": "hoy es martes", "accepted": ["hoy martes"], "explanationAr": "بنقول hoy es وبعدها اليوم، من غير أداة قبل اليوم" }
+    },
+    {
+      "id": "a1-u1-l5",
+      "unit": 1,
+      "index": 5,
+      "titleAr": "في الكافيه",
+      "objectiveAr": "تطلب مشروب وأكل بسيط بأدب",
+      "grammarNoteAr": "Quisiera معناها أنا عايز بأسلوب مؤدب، وبتنفع أكتر من quiero في الطلبات",
+      "minutes": 12,
+      "dialogue": [
+        { "es": "Buenas tardes. ¿Qué desea?", "ar": "مساء الخير. تحب إيه؟" },
+        { "es": "Quisiera un café con leche, por favor.", "ar": "عايز قهوة باللبن، من فضلك." },
+        { "es": "¿Algo más?", "ar": "حاجة تانية؟" },
+        { "es": "No, gracias. La cuenta, por favor.", "ar": "لأ، شكرًا. الحساب، من فضلك." }
+      ],
+      "vocab": [
+        { "id": "l5-cafe", "es": "el café", "ar": "القهوة", "hint": "إل كافيه", "exampleEs": "Un café, por favor.", "exampleAr": "قهوة، من فضلك.", "note": "نفس الكلمة بتتنطق كافيه، مش كيف" },
+        { "id": "l5-agua", "es": "el agua", "ar": "المية", "hint": "إل أغوا", "exampleEs": "Un agua sin gas.", "exampleAr": "مية بدون غاز.", "note": "كلمة مؤنثة بس بتاخد un عشان بتبدأ بـ a مشددة" },
+        { "id": "l5-cuenta", "es": "la cuenta", "ar": "الحساب", "hint": "لا كوينتا", "exampleEs": "La cuenta, por favor.", "exampleAr": "الحساب، من فضلك.", "note": "بتتقال آخر الأكل في المطاعم" },
+        { "id": "l5-quisiera", "es": "quisiera", "ar": "كنت عايز", "hint": "كيسييرا", "exampleEs": "Quisiera un té.", "exampleAr": "كنت عايز شاي.", "note": "أدب أكتر من quiero في الطلبات" },
+        { "id": "l5-mas", "es": "más", "ar": "أكتر", "hint": "ماس", "exampleEs": "¿Algo más?", "exampleAr": "حاجة تانية؟", "note": "العلامة فوق حرف a بتفرقها عن mas بمعنى لكن" }
+      ],
+      "production": { "promptAr": "اكتب بالإسباني: الحساب، من فضلك", "answer": "la cuenta, por favor", "accepted": ["la cuenta por favor"], "explanationAr": "بنقول la cuenta لأن الكلمة مؤنثة، وبعدها por favor للأدب" }
+    }
+  ]
+}
