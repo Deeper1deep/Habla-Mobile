@@ -108,4 +108,6 @@
         <item>سبت</item>
         <item>حد</item>
     </string-array>
+    <string name="dialogue_title">الحوار</string>
+    <string name="reader_done">خلصت القراءة</string>
 </resources>
