@@ -132,6 +132,7 @@ private fun HablaApp(app: HablaApplication) {
                         reviewOnly = lessonId == null,
                         onPlayAudio = { app.audioPlayer.playPlaceholder() },
                         onPlayItem = { app.audioPlayer.play(it) },
+                        hasAudio = { app.audioPlayer.hasRecording(it) },
                         onFinish = { session = NO_SESSION },
                     )
                 } else {
@@ -150,8 +151,8 @@ private fun HablaApp(app: HablaApplication) {
                                     )
                                 }
                                 Tab.COURSE -> CourseScreen(app.learningRepository, onOpenLesson = { open(it) })
-                                Tab.WORDS -> VocabularyScreen(app.learningRepository) {
-                                    app.audioPlayer.playPlaceholder()
+                                Tab.WORDS -> VocabularyScreen(app.learningRepository) { itemId ->
+                                    app.audioPlayer.play(itemId)
                                 }
                                 Tab.PROGRESS -> ProgressScreen(app.learningRepository)
                                 Tab.SETTINGS -> SettingsScreen(app.settingsRepository) {
@@ -186,4 +187,5 @@ private fun BottomBar(selected: Tab, onSelect: (Tab) -> Unit) {
         }
     }
 }
+
 
