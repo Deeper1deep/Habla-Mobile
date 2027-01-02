@@ -150,3 +150,26 @@ data class ContentVersionEntity(
     val installedAtEpochMs: Long,
     val contentChecksum: String,
 )
+
+/**
+ * Snapshot of the single unfinished session, so leaving the app resumes the
+ * same exercise instead of starting over. Cleared when the session completes.
+ */
+@Entity(tableName = "active_session")
+data class ActiveSessionEntity(
+    @PrimaryKey val id: Int = 1,
+    val sessionId: Long,
+    val lessonId: String?,
+    val startedAtEpochMs: Long,
+    val exercisesJson: String,
+    val index: Int,
+    val reviewsAttempted: Int,
+    val reviewsCorrect: Int,
+    val correctCount: Int,
+    val correctedCount: Int,
+    val wrongCount: Int,
+    val listeningCount: Int,
+    val newItemIds: String,
+    val scheduledItemIds: String,
+    val updatedAtEpochMs: Long,
+)

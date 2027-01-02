@@ -23,15 +23,17 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.deeper.habla.R
 import com.deeper.habla.core.content.LearningRepository
 import com.deeper.habla.core.database.LessonEntity
+import com.deeper.habla.core.database.LessonProgressEntity
 import com.deeper.habla.core.designsystem.HablaCard
 import com.deeper.habla.core.designsystem.HablaSpacing
 import com.deeper.habla.core.designsystem.LevelBadge
 import com.deeper.habla.core.designsystem.ScreenTitle
+import com.deeper.habla.core.designsystem.StatusPill
 
 /**
  * Every lesson in the bundled course, grouped by level. Tapping a lesson opens
  * its session, so the whole curriculum is reachable without waiting for the
- * daily rotation to reach it.
+ * daily rotation to reach it. Completed lessons carry a visible status pill.
  */
 @Composable
 fun CourseScreen(
@@ -40,13 +42,15 @@ fun CourseScreen(
     modifier: Modifier = Modifier,
 ) {
     val lessons by repository.observeLessons().collectAsStateWithLifecycle(initialValue = emptyList())
-    CourseList(lessons, onOpenLesson, modifier)
+    val progress by repository.observeLessonProgress().collectAsStateWithLifecycle(initialValue = emptyList())
+    CourseList(lessons, onOpenLesson, progress.associateBy { it.lessonId }, modifier)
 }
 
 @Composable
 fun CourseList(
     lessons: List<LessonEntity>,
     onOpenLesson: (String) -> Unit,
+    progress: Map<String, LessonProgressEntity> = emptyMap(),
     modifier: Modifier = Modifier,
 ) {
     val sections = remember(lessons) { groupByLevel(lessons) }
@@ -71,6 +75,7 @@ fun CourseList(
             }
         }
         sections.forEach { section ->
+            val doneCount = section.lessons.count { progress[it.id]?.status == "COMPLETED" }
             item(key = "level-" + section.level) {
                 Row(
                     modifier = Modifier
@@ -81,27 +86,51 @@ fun CourseList(
                 ) {
                     LevelBadge(section.level)
                     Text(
-                        stringResource(R.string.course_level_count, section.lessons.size),
+                        stringResource(R.string.course_level_progress, doneCount, section.lessons.size),
                         style = MaterialTheme.typography.labelLarge,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
             }
             items(section.lessons, key = { it.id }) { lesson ->
-                LessonRow(lesson = lesson, onClick = { onOpenLesson(lesson.id) })
+                LessonRow(
+                    lesson = lesson,
+                    status = progress[lesson.id]?.status,
+                    onClick = { onOpenLesson(lesson.id) },
+                )
             }
         }
     }
 }
 
 @Composable
-private fun LessonRow(lesson: LessonEntity, onClick: () -> Unit) {
+private fun LessonRow(lesson: LessonEntity, status: String?, onClick: () -> Unit) {
     HablaCard(modifier = Modifier.clickable(onClick = onClick)) {
-        Text(
-            stringResource(R.string.course_lesson_position, lesson.unitIndex, lesson.lessonIndex),
-            style = MaterialTheme.typography.labelMedium,
-            color = MaterialTheme.colorScheme.primary,
-        )
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(HablaSpacing.sm),
+        ) {
+            Text(
+                stringResource(R.string.course_lesson_position, lesson.unitIndex, lesson.lessonIndex),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.weight(1f),
+            )
+            if (status == "COMPLETED") {
+                StatusPill(
+                    label = stringResource(R.string.course_status_done),
+                    container = MaterialTheme.colorScheme.primaryContainer,
+                    content = MaterialTheme.colorScheme.onPrimaryContainer,
+                )
+            } else if (status == "STARTED") {
+                StatusPill(
+                    label = stringResource(R.string.course_status_started),
+                    container = MaterialTheme.colorScheme.surfaceVariant,
+                    content = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
         Text(
             lesson.titleAr,
             style = MaterialTheme.typography.titleMedium,

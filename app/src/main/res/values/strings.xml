@@ -80,9 +80,9 @@
     <string name="progress_sessions">جلسات خلصتها</string>
     <string name="progress_listening">تمارين استماع</string>
     <string name="progress_words">حالة الكلمات</string>
-    <string name="progress_accuracy">دقة المراجعة</string>
-    <string name="progress_accuracy_value">%1$s صح من آخر %2$s إجابة مراجعة</string>
-    <string name="progress_accuracy_empty">لسه مفيش إجابات مراجعة</string>
+    <string name="progress_accuracy">دقة الإجابات</string>
+    <string name="progress_accuracy_value">%1$s صح من آخر %2$s إجابة</string>
+    <string name="progress_accuracy_empty">لسه مفيش إجابات</string>
     <string name="progress_note">الأرقام دي بتقيس شغلك في الكورس، مش مستواك في اللغة</string>
     <string name="settings">الإعدادات</string>
     <string name="section_appearance">المظهر</string>
@@ -91,6 +91,7 @@
     <string name="theme_dark">غامق</string>
     <string name="section_audio">الصوت</string>
     <string name="audio_test">جرّب الصوت</string>
+    <string name="audio_section_note">التسجيلات متخزنة جوه التطبيق وشغالة من غير نت</string>
     <string name="section_daily">التعلّم اليومي</string>
     <string name="daily_goal">هدف اليوم: جلسة واحدة</string>
     <string name="section_about">عن Habla</string>
@@ -115,5 +116,15 @@
     <string name="course_subtitle">كل الدروس من A1 لـ C1، اختار أي درس وابدأ</string>
     <string name="course_level_count">%1$d درس</string>
     <string name="course_lesson_position">الوحدة %1$d · الدرس %2$d</string>
+    <string name="course_level_progress">خلصت %1$d من %2$d</string>
+    <string name="course_status_done">خلصت</string>
+    <string name="course_status_started">بدأت</string>
+    <string name="words_search">ابحث بالعربي أو الإسباني</string>
+    <string name="words_no_match">مفيش كلمات مطابقة للبحث</string>
+    <string name="cancel">إلغاء</string>
+    <string name="reset_progress">إعادة تعيين التقدم</string>
+    <string name="reset_progress_confirm">هتمسح كل التقدم؟</string>
+    <string name="reset_progress_note">ده هيمسح الدروس اللي خلصتها، والمراجعات، والإحصائيات. مش هيمسح المحتوى ولا إعدادات المظهر.</string>
+    <string name="reset_progress_done">تم مسح التقدم. تقدر تبدأ من الأول.</string>
 </resources>
 

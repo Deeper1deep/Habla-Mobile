@@ -8,11 +8,12 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -54,11 +55,35 @@ fun WordGroup.label(): Int = when (this) {
 fun VocabularyScreen(repository: LearningRepository, onPlayAudio: (String) -> Boolean) {
     val itemsFlow = remember { repository.observeItems() }
     val statesFlow = remember { repository.observeReviewStates() }
+    val lessonsFlow = remember { repository.observeLessons() }
+    val progressFlow = remember { repository.observeLessonProgress() }
     val items by itemsFlow.collectAsStateWithLifecycle(initialValue = emptyList())
     val states by statesFlow.collectAsStateWithLifecycle(initialValue = emptyList())
+    val lessons by lessonsFlow.collectAsStateWithLifecycle(initialValue = emptyList())
+    val progress by progressFlow.collectAsStateWithLifecycle(initialValue = emptyList())
+
     var filter by rememberSaveable { mutableStateOf<WordGroup?>(null) }
+    var query by rememberSaveable { mutableStateOf("") }
+    var level by rememberSaveable { mutableStateOf<String?>(null) }
+
     val byId = states.associateBy { it.itemId }
-    val shown = items.filter { filter == null || wordGroup(byId[it.id]?.state) == filter }
+    val lessonLevel = lessons.associate { it.id to it.level }
+    val levels = remember(lessons) {
+        lessons.map { it.level }.distinct().sortedBy { levelOrder(it) }
+    }
+    // Only show words the learner has actually met, not all 506 items from C1 on day one.
+    val startedLessons = progress.map { it.lessonId }.toSet()
+    val visibleItems = items.filter { item ->
+        item.lessonId in startedLessons || wordGroup(byId[item.id]?.state) != WordGroup.NEW
+    }
+    val normalizedQuery = query.trim().lowercase()
+    val shown = visibleItems.filter { item ->
+        (filter == null || wordGroup(byId[item.id]?.state) == filter) &&
+            (level == null || lessonLevel[item.id] == level) &&
+            (normalizedQuery.isEmpty() ||
+                item.spanishText.lowercase().contains(normalizedQuery) ||
+                item.arabicMeaning.lowercase().contains(normalizedQuery))
+    }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
@@ -67,8 +92,36 @@ fun VocabularyScreen(repository: LearningRepository, onPlayAudio: (String) -> Bo
     ) {
         item { ScreenTitle(stringResource(R.string.words_title)) }
         item {
+            OutlinedTextField(
+                value = query,
+                onValueChange = { query = it },
+                label = { Text(stringResource(R.string.words_search)) },
+                modifier = Modifier.fillMaxWidth(),
+                singleLine = true,
+            )
+        }
+        item {
             LazyRow(horizontalArrangement = Arrangement.spacedBy(HablaSpacing.sm)) {
-                items(listOf(null) + WordGroup.entries) { group ->
+                item {
+                    FilterChip(
+                        selected = level == null,
+                        onClick = { level = null },
+                        label = { Text(stringResource(R.string.filter_all)) },
+                    )
+                }
+                items(levels) { entry ->
+                    FilterChip(
+                        selected = level == entry,
+                        onClick = { level = entry },
+                        label = { Text(entry) },
+                    )
+                }
+            }
+        }
+        item {
+            LazyRow(horizontalArrangement = Arrangement.spacedBy(HablaSpacing.sm)) {
+                val groups = listOf<WordGroup?>(null) + WordGroup.entries
+                items(groups) { group ->
                     FilterChip(
                         selected = filter == group,
                         onClick = { filter = group },
@@ -77,9 +130,24 @@ fun VocabularyScreen(repository: LearningRepository, onPlayAudio: (String) -> Bo
                 }
             }
         }
-        if (shown.isEmpty()) item { Text(stringResource(R.string.words_empty)) }
+        if (shown.isEmpty()) {
+            item {
+                Text(
+                    stringResource(if (visibleItems.isEmpty()) R.string.words_empty else R.string.words_no_match),
+                )
+            }
+        }
         items(shown, key = { it.id }) { WordCard(it, byId[it.id], onPlayAudio) }
     }
+}
+
+private fun levelOrder(level: String): Int = when (level.uppercase()) {
+    "A1" -> 1
+    "A2" -> 2
+    "B1" -> 3
+    "B2" -> 4
+    "C1" -> 5
+    else -> 99
 }
 
 @Composable
@@ -128,7 +196,7 @@ private fun StateChip(group: WordGroup) {
     val (container, content) = when (group) {
         WordGroup.NEW -> colors.surfaceVariant to colors.onSurfaceVariant
         WordGroup.LEARNING -> colors.primaryContainer to colors.onPrimaryContainer
-        WordGroup.PRACTICE -> colors.surfaceVariant to HablaTheme.colors.warning
+        WordGroup.PRACTICE -> HablaTheme.colors.warningContainer to HablaTheme.colors.onWarningContainer
         WordGroup.ESTABLISHED -> colors.primary to colors.onPrimary
     }
     Surface(shape = RoundedCornerShape(8.dp), color = container, contentColor = content) {
@@ -139,4 +207,3 @@ private fun StateChip(group: WordGroup) {
         )
     }
 }
-

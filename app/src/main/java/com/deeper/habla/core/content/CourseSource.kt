@@ -1,10 +1,12 @@
 package com.deeper.habla.core.content
 
 import android.content.Context
+import com.deeper.habla.core.common.AnswerChecker
 import com.deeper.habla.core.database.AudioAssetEntity
 import com.deeper.habla.core.database.ContentItemEntity
 import com.deeper.habla.core.database.ExerciseEntity
 import com.deeper.habla.core.database.LessonEntity
+import java.security.MessageDigest
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -14,6 +16,8 @@ import org.json.JSONObject
  */
 interface CourseSource {
     val contentVersion: Int
+    /** Changes whenever the bundled content changes, even without a version bump. */
+    val contentChecksum: String get() = "v$contentVersion"
     fun lessons(): List<LessonEntity>
     fun items(): List<ContentItemEntity>
     fun audioAssets(): List<AudioAssetEntity>
@@ -35,6 +39,14 @@ data class Comprehension(
     val options: List<String>,
     val answerAr: String,
     val explanationAr: String,
+)
+
+/** All the reader material for a lesson, shown before its practice exercises. */
+data class LessonReaderContent(
+    val titleAr: String,
+    val grammarNoteAr: String,
+    val turns: List<DialogueTurn>,
+    val comprehension: Comprehension?,
 )
 
 /**
@@ -66,7 +78,37 @@ class AssetCourse(private val context: Context) : CourseSource {
         val comprehension: Comprehension?,
     )
 
-    private val seeds: List<LessonSeed> by lazy { parseAll() }
+    private val rawFiles: List<Pair<String, String>> by lazy {
+        val files = context.assets.list(COURSE_DIR)
+            ?.filter { it.endsWith(".json") }
+            ?.sorted()
+            .orEmpty()
+        files.map { name ->
+            name to context.assets.open("$COURSE_DIR/$name").bufferedReader().use { it.readText() }
+        }
+    }
+
+    override val contentChecksum: String by lazy {
+        val digest = MessageDigest.getInstance("SHA-256")
+        rawFiles.forEach { (name, raw) ->
+            digest.update(name.toByteArray())
+            digest.update(raw.toByteArray())
+        }
+        digest.digest().joinToString("") { "%02x".format(it) }
+    }
+
+    /** Clip ids present in assets/audio_index.tsv; used to avoid silent buttons. */
+    private val clipIds: Set<String> by lazy {
+        runCatching {
+            context.assets.open(AUDIO_INDEX).bufferedReader().useLines { lines ->
+                lines.mapNotNull { line -> line.substringBefore('\t').takeIf { it.isNotBlank() } }.toSet()
+            }
+        }.getOrDefault(emptySet())
+    }
+
+    private val seeds: List<LessonSeed> by lazy {
+        rawFiles.flatMap { (name, raw) -> parseFile("$COURSE_DIR/$name", raw) }
+    }
 
     override val contentVersion: Int by lazy {
         seeds.map { it.lesson.contentVersion }.maxOrNull() ?: 1
@@ -80,6 +122,15 @@ class AssetCourse(private val context: Context) : CourseSource {
         byId[lessonId]?.dialogue.orEmpty().map { DialogueTurn(it.speaker, it.es, it.ar) }
 
     override fun comprehension(lessonId: String): Comprehension? = byId[lessonId]?.comprehension
+
+    fun reader(lessonId: String): LessonReaderContent? = byId[lessonId]?.let { seed ->
+        LessonReaderContent(
+            titleAr = seed.lesson.titleAr,
+            grammarNoteAr = seed.lesson.grammarNoteAr,
+            turns = seed.dialogue.map { DialogueTurn(it.speaker, it.es, it.ar) },
+            comprehension = seed.comprehension,
+        )
+    }
 
     override fun items(): List<ContentItemEntity> = seeds.flatMap { seed ->
         seed.vocab.map { v ->
@@ -96,12 +147,12 @@ class AssetCourse(private val context: Context) : CourseSource {
     override fun audioAssets(): List<AudioAssetEntity> = seeds.flatMap { seed ->
         seed.vocab.map { v ->
             AudioAssetEntity(
-                id = "audio-${v.id}", filename = PLACEHOLDER_FILE,
+                id = "audio-${v.id}", filename = "audio-${seed.lesson.level.lowercase()}.zip",
                 spanishText = v.spanish, languageTag = "es", accent = ACCENT,
-                voiceId = VOICE_ID, source = "PLACEHOLDER",
-                durationMs = 400, format = "mp3",
+                voiceId = "bundled", source = "BUNDLED",
+                durationMs = 0, format = "ogg",
                 contentVersion = seed.lesson.contentVersion,
-                checksum = "placeholder", reviewStatus = "PLACEHOLDER_UNREVIEWED",
+                checksum = "bundled", reviewStatus = "BUNDLED",
             )
         }
     }
@@ -109,6 +160,19 @@ class AssetCourse(private val context: Context) : CourseSource {
     override fun exercises(): List<ExerciseEntity> = seeds.flatMap { seed ->
         val list = mutableListOf<ExerciseEntity>()
         var order = 0
+        val first = seed.vocab.firstOrNull()
+        if (first != null && seed.dialogue.isNotEmpty()) {
+            val readerAudio = "$READER_PREFIX${seed.lesson.id}"
+            list += ExerciseEntity(
+                id = readerAudio, lessonId = seed.lesson.id, itemId = first.id,
+                exerciseType = ExerciseTypes.READER, sortOrder = order++,
+                promptAr = "اقرا الحوار وافهمه، وبعدين كمّل الدرس",
+                spanishPrompt = "", expectedAnswer = "",
+                acceptedAnswers = "", options = "",
+                explanationAr = seed.lesson.grammarNoteAr,
+                audioAssetId = null,
+            )
+        }
         seed.vocab.forEach { v ->
             list += ExerciseEntity(
                 id = "${v.id}-intro", lessonId = seed.lesson.id, itemId = v.id,
@@ -121,7 +185,7 @@ class AssetCourse(private val context: Context) : CourseSource {
         }
         seed.vocab.forEachIndexed { index, v ->
             val distractors = seed.vocab.filter { it.id != v.id }.map { it.arabic }.take(3)
-            val options = (distractors + v.arabic).sorted()
+            val options = (distractors + v.arabic).distinct().sorted()
             list += ExerciseEntity(
                 id = "${v.id}-recognition", lessonId = seed.lesson.id, itemId = v.id,
                 exerciseType = ExerciseTypes.RECOGNITION, sortOrder = order++,
@@ -142,52 +206,84 @@ class AssetCourse(private val context: Context) : CourseSource {
                     audioAssetId = "audio-${v.id}",
                 )
             }
-            if (index < 3) {
+            if (index < 2) {
                 list += ExerciseEntity(
                     id = "${v.id}-recall", lessonId = seed.lesson.id, itemId = v.id,
                     exerciseType = ExerciseTypes.RECALL, sortOrder = order++,
                     promptAr = "اكتبها بالإسباني: ${v.arabic}", spanishPrompt = "",
                     expectedAnswer = v.spanish,
-                    acceptedAnswers = v.spanish.replace("á", "a").replace("í", "i")
-                        .replace("ó", "o").replace("¿", "").replace("?", ""),
+                    acceptedAnswers = AnswerChecker.vocabularyVariants(v.spanish).joinToString("|"),
                     options = "",
                     explanationAr = "الصح هو ${v.spanish}. ${v.note}",
                     audioAssetId = "audio-${v.id}",
                 )
             }
         }
-        val first = seed.vocab.firstOrNull()
         if (first != null) {
+            val target = productionTarget(seed)
             list += ExerciseEntity(
                 id = "${seed.lesson.id}-production", lessonId = seed.lesson.id,
-                itemId = first.id, exerciseType = ExerciseTypes.PRODUCTION,
+                itemId = target.id, exerciseType = ExerciseTypes.PRODUCTION,
                 sortOrder = order++, promptAr = seed.productionPromptAr,
                 spanishPrompt = "", expectedAnswer = seed.productionAnswer,
-                acceptedAnswers = seed.productionAccepted.joinToString("|"),
+                acceptedAnswers = AnswerChecker.sentenceVariants(
+                    seed.productionAnswer, seed.productionAccepted,
+                ).joinToString("|"),
                 options = "", explanationAr = seed.productionExplanationAr,
-                audioAssetId = "audio-${first.id}",
+                audioAssetId = "audio-${target.id}",
             )
+            val hasExample = clipIds.contains("${first.id}-ex")
             list += ExerciseEntity(
                 id = "${seed.lesson.id}-speaking", lessonId = seed.lesson.id,
                 itemId = first.id, exerciseType = ExerciseTypes.SPEAKING,
-                sortOrder = order, promptAr = "قولها بصوت عالي، وبعدين قيّم نفسك",
-                spanishPrompt = first.exampleEs, expectedAnswer = first.exampleEs,
+                sortOrder = order,
+                promptAr = "اسمع وكرّر بصوت عالي، وبعدين قيّم نفسك",
+                spanishPrompt = if (hasExample) first.exampleEs else first.spanish,
+                expectedAnswer = if (hasExample) first.exampleEs else first.spanish,
                 acceptedAnswers = "", options = "",
-                explanationAr = first.exampleAr,
-                audioAssetId = "audio-${first.id}",
+                explanationAr = if (hasExample) {
+                    "${first.exampleEs}\n${first.exampleAr}"
+                } else {
+                    "${first.spanish}\n${first.arabic}"
+                },
+                audioAssetId = "audio-${first.id}" + if (hasExample) "-ex" else "",
             )
         }
         list
     }
 
-    private fun parseAll(): List<LessonSeed> {
-        val files = context.assets.list(COURSE_DIR)?.filter { it.endsWith(".json") }?.sorted()
-            ?: emptyList()
-        return files.flatMap { parseFile("$COURSE_DIR/$it") }
+    /**
+     * Picks the taught expression the production sentence practises. Full-phrase
+     * matches win; otherwise the item sharing the most content words with the
+     * sentence or its own example is chosen, so the SRS update lands on the word
+     * the learner actually produced instead of blindly on the first item.
+     */
+    private fun productionTarget(seed: LessonSeed): Vocab {
+        val answer = AnswerChecker.fold(seed.productionAnswer)
+        val answerTokens = contentTokens(answer)
+        fun overlap(text: String): Int = contentTokens(AnswerChecker.fold(text)).count { it in answerTokens }
+        var best: Vocab? = null
+        var bestScore = 0
+        seed.vocab.forEach { v ->
+            val phraseMatch = AnswerChecker.vocabularyVariants(v.spanish).any { variant ->
+                val folded = AnswerChecker.fold(variant)
+                folded.isNotBlank() && answer.contains(folded)
+            }
+            val score = (if (phraseMatch) 10 else 0) +
+                overlap(v.spanish) * 3 +
+                overlap(v.exampleEs)
+            if (score > bestScore) {
+                best = v
+                bestScore = score
+            }
+        }
+        return best ?: seed.vocab.first()
     }
 
-    private fun parseFile(path: String): List<LessonSeed> {
-        val raw = context.assets.open(path).bufferedReader().use { it.readText() }
+    private fun contentTokens(folded: String): Set<String> =
+        folded.split(' ').filter { it.length > 2 && it !in STOP_WORDS }.toSet()
+
+    private fun parseFile(path: String, raw: String): List<LessonSeed> {
         val root = JSONObject(raw)
         val level = root.optString("level", "A1")
         val version = root.optInt("version", 1)
@@ -199,9 +295,14 @@ class AssetCourse(private val context: Context) : CourseSource {
 
     private fun parseLesson(obj: JSONObject, level: String, version: Int): LessonSeed {
         val id = obj.getString("id")
+        val unitIndex = obj.optInt("unit", 1)
+        val rawIndex = obj.optInt("index", 1)
+        // The A1 file numbers lessons 1..20 across four units while the other
+        // levels restart at 1 in each unit. Show a within-unit position everywhere.
+        val lessonIndex = if (rawIndex > LESSONS_PER_UNIT) ((rawIndex - 1) % LESSONS_PER_UNIT) + 1 else rawIndex
         val lesson = LessonEntity(
             id = id, level = level,
-            unitIndex = obj.optInt("unit", 1), lessonIndex = obj.optInt("index", 1),
+            unitIndex = unitIndex, lessonIndex = lessonIndex,
             titleAr = obj.optString("titleAr"),
             objectiveAr = obj.optString("objectiveAr"),
             grammarNoteAr = obj.optString("grammarNoteAr"),
@@ -256,8 +357,13 @@ class AssetCourse(private val context: Context) : CourseSource {
 
     companion object {
         const val COURSE_DIR = "course"
-        const val PLACEHOLDER_FILE = "placeholder-tone"
+        const val AUDIO_INDEX = "audio_index.tsv"
         const val ACCENT = "es-419"
-        const val VOICE_ID = "achird-calm-male-pending"
+        const val READER_PREFIX = "reader-"
+        private const val LESSONS_PER_UNIT = 5
+        private val STOP_WORDS = setOf(
+            "que", "con", "por", "para", "los", "las", "del", "una", "unos", "unas",
+            "como", "más", "mas", "muy", "pero", "esta", "este", "esto", "son", "soy",
+        )
     }
 }

@@ -1,113 +1,168 @@
 package com.deeper.habla.core.audio
 
 import android.content.Context
+import android.media.AudioAttributes
+import android.media.AudioFocusRequest
 import android.media.AudioManager
 import android.media.MediaPlayer
-import android.media.ToneGenerator
 import java.io.File
 import java.util.zip.ZipInputStream
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 /**
- * Plays the bundled lesson audio. Clips ship inside a single archive,
- * assets/audio.zip, laid out as <level>/<content id>.ogg, and each clip is
- * extracted into the app cache the first time it is played. Nothing is fetched
- * at runtime and no network permission is involved.
- *
- * When a clip is not in the archive yet, the player falls back to the neutral
- * tone so a missing recording is audible as missing rather than silent.
+ * Plays the bundled lesson recordings. Clips ship inside assets/audio-<level>.zip,
+ * laid out as <level>/<clip id>.ogg. assets/audio_index.tsv maps every clip id to
+ * its archive and entry, so the index is a small text file rather than a scan of
+ * every archive. Each clip is extracted into the app cache the first time it is
+ * played. Nothing is fetched at runtime and no network permission is involved.
  */
 class AudioPlayer(private val context: Context) {
+    private data class Entry(val archive: String, val entry: String)
+
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private var player: MediaPlayer? = null
-    private var tone: ToneGenerator? = null
+    private var playJob: Job? = null
+    private var focusRequest: AudioFocusRequest? = null
+    private val audioManager = context.getSystemService(AudioManager::class.java)
 
-    /** Archive entry by content id, built once by scanning every bundled archive. */
-    private val entryById: Map<String, Pair<String, String>> by lazy { readIndex() }
+    private val attributes: AudioAttributes = AudioAttributes.Builder()
+        .setUsage(AudioAttributes.USAGE_MEDIA)
+        .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+        .build()
 
-    /** Plays the recording for a content item, e.g. "b1-u1-l1-ayer". */
+    private val entryById: Map<String, Entry> by lazy { readIndex() }
+
+    /**
+     * Starts a clip. Returns false immediately only when no recording exists for
+     * the id; extraction and playback then happen off the main thread.
+     */
     fun play(contentId: String): Boolean {
+        val entry = entryById[contentId] ?: return false
         stop()
-        val entry = entryById[contentId] ?: return playPlaceholder()
-        val file = File(context.cacheDir, "audio/$contentId.ogg")
-        val played = runCatching {
-            if (!file.exists()) extract(entry.first, entry.second, file)
-            player = MediaPlayer().apply {
-                setAudioAttributes(
-                    android.media.AudioAttributes.Builder()
-                        .setUsage(android.media.AudioAttributes.USAGE_MEDIA)
-                        .setContentType(android.media.AudioAttributes.CONTENT_TYPE_SPEECH)
-                        .build(),
-                )
-                setDataSource(file.absolutePath)
-                prepare()
-                start()
+        playJob = scope.launch {
+            val file = File(context.cacheDir, "audio/$contentId.ogg")
+            val ready = withContext(Dispatchers.IO) {
+                runCatching {
+                    if (!file.exists()) extract(entry.archive, entry.entry, file)
+                    true
+                }.getOrDefault(false)
             }
-        }.isSuccess
-        // A clip that will not decode still gets an audible answer, but the caller
-        // learns the recording did not play so the button can say so.
-        if (!played) playPlaceholder()
-        return played
+            if (!ready || !isActive) return@launch
+            startPlayback(file)
+        }
+        return true
     }
 
-    /** True when a real recording exists for this item. */
+    /** True when a real bundled recording exists for this clip id. */
     fun hasRecording(contentId: String): Boolean = entryById.containsKey(contentId)
 
-    /** Neutral tone, used while a recording is still missing. */
-    fun playPlaceholder(): Boolean {
-        stop()
-        return runCatching {
-            tone = ToneGenerator(AudioManager.STREAM_MUSIC, 60).apply {
-                startTone(ToneGenerator.TONE_PROP_BEEP, 400)
-            }
-        }.isSuccess
+    fun stop() {
+        playJob?.cancel()
+        playJob = null
+        player?.let { releasePlayer(it) }
+        player = null
+        abandonFocus()
     }
 
-    fun stop() {
-        player?.let { p ->
-            runCatching {
-                if (p.isPlaying) p.stop()
-                p.release()
+    private fun startPlayback(file: File) {
+        val mediaPlayer = MediaPlayer()
+        player = mediaPlayer
+        runCatching {
+            mediaPlayer.setAudioAttributes(attributes)
+            mediaPlayer.setDataSource(file.absolutePath)
+            mediaPlayer.setOnPreparedListener { mp ->
+                if (player !== mp) return@setOnPreparedListener
+                if (requestFocus()) {
+                    mp.start()
+                } else {
+                    player = null
+                    releasePlayer(mp)
+                }
             }
+            mediaPlayer.setOnCompletionListener { mp ->
+                if (player === mp) player = null
+                releasePlayer(mp)
+                abandonFocus()
+            }
+            mediaPlayer.setOnErrorListener { mp, _, _ ->
+                if (player === mp) player = null
+                releasePlayer(mp)
+                abandonFocus()
+                true
+            }
+            mediaPlayer.prepareAsync()
+        }.onFailure {
+            if (player === mediaPlayer) player = null
+            releasePlayer(mediaPlayer)
+            abandonFocus()
         }
-        player = null
-        tone?.release()
-        tone = null
+    }
+
+    private fun releasePlayer(mp: MediaPlayer) {
+        runCatching {
+            if (mp.isPlaying) mp.stop()
+        }
+        runCatching { mp.reset() }
+        runCatching { mp.release() }
+    }
+
+    private fun requestFocus(): Boolean {
+        val manager = audioManager ?: return true
+        val request = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK)
+            .setAudioAttributes(attributes)
+            .setOnAudioFocusChangeListener { change ->
+                if (change == AudioManager.AUDIOFOCUS_LOSS ||
+                    change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT
+                ) {
+                    stop()
+                }
+            }
+            .build()
+        focusRequest = request
+        return manager.requestAudioFocus(request) == AudioManager.AUDIOFOCUS_REQUEST_GRANTED
+    }
+
+    private fun abandonFocus() {
+        val request = focusRequest ?: return
+        focusRequest = null
+        audioManager?.abandonAudioFocusRequest(request)
     }
 
     private fun extract(archive: String, entryName: String, dest: File) {
         dest.parentFile?.mkdirs()
+        val temp = File(dest.parentFile, dest.name + ".part")
         context.assets.open(archive).use { raw ->
             ZipInputStream(raw).use { zip ->
                 var entry = zip.nextEntry
                 while (entry != null) {
                     if (entry.name == entryName) {
-                        dest.outputStream().use { out -> zip.copyTo(out) }
+                        temp.outputStream().use { out -> zip.copyTo(out) }
+                        if (dest.exists()) dest.delete()
+                        check(temp.renameTo(dest)) { "could not cache clip: $entryName" }
                         return
                     }
                     entry = zip.nextEntry
                 }
             }
         }
+        temp.delete()
         error("clip not bundled: $entryName")
     }
 
-    /** Scans assets for every audio-<level>.zip and maps content id -> (archive, entry). */
-    private fun readIndex(): Map<String, Pair<String, String>> {
-        val map = HashMap<String, Pair<String, String>>()
-        val archives = runCatching { context.assets.list("")?.filter { isArchive(it) } }
-            .getOrNull().orEmpty()
-        archives.forEach { archive ->
-            runCatching {
-                context.assets.open(archive).use { raw ->
-                    ZipInputStream(raw).use { zip ->
-                        var entry = zip.nextEntry
-                        while (entry != null) {
-                            val name = entry.name
-                            if (name.endsWith(".ogg")) {
-                                val id = name.substringAfterLast('/').removeSuffix(".ogg")
-                                map[id] = archive to name
-                            }
-                            entry = zip.nextEntry
-                        }
+    private fun readIndex(): Map<String, Entry> {
+        val map = HashMap<String, Entry>()
+        runCatching {
+            context.assets.open(INDEX_FILE).bufferedReader().useLines { lines ->
+                lines.forEach { line ->
+                    val parts = line.split('\t')
+                    if (parts.size == 3 && parts[0].isNotBlank()) {
+                        map[parts[0]] = Entry(parts[1], parts[2])
                     }
                 }
             }
@@ -115,11 +170,7 @@ class AudioPlayer(private val context: Context) {
         return map
     }
 
-    private fun isArchive(name: String): Boolean =
-        name.startsWith(ARCHIVE_PREFIX) && name.endsWith(".zip")
-
     private companion object {
-        const val ARCHIVE_PREFIX = "audio-"
+        const val INDEX_FILE = "audio_index.tsv"
     }
 }
-

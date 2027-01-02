@@ -144,9 +144,7 @@ private fun HablaApp(app: HablaApplication) {
                     )
                     SessionRoute(
                         viewModel = viewModel,
-                        reviewOnly = lessonId == null,
-                        onPlayAudio = { app.audioPlayer.playPlaceholder() },
-                        onPlayItem = { app.audioPlayer.play(it) },
+                        onPlayClip = { app.audioPlayer.play(it) },
                         hasAudio = { app.audioPlayer.hasRecording(it) },
                         onFinish = { session = NO_SESSION },
                     )
@@ -170,8 +168,11 @@ private fun HablaApp(app: HablaApplication) {
                                     app.audioPlayer.play(itemId)
                                 }
                                 Tab.PROGRESS -> ProgressScreen(app.learningRepository)
-                                Tab.SETTINGS -> SettingsScreen(app.settingsRepository) {
-                                    app.audioPlayer.playPlaceholder()
+                                Tab.SETTINGS -> SettingsScreen(
+                                    settings = app.settingsRepository,
+                                    repository = app.learningRepository,
+                                ) {
+                                    app.audioPlayer.play("l1-hola")
                                 }
                             }
                         }

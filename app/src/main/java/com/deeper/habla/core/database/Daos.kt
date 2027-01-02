@@ -33,23 +33,29 @@ interface ContentDao {
     @Query("SELECT * FROM audio_assets WHERE id = :assetId")
     suspend fun audioAsset(assetId: String): AudioAssetEntity?
 
+    @Query("SELECT * FROM lessons WHERE id = :lessonId")
+    suspend fun lesson(lessonId: String): LessonEntity?
+
     @Query("SELECT COUNT(*) FROM lessons")
     suspend fun lessonCount(): Int
 
-    @Insert(onConflict = OnConflictStrategy.IGNORE)
-    suspend fun insertLessons(lessons: List<LessonEntity>)
+    @Upsert
+    suspend fun upsertLessons(lessons: List<LessonEntity>)
 
-    @Insert(onConflict = OnConflictStrategy.IGNORE)
-    suspend fun insertItems(items: List<ContentItemEntity>)
+    @Upsert
+    suspend fun upsertItems(items: List<ContentItemEntity>)
 
-    @Insert(onConflict = OnConflictStrategy.IGNORE)
-    suspend fun insertExercises(exercises: List<ExerciseEntity>)
+    @Upsert
+    suspend fun upsertExercises(exercises: List<ExerciseEntity>)
 
-    @Insert(onConflict = OnConflictStrategy.IGNORE)
-    suspend fun insertAudioAssets(assets: List<AudioAssetEntity>)
+    @Upsert
+    suspend fun upsertAudioAssets(assets: List<AudioAssetEntity>)
 
     @Upsert
     suspend fun upsertContentVersion(version: ContentVersionEntity)
+
+    @Query("SELECT * FROM content_versions ORDER BY version DESC LIMIT 1")
+    suspend fun latestContentVersion(): ContentVersionEntity?
 }
 
 @Dao
@@ -58,15 +64,15 @@ interface ProgressDao {
     suspend fun reviewState(itemId: String): ReviewStateEntity?
 
     @Query(
-        "SELECT * FROM review_states WHERE state != 'NEW' AND dueAtEpochMs <= :nowEpochMs " +
+        "SELECT * FROM review_states WHERE state NOT IN ('NEW', 'SEEN') AND dueAtEpochMs <= :nowEpochMs " +
             "ORDER BY dueAtEpochMs ASC LIMIT :limit",
     )
     suspend fun dueReviews(nowEpochMs: Long, limit: Int): List<ReviewStateEntity>
 
     @Query(
-        "SELECT COUNT(*) FROM review_states WHERE state != 'NEW' AND dueAtEpochMs <= :nowEpochMs",
+        "SELECT COUNT(*) FROM review_states WHERE state NOT IN ('NEW', 'SEEN') AND dueAtEpochMs <= :nowEpochMs",
     )
-    fun observeDueCount(nowEpochMs: Long): Flow<Int>
+    suspend fun dueCount(nowEpochMs: Long): Int
 
     @Query("SELECT state, COUNT(*) AS count FROM review_states GROUP BY state")
     fun observeStateCounts(): Flow<List<StateCount>>
@@ -80,6 +86,9 @@ interface ProgressDao {
     @Query("SELECT * FROM lesson_progress")
     fun observeLessonProgress(): Flow<List<LessonProgressEntity>>
 
+    @Query("SELECT * FROM lesson_progress")
+    suspend fun lessonProgressList(): List<LessonProgressEntity>
+
     @Query("SELECT * FROM lesson_progress WHERE lessonId = :lessonId")
     suspend fun lessonProgress(lessonId: String): LessonProgressEntity?
 
@@ -92,12 +101,6 @@ interface ProgressDao {
     @Upsert
     suspend fun upsertSession(session: SessionLogEntity)
 
-    @Query("SELECT * FROM session_logs ORDER BY id DESC LIMIT 1")
-    suspend fun latestSession(): SessionLogEntity?
-
-    @Query("SELECT COUNT(*) FROM session_logs WHERE completed = 1")
-    fun observeCompletedSessions(): Flow<Int>
-
     @Query("SELECT * FROM session_logs WHERE completed = 1")
     fun observeFinishedSessions(): Flow<List<SessionLogEntity>>
 
@@ -108,14 +111,38 @@ interface ProgressDao {
     fun observeReviewStates(): Flow<List<ReviewStateEntity>>
 
     @Query(
-        "SELECT wasCorrect FROM answer_logs WHERE answerType = 'REVIEW' AND wasRetry = 0 " +
+        "SELECT wasCorrect FROM answer_logs WHERE wasRetry = 0 " +
             "ORDER BY id DESC LIMIT :limit",
     )
-    fun observeRecentReviewResults(limit: Int): Flow<List<Boolean>>
+    fun observeRecentResults(limit: Int): Flow<List<Boolean>>
 
     @Insert
     suspend fun insertAnswer(answer: AnswerLogEntity)
+
+    @Query("SELECT * FROM active_session WHERE id = 1")
+    suspend fun activeSession(): ActiveSessionEntity?
+
+    @Upsert
+    suspend fun upsertActiveSession(session: ActiveSessionEntity)
+
+    @Query("DELETE FROM active_session")
+    suspend fun clearActiveSession()
+
+    @Query("DELETE FROM answer_logs")
+    suspend fun clearAnswerLogs()
+
+    @Query("DELETE FROM session_logs")
+    suspend fun clearSessionLogs()
+
+    @Query("DELETE FROM lesson_progress")
+    suspend fun clearLessonProgress()
+
+    @Query(
+        "UPDATE review_states SET state = 'NEW', dueAtEpochMs = :nowEpochMs, intervalDays = 0, " +
+            "easeFactor = 2.5, repetitions = 0, lapses = 0, lastReviewedAtEpochMs = NULL, " +
+            "lastResult = NULL, updatedAtEpochMs = :nowEpochMs",
+    )
+    suspend fun resetReviewStates(nowEpochMs: Long)
 }
 
 data class StateCount(val state: String, val count: Int)
-

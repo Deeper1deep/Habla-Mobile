@@ -2,9 +2,9 @@ package com.deeper.habla.core.designsystem
 
 import androidx.annotation.DrawableRes
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -18,11 +18,11 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
@@ -37,14 +37,16 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
-import android.provider.Settings
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
@@ -52,9 +54,10 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.deeper.habla.R
+import com.deeper.habla.core.common.DayActivity
 import kotlinx.coroutines.delay
-
-private val ButtonShape = RoundedCornerShape(16.dp)
+import java.time.format.TextStyle as JavaTextStyle
+import java.util.Locale
 
 @Composable
 fun HablaCard(
@@ -64,7 +67,7 @@ fun HablaCard(
 ) {
     Card(
         modifier = modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(HablaSpacing.cardRadius),
+        shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = containerColor),
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
     ) {
@@ -74,6 +77,43 @@ fun HablaCard(
             content = content,
         )
     }
+}
+
+/** Section heading inside a card, with an optional leading brand icon. */
+@Composable
+fun SectionHeader(
+    text: String,
+    @DrawableRes icon: Int? = null,
+    modifier: Modifier = Modifier,
+) {
+    Row(
+        modifier = modifier.fillMaxWidth(),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(HablaSpacing.sm),
+    ) {
+        if (icon != null) {
+            Icon(
+                painterResource(icon),
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.size(20.dp),
+            )
+        }
+        Text(
+            text,
+            style = MaterialTheme.typography.titleSmall,
+            modifier = Modifier.semantics { heading() },
+        )
+    }
+}
+
+@Composable
+fun HablaDivider(modifier: Modifier = Modifier) {
+    HorizontalDivider(
+        modifier = modifier,
+        thickness = 1.dp,
+        color = MaterialTheme.colorScheme.outlineVariant,
+    )
 }
 
 /** heightIn, not height: large font scales must grow the button, not clip the label. */
@@ -88,7 +128,7 @@ fun PrimaryButton(
     Button(
         onClick = onClick,
         enabled = enabled,
-        shape = ButtonShape,
+        shape = MaterialTheme.shapes.large,
         colors = ButtonDefaults.buttonColors(
             disabledContainerColor = HablaTheme.colors.disabledContainer,
             disabledContentColor = HablaTheme.colors.disabledContent,
@@ -108,18 +148,27 @@ fun SecondaryButton(text: String, onClick: () -> Unit, modifier: Modifier = Modi
     OutlinedButton(
         onClick = onClick,
         enabled = enabled,
-        shape = ButtonShape,
+        shape = MaterialTheme.shapes.large,
         modifier = modifier.fillMaxWidth().heightIn(min = HablaSpacing.buttonHeight),
     ) { Text(text, style = MaterialTheme.typography.labelLarge, textAlign = TextAlign.Center) }
 }
 
 @Composable
-fun HablaProgressBar(progress: Float, modifier: Modifier = Modifier) {
-    val animated by animateFloatAsState(progress.coerceIn(0f, 1f), tween(300), label = "progress")
+fun HablaProgressBar(
+    progress: Float,
+    modifier: Modifier = Modifier,
+    color: Color = MaterialTheme.colorScheme.primary,
+) {
+    val motion = rememberHablaMotionEnabled()
+    val animated by animateFloatAsState(
+        progress.coerceIn(0f, 1f),
+        HablaMotion.progress(motion),
+        label = "progress",
+    )
     LinearProgressIndicator(
         progress = { animated },
         modifier = modifier.fillMaxWidth().height(8.dp),
-        color = MaterialTheme.colorScheme.primary,
+        color = color,
         trackColor = MaterialTheme.colorScheme.surfaceVariant,
         strokeCap = StrokeCap.Round,
         gapSize = 0.dp,
@@ -174,7 +223,7 @@ fun BackTopBar(title: String, onBack: () -> Unit, modifier: Modifier = Modifier)
             title,
             style = MaterialTheme.typography.titleMedium,
             textAlign = TextAlign.Center,
-            modifier = Modifier.padding(horizontal = 56.dp).semantics { heading() },
+            modifier = Modifier.padding(horizontal = 64.dp).semantics { heading() },
         )
     }
 }
@@ -182,23 +231,18 @@ fun BackTopBar(title: String, onBack: () -> Unit, modifier: Modifier = Modifier)
 /** Round play button with a short ripple ring while the clip sounds. */
 @Composable
 fun AudioButton(onPlay: () -> Boolean, modifier: Modifier = Modifier, size: Dp = 80.dp) {
-    val context = LocalContext.current
-    // Compose scales its own animations with the system setting; the pulse below is a
-    // plain delay, so the animator scale has to be read by hand to honour reduced motion.
-    val reduceMotion = remember(context) {
-        Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
-    }
     var playing by remember { mutableStateOf(0) }
     var failed by remember { mutableStateOf(false) }
     var ringOn by remember { mutableStateOf(false) }
-    LaunchedEffect(playing, reduceMotion) {
-        if (playing > 0 && !reduceMotion) {
+    val motion = rememberHablaMotionEnabled()
+    LaunchedEffect(playing) {
+        if (playing > 0) {
             ringOn = true
             delay(450)
             ringOn = false
         }
     }
-    val ring by animateFloatAsState(if (ringOn) 1f else 0f, tween(200), label = "ring")
+    val ring by animateFloatAsState(if (ringOn) 1f else 0f, HablaMotion.short(motion), label = "ring")
     Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
         Box(contentAlignment = Alignment.Center, modifier = Modifier.size(size + 24.dp)) {
             Box(
@@ -240,16 +284,20 @@ fun AudioButton(onPlay: () -> Boolean, modifier: Modifier = Modifier, size: Dp =
 
 /** A labelled number, used by summaries and the progress dashboard. */
 @Composable
-fun StatRow(label: String, value: String) {
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+fun StatRow(label: String, value: String, modifier: Modifier = Modifier) {
+    Row(
+        modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(HablaSpacing.sm),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
         Text(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-        Text(value, style = MaterialTheme.typography.titleSmall)
+        Text(value, style = TabularStyle, color = MaterialTheme.colorScheme.onSurface)
     }
 }
 
 @Composable
 fun LevelBadge(level: String) {
-    Surface(shape = RoundedCornerShape(12.dp), color = MaterialTheme.colorScheme.primaryContainer) {
+    Surface(shape = MaterialTheme.shapes.medium, color = MaterialTheme.colorScheme.primaryContainer) {
         Text(
             level,
             style = SpanishType.vocabulary,
@@ -259,3 +307,72 @@ fun LevelBadge(level: String) {
     }
 }
 
+/** Compact status label: colour plus text, never colour alone. */
+@Composable
+fun StatusPill(label: String, container: Color, content: Color, modifier: Modifier = Modifier) {
+    Surface(
+        modifier = modifier,
+        shape = MaterialTheme.shapes.small,
+        color = container,
+        contentColor = content,
+    ) {
+        Text(
+            label,
+            style = MaterialTheme.typography.labelMedium,
+            modifier = Modifier.padding(horizontal = HablaSpacing.sm, vertical = HablaSpacing.xs),
+        )
+    }
+}
+
+/** Shared weekly activity bars, used by Today and the Progress dashboard. */
+@Composable
+fun WeeklyActivityChart(week: List<DayActivity>, modifier: Modifier = Modifier) {
+    val total = week.sumOf { it.sessions }
+    val max = week.maxOfOrNull { it.sessions }?.coerceAtLeast(1) ?: 1
+    val arabic = Locale("ar", "EG")
+    val motion = rememberHablaMotionEnabled()
+    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(HablaSpacing.md)) {
+        Text(
+            stringResource(if (total == 0) R.string.week_empty else R.string.week_sessions, total.toString()),
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(HablaSpacing.xs)) {
+            week.forEach { day ->
+                val name = day.date.dayOfWeek.getDisplayName(JavaTextStyle.FULL, arabic)
+                val spoken = stringResource(R.string.day_sessions, name, day.sessions.toString())
+                val fraction by animateFloatAsState(
+                    day.sessions.toFloat() / max,
+                    HablaMotion.progress(motion),
+                    label = "week-day",
+                )
+                Column(
+                    Modifier.weight(1f).clearAndSetSemantics { contentDescription = spoken },
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                ) {
+                    Box(Modifier.height(64.dp), contentAlignment = Alignment.BottomCenter) {
+                        Box(
+                            Modifier.width(16.dp)
+                                .heightIn(min = 4.dp)
+                                .height(64.dp * fraction)
+                                .clip(MaterialTheme.shapes.extraSmall)
+                                .background(
+                                    if (day.sessions > 0) {
+                                        MaterialTheme.colorScheme.primary
+                                    } else {
+                                        MaterialTheme.colorScheme.surfaceVariant
+                                    },
+                                ),
+                        )
+                    }
+                    Text(
+                        // Egyptian short names: initials alone would repeat.
+                        stringArrayResource(R.array.weekdays_short)[day.date.dayOfWeek.value - 1],
+                        style = MaterialTheme.typography.labelSmall,
+                        maxLines = 1,
+                    )
+                }
+            }
+        }
+    }
+}

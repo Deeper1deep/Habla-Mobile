@@ -13,6 +13,7 @@ object ExerciseTypes {
     const val PRODUCTION = "PRODUCTION"
     const val SPEAKING = "SPEAKING"
     const val REVIEW = "REVIEW"
+    const val READER = "READER"
 }
 
 private data class Vocab(
