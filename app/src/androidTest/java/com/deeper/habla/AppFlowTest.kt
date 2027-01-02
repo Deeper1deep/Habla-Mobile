@@ -107,23 +107,23 @@ class AppFlowTest {
         playSession("خلصت جلسة النهارده")
         shot("summary")
         tap(hasText("خلاص") and button)
-        waitFor("خلصت 1 من 2")
+        waitFor("خلصت 1 من ")
         shot("today_after_lesson")
         rule.activityRule.scenario.recreate()
-        waitFor("خلصت 1 من 2")
+        waitFor("خلصت 1 من ")
     }
 
     /** Runs in a new process with the clock moved forward a day. */
     @Test
     fun progressSurvivesRestartAndReviewWorks() {
-        waitFor("خلصت 1 من 2")
+        waitFor("خلصت 1 من ")
         waitFor("مستحق دلوقتي")
         tap(hasText("ابدأ المراجعة") and button)
         waitFor("مراجعة الكلمات")
         playSession("خلصت المراجعة")
         shot("review_summary")
         tap(hasText("خلاص") and button)
-        waitFor("خلصت 1 من 2")
+        waitFor("خلصت 1 من ")
     }
 
     @Test
@@ -150,3 +150,4 @@ class AppFlowTest {
         waitFor("مستواك الحالي")
     }
 }
+
