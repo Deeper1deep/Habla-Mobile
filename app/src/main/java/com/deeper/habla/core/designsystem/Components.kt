@@ -38,6 +38,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.graphicsLayer
@@ -55,7 +56,7 @@ import androidx.compose.ui.unit.dp
 import com.deeper.habla.R
 import com.deeper.habla.core.common.DayActivity
 import kotlinx.coroutines.delay
-import java.time.format.TextStyle
+import java.time.format.TextStyle as JavaTextStyle
 import java.util.Locale
 
 @Composable
@@ -338,7 +339,7 @@ fun WeeklyActivityChart(week: List<DayActivity>, modifier: Modifier = Modifier) 
         )
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(HablaSpacing.xs)) {
             week.forEach { day ->
-                val name = day.date.dayOfWeek.getDisplayName(TextStyle.FULL, arabic)
+                val name = day.date.dayOfWeek.getDisplayName(JavaTextStyle.FULL, arabic)
                 val spoken = stringResource(R.string.day_sessions, name, day.sessions.toString())
                 val fraction by animateFloatAsState(
                     day.sessions.toFloat() / max,
