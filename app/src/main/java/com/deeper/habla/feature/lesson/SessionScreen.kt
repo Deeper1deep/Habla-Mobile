@@ -1,9 +1,9 @@
 package com.deeper.habla.feature.lesson
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.MutableTransitionState
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.scaleIn
-import androidx.compose.animation.core.MutableTransitionState
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
@@ -69,27 +69,24 @@ import com.deeper.habla.core.designsystem.StatRow
 @Composable
 fun SessionRoute(
     viewModel: SessionViewModel,
-    reviewOnly: Boolean,
-    onPlayAudio: () -> Boolean,
-    onPlayItem: (String) -> Boolean = { onPlayAudio() },
-    hasAudio: (String) -> Boolean = { false },
+    onPlayClip: (String) -> Boolean,
+    hasAudio: (String) -> Boolean,
     onFinish: () -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
-    SessionScreen(state, reviewOnly, viewModel, onPlayAudio, onPlayItem, hasAudio, onFinish)
+    SessionScreen(state, viewModel, onPlayClip, hasAudio, onFinish)
 }
 
 @Composable
 fun SessionScreen(
     state: SessionUiState,
-    reviewOnly: Boolean,
     viewModel: SessionViewModel,
-    onPlayAudio: () -> Boolean,
-    onPlayItem: (String) -> Boolean = { onPlayAudio() },
-    hasAudio: (String) -> Boolean = { false },
+    onPlayClip: (String) -> Boolean,
+    hasAudio: (String) -> Boolean,
     onFinish: () -> Unit,
 ) {
     val content = state.content
+    val reviewOnly = state.reviewOnly
     // A new scroll position for every exercise, so each one starts at the top.
     val scroll = key((content as? SessionContent.Active)?.index) { rememberScrollState() }
     Column(
@@ -115,7 +112,7 @@ fun SessionScreen(
                 PrimaryButton(stringResource(R.string.back), onFinish)
             }
             is SessionContent.Done -> Summary(content.summary, reviewOnly, onFinish)
-            is SessionContent.Active -> ActiveExercise(content, viewModel, onPlayItem, hasAudio)
+            is SessionContent.Active -> ActiveExercise(content, viewModel, onPlayClip, hasAudio)
         }
     }
 }
@@ -170,10 +167,24 @@ private fun Landscape() {
 private fun ActiveExercise(
     content: SessionContent.Active,
     viewModel: SessionViewModel,
-    onPlayAudio: (String) -> Boolean,
+    onPlayClip: (String) -> Boolean,
     hasAudio: (String) -> Boolean,
 ) {
     val exercise = content.exercises[content.index]
+    if (exercise.exerciseType == ExerciseTypes.READER) {
+        val reader = content.reader
+        LessonReaderScreen(
+            titleAr = reader?.titleAr ?: exercise.promptAr,
+            turns = reader?.turns.orEmpty(),
+            comprehension = reader?.comprehension,
+            grammarNoteAr = reader?.grammarNoteAr ?: exercise.explanationAr,
+            lessonId = exercise.lessonId,
+            onPlayClip = onPlayClip,
+            hasAudio = hasAudio,
+            onNext = viewModel::next,
+        )
+        return
+    }
     val item = content.items[exercise.itemId]
     val answered = content.feedback != Feedback.NONE
     val intro = exercise.exerciseType == ExerciseTypes.INTRO
@@ -213,10 +224,13 @@ private fun ActiveExercise(
     // In typed exercises the clip would give the answer away before checking.
     val typed = exercise.exerciseType == ExerciseTypes.RECALL ||
         exercise.exerciseType == ExerciseTypes.PRODUCTION
+    val clipId = exercise.audioAssetId?.removePrefix("audio-") ?: exercise.itemId
     if (exercise.audioAssetId != null && (!typed || answered)) {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-            key(exercise.id) { AudioButton(onPlay = { onPlayAudio(exercise.itemId) }) }
-            if (!hasAudio(exercise.itemId)) {
+            key(exercise.id) {
+                AudioButton(onPlay = { onPlayClip(clipId) })
+            }
+            if (!hasAudio(clipId)) {
                 Text(
                     stringResource(R.string.audio_placeholder_note),
                     style = MaterialTheme.typography.bodySmall,
@@ -239,8 +253,12 @@ private fun ActiveExercise(
             }
             HablaCard {
                 Text(stringResource(R.string.example_label), style = MaterialTheme.typography.labelLarge)
-                SpanishText(item.exampleSpanish, Modifier.fillMaxWidth(), textAlign = TextAlign.Right)
+                SpanishText(item.exampleSpanish, Modifier.fillMaxWidth(), textAlign = TextAlign.Left)
                 Text(item.exampleArabic, style = MaterialTheme.typography.bodyLarge)
+                val exampleClip = "${item.id}-ex"
+                if (hasAudio(exampleClip)) {
+                    AudioButton(onPlay = { onPlayClip(exampleClip) }, size = 44.dp)
+                }
             }
         }
         HablaCard {
@@ -271,7 +289,12 @@ private fun ActiveExercise(
 
     when {
         exercise.exerciseType == ExerciseTypes.SPEAKING -> {
-            Text(exercise.explanationAr, style = MaterialTheme.typography.bodyLarge)
+            SpanishText(
+                exercise.explanationAr,
+                Modifier.fillMaxWidth(),
+                SpanishType.body,
+                textAlign = TextAlign.Left,
+            )
             PrimaryButton(stringResource(R.string.speak_done), { viewModel.selfAssess(true) })
             SecondaryButton(stringResource(R.string.speak_hard), { viewModel.selfAssess(false) })
         }
@@ -355,10 +378,11 @@ private fun FeedbackBlock(
         )
         if (!correct) {
             Text(stringResource(R.string.correct_answer), style = MaterialTheme.typography.labelLarge)
-            Text(
+            SpanishText(
                 exercise.expectedAnswer,
-                style = MaterialTheme.typography.titleLarge,
-                modifier = Modifier.fillMaxWidth(),
+                Modifier.fillMaxWidth(),
+                SpanishType.vocabulary,
+                textAlign = TextAlign.Left,
             )
         }
         Text(exercise.explanationAr, style = MaterialTheme.typography.bodyLarge)
@@ -379,6 +403,3 @@ private fun FeedbackBlock(
     }
     PrimaryButton(stringResource(R.string.next), viewModel::next)
 }
-
-
-

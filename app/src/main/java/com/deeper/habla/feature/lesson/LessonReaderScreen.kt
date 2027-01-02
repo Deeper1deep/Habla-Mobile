@@ -3,12 +3,8 @@ package com.deeper.habla.feature.lesson
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
@@ -22,67 +18,110 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.deeper.habla.R
 import com.deeper.habla.core.content.Comprehension
 import com.deeper.habla.core.content.DialogueTurn
+import com.deeper.habla.core.designsystem.AudioButton
 import com.deeper.habla.core.designsystem.HablaCard
 import com.deeper.habla.core.designsystem.HablaSpacing
+import com.deeper.habla.core.designsystem.HablaTheme
 import com.deeper.habla.core.designsystem.PrimaryButton
-import com.deeper.habla.core.designsystem.SecondaryButton
+import com.deeper.habla.core.designsystem.ScreenTitle
+import com.deeper.habla.core.designsystem.SpanishText
+import com.deeper.habla.core.designsystem.SpanishType
 
 /**
- * The reading step of a lesson: the dialogue or text first, then an optional
- * comprehension question about it. A lesson whose dialogue is a single turn is
- * a reading text, not a conversation, so it is drawn as one block instead of
- * speech bubbles.
+ * The reading step of a lesson: the dialogue or text first, then grammar and
+ * an optional comprehension question about it. A lesson whose dialogue is a
+ * single turn is a reading text, not a conversation, so it is drawn as one
+ * block instead of speech bubbles.
  */
 @Composable
 fun LessonReaderScreen(
     titleAr: String,
     turns: List<DialogueTurn>,
     comprehension: Comprehension?,
-    onBack: () -> Unit,
-    onDone: () -> Unit,
+    grammarNoteAr: String,
+    lessonId: String?,
+    onPlayClip: (String) -> Boolean,
+    hasAudio: (String) -> Boolean,
+    onNext: () -> Unit,
 ) {
     Column(
-        modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState())
-            .padding(HablaSpacing.screenPadding),
+        modifier = Modifier.fillMaxWidth(),
         verticalArrangement = Arrangement.spacedBy(HablaSpacing.md),
     ) {
-        Text(titleAr, style = MaterialTheme.typography.headlineMedium)
-        Text(
-            stringResource(R.string.dialogue_title),
-            style = MaterialTheme.typography.titleSmall,
-        )
-        if (turns.size <= 1) {
-            ReadingText(turns.firstOrNull())
-        } else {
-            turns.forEach { turn -> DialogueBubble(turn) }
+        ScreenTitle(titleAr)
+        if (turns.isNotEmpty()) {
+            Text(
+                stringResource(R.string.dialogue_title),
+                style = MaterialTheme.typography.titleSmall,
+            )
+            if (turns.size <= 1) {
+                ReadingText(turns.firstOrNull(), lessonId, 0, onPlayClip, hasAudio)
+            } else {
+                turns.forEachIndexed { index, turn ->
+                    DialogueBubble(turn, lessonId, index, onPlayClip, hasAudio)
+                }
+            }
+        }
+        if (grammarNoteAr.isNotBlank()) {
+            HablaCard(containerColor = MaterialTheme.colorScheme.primaryContainer) {
+                Text(stringResource(R.string.grammar_title), style = MaterialTheme.typography.titleSmall)
+                Text(grammarNoteAr, style = MaterialTheme.typography.bodyLarge)
+            }
         }
         if (comprehension != null) {
             ComprehensionBlock(comprehension)
         }
-        PrimaryButton(stringResource(R.string.reader_done), onDone)
-        SecondaryButton(stringResource(R.string.back), onBack)
+        PrimaryButton(stringResource(R.string.next), onNext)
     }
 }
 
 @Composable
-private fun ReadingText(turn: DialogueTurn?) {
+private fun TurnAudio(
+    lessonId: String?,
+    index: Int,
+    onPlayClip: (String) -> Boolean,
+    hasAudio: (String) -> Boolean,
+) {
+    if (lessonId == null) return
+    val clip = "$lessonId-d${index + 1}"
+    if (hasAudio(clip)) {
+        AudioButton(onPlay = { onPlayClip(clip) }, size = 44.dp)
+    }
+}
+
+@Composable
+private fun ReadingText(
+    turn: DialogueTurn?,
+    lessonId: String?,
+    index: Int,
+    onPlayClip: (String) -> Boolean,
+    hasAudio: (String) -> Boolean,
+) {
     if (turn == null) return
     HablaCard {
-        Text(turn.spanish, style = MaterialTheme.typography.bodyLarge)
+        SpanishText(turn.spanish, Modifier.fillMaxWidth(), SpanishType.body, textAlign = TextAlign.Left)
         Text(turn.arabic, style = MaterialTheme.typography.bodyMedium)
+        TurnAudio(lessonId, index, onPlayClip, hasAudio)
     }
 }
 
 @Composable
-private fun DialogueBubble(turn: DialogueTurn) {
+private fun DialogueBubble(
+    turn: DialogueTurn,
+    lessonId: String?,
+    index: Int,
+    onPlayClip: (String) -> Boolean,
+    hasAudio: (String) -> Boolean,
+) {
     val speaker = turn.speaker
     Column(
         modifier = Modifier.fillMaxWidth(),
-        horizontalAlignment = if (speaker == null) Alignment.Start else Alignment.Start,
+        horizontalAlignment = Alignment.Start,
     ) {
         if (speaker != null) {
             Text(
@@ -92,8 +131,16 @@ private fun DialogueBubble(turn: DialogueTurn) {
             )
         }
         HablaCard {
-            Text(turn.spanish, style = MaterialTheme.typography.bodyLarge)
-            Text(turn.arabic, style = MaterialTheme.typography.bodyMedium)
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(HablaSpacing.xs)) {
+                    SpanishText(turn.spanish, Modifier.fillMaxWidth(), SpanishType.body, textAlign = TextAlign.Left)
+                    Text(turn.arabic, style = MaterialTheme.typography.bodyMedium)
+                }
+                TurnAudio(lessonId, index, onPlayClip, hasAudio)
+            }
         }
     }
 }
@@ -123,7 +170,7 @@ private fun ComprehensionBlock(comprehension: Comprehension) {
             Text(
                 if (right) stringResource(R.string.correct) else stringResource(R.string.wrong),
                 style = MaterialTheme.typography.titleSmall,
-                color = if (right) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error,
+                color = if (right) HablaTheme.colors.success else MaterialTheme.colorScheme.error,
             )
             if (!right) {
                 Text(comprehension.answerAr, style = MaterialTheme.typography.bodyLarge)

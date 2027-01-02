@@ -6,10 +6,12 @@ import androidx.lifecycle.viewModelScope
 import com.deeper.habla.core.common.AppResult
 import com.deeper.habla.core.content.LearningRepository
 import com.deeper.habla.core.content.TodaySummary
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 sealed interface TodayContent {
     data object Loading : TodayContent
@@ -30,8 +32,14 @@ class TodayViewModel(private val repository: LearningRepository) : ViewModel() {
                 _state.value = TodayUiState(TodayContent.Loading)
             }
             val now = System.currentTimeMillis()
-            repository.seedIfNeeded(now)
-            _state.value = when (val result = repository.today(now)) {
+            // Parsing the bundled course and seeding Room must stay off the main thread.
+            val result = withContext(Dispatchers.IO) {
+                when (val seeded = repository.seedIfNeeded(now)) {
+                    is AppResult.Failure -> seeded
+                    is AppResult.Success -> repository.today(now)
+                }
+            }
+            _state.value = when (result) {
                 is AppResult.Success -> TodayUiState(TodayContent.Ready(result.value))
                 is AppResult.Failure -> TodayUiState(TodayContent.Failed)
             }

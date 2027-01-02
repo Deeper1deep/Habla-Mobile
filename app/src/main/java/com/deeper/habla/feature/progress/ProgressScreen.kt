@@ -24,24 +24,36 @@ import com.deeper.habla.core.designsystem.HablaProgressBar
 import com.deeper.habla.core.designsystem.HablaSpacing
 import com.deeper.habla.core.designsystem.ScreenTitle
 import com.deeper.habla.core.designsystem.StatRow
+import com.deeper.habla.core.designsystem.WeeklyActivityChart
 import com.deeper.habla.feature.vocabulary.label
 
 @Composable
 fun ProgressScreen(repository: LearningRepository) {
-    val countsFlow = remember { repository.observeStateCounts() }
     val sessionsFlow = remember { repository.observeFinishedSessions() }
     val lessonsFlow = remember { repository.observeLessons() }
     val progressFlow = remember { repository.observeLessonProgress() }
-    val reviewsFlow = remember { repository.observeRecentReviewResults() }
-    val counts by countsFlow.collectAsStateWithLifecycle(initialValue = emptyList())
+    val answersFlow = remember { repository.observeRecentAnswerResults() }
+    val itemsFlow = remember { repository.observeItems() }
+    val statesFlow = remember { repository.observeReviewStates() }
     val sessions by sessionsFlow.collectAsStateWithLifecycle(initialValue = emptyList())
     val lessons by lessonsFlow.collectAsStateWithLifecycle(initialValue = emptyList())
     val progress by progressFlow.collectAsStateWithLifecycle(initialValue = emptyList())
-    val reviews by reviewsFlow.collectAsStateWithLifecycle(initialValue = emptyList())
+    val answers by answersFlow.collectAsStateWithLifecycle(initialValue = emptyList())
+    val items by itemsFlow.collectAsStateWithLifecycle(initialValue = emptyList())
+    val states by statesFlow.collectAsStateWithLifecycle(initialValue = emptyList())
 
     val done = progress.count { it.status == "COMPLETED" }
-    val totalWords = counts.sumOf { it.count }.coerceAtLeast(1)
     val week = weekActivity(sessions.mapNotNull { it.finishedAtEpochMs }, System.currentTimeMillis())
+    val stateById = states.associateBy { it.itemId }
+    val startedLessons = progress.map { it.lessonId }.toSet()
+    // Words from lessons not started yet are not part of the learner's progress denominator.
+    val learnedItems = items.filter { item ->
+        item.lessonId in startedLessons || wordGroup(stateById[item.id]?.state) != WordGroup.NEW
+    }
+    val totalWords = learnedItems.size.coerceAtLeast(1)
+    val groupCounts = WordGroup.entries.associateWith { group ->
+        learnedItems.count { wordGroup(stateById[it.id]?.state) == group }
+    }
 
     Column(
         modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState())
@@ -50,19 +62,19 @@ fun ProgressScreen(repository: LearningRepository) {
     ) {
         ScreenTitle(stringResource(R.string.progress_title))
         HablaCard {
-            StatRow(stringResource(R.string.progress_lessons), stringResource(R.string.exercise_progress, done.toString(), lessons.size.toString()))
+            StatRow(
+                stringResource(R.string.progress_lessons),
+                stringResource(R.string.exercise_progress, done.toString(), lessons.size.toString()),
+            )
             HablaProgressBar(done.toFloat() / lessons.size.coerceAtLeast(1))
             StatRow(stringResource(R.string.progress_sessions), sessions.size.toString())
             StatRow(stringResource(R.string.progress_listening), sessions.sumOf { it.listeningCompleted }.toString())
-            Text(
-                stringResource(R.string.week_sessions, week.sumOf { it.sessions }.toString()),
-                style = MaterialTheme.typography.bodyMedium,
-            )
+            WeeklyActivityChart(week)
         }
         HablaCard {
             Text(stringResource(R.string.progress_words), style = MaterialTheme.typography.titleSmall)
             WordGroup.entries.forEach { group ->
-                val count = counts.filter { wordGroup(it.state) == group }.sumOf { it.count }
+                val count = groupCounts[group] ?: 0
                 StatRow(stringResource(group.label()), count.toString())
                 HablaProgressBar(count.toFloat() / totalWords)
             }
@@ -70,12 +82,12 @@ fun ProgressScreen(repository: LearningRepository) {
         HablaCard {
             Text(stringResource(R.string.progress_accuracy), style = MaterialTheme.typography.titleSmall)
             Text(
-                if (reviews.isEmpty()) {
+                if (answers.isEmpty()) {
                     stringResource(R.string.progress_accuracy_empty)
                 } else {
                     stringResource(
                         R.string.progress_accuracy_value,
-                        reviews.count { it }.toString(), reviews.size.toString(),
+                        answers.count { it }.toString(), answers.size.toString(),
                     )
                 },
                 style = MaterialTheme.typography.bodyLarge,
